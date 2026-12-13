@@ -1,0 +1,13 @@
+ligand,ic50_nM,input,meanZ,bestZ,best_receptor,rank_meanZ_of_6997,rank_bestZ_of_6997,rank_bestZ_sizecorrected_range,rank_meanZ_without_own_receptors,rank_bestZ_without_own_receptors
+c1,12000.000,crystal_derived_input,-1.906,-3.109,4zjiD,13,8,1-1,72,4
+c5,900.000,crystal_derived_input,-0.333,-2.165,4zjiA,2666,184,15-37,2570,2574
+c11,323.000,crystal_derived_input,-0.052,-1.929,4zjiA,3636,378,58-134,3289,2943
+c13,190.000,crystal_derived_input,-1.238,-3.735,4zjjA,320,2,1-2,2417,3003
+c2,18.000,crystal_derived_input,-1.730,-4.322,4zjjA,31,1,1-1,1011,1611
+c3,5.200,crystal_derived_input,-1.784,-4.217,4zjjA,22,1,1-1,765,1272
+c1,12000.000,independent_conformer,-0.669,-1.555,4zjiD,1489,896,84-220,1294,739
+c5,900.000,independent_conformer,-0.706,-1.091,4zjjA,1377,2076,690-1240,1855,1397
+c11,323.000,independent_conformer,-0.475,-0.772,4zjiA,2136,3130,2038-3057,2520,2411
+c13,190.000,independent_conformer,-1.404,-2.349,4zjiD,167,99,106-200,191,87
+c2,18.000,independent_conformer,-1.550,-2.194,4zjiD,87,173,200-335,112,150
+c3,5.200,independent_conformer,-0.767,-1.625,4zjiD,1180,748,1270-1791,1359,628

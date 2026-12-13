@@ -1,0 +1,31 @@
+RE-DOCK OF THE 24 COMPOUNDS CHANGED BY PROTONATION v2 (2026-10-14)
+==================================================================
+Instance: 4 x RTX 3060, one receptor per GPU. Compounds: changed_compounds_24.csv (ids in ids24.txt).
+Sets: "base" = unchanged Job 4 states, "v2" = new states. Both docked: 24 ligands x 4 receptors x 2 sets = 192 dockings.
+Method: DataWarrior heavy-atom coordinates kept (source_24.sdf), state applied, MMFF hydrogen-only relaxation (stage3dw_coords.py),
+  Open Babel PDBQT (stage4_pdbqt.py), Uni-Dock v1.1.0, --scoring vina --exhaustiveness 16 --num_modes 9 --seed 42, 25 A boxes,
+  Job 4 centres, receptors 4zloA / 4zjiA / 4zjiD (Gln413Ala) / 4zjjA from molgpka/receptors (same files as the Novartis redock).
+
+CHECKS
+ - Stage 3 (16 checks) and stage 4 (12 checks): 0 FAIL for both sets. Stage 4 has the usual informational Gasteiger WARN.
+ - Stage 2 check on the 24-row subset: one FAIL, "same IDs as the parents (6996 vs 24)". Caused by running a subset against the full parents file; expected, not a chemistry failure.
+ - 192 of 192 docking outputs present, exit 0, all scores negative (-9.96 to -5.79), scores sorted within each file, top pose inside the box.
+ - base and v2 PDBQT differ for all 24 ligands.
+ - Baseline versus the recorded Job 4 library score (same states, same settings): mean difference -0.008, max |difference| 0.44, only 1 of 96
+   identical to 3 decimals, 5 of 96 differ by more than 0.1. Batch composition (24 versus 6,996 ligands) changes the GPU search, so exact identity is not
+   expected. This is the noise floor for this comparison.
+
+RESULTS
+ - v2 minus base per receptor: mean -0.009, mean |change| 0.095, max 0.755 (C800-0017 in 4zjjA, -0.75); 17 of 96 pairs change by more than 0.2, 1 by more than 0.5.
+ - Best score over the four receptors (the quantity most rankings use): changes between -0.46 and +0.23; mean about -0.02.
+   Largest improvements C800-0017 -0.46 (the deprotonated indole N), F092-0376 -0.24, C200-7613 -0.19; largest worsening G199-0607 +0.23.
+ - Top-pose centroid shift base to v2: median 0.18 A; 7 of 96 moved more than 2 A (search degeneracy is also present at the noise floor).
+ - No systematic gain or loss: the corrected states do not make these compounds dock better.
+
+CONCLUSION
+ The 24 compounds dock essentially as before. A few receptor pairs change by 0.2 to 0.75 kcal/mol, comparable to or somewhat above the noise floor.
+ The v2 scores can replace the old ones for these 24 for a consistent library, but no compound moves enough to change the ranking.
+ The consensus-ranking folder still holds the old states for these 24 (all in tier 2 or 3). PLIP and pose descriptors were not recomputed here.
+
+LIMITS: one seed; Vina only (no GNINA, no PLIP); no per-pose RMSD (atom order differs between sets, so only centroid shift was measured).
+FILES: redock24_scores_long.csv (all 192 top-pose scores), base/ and v2/ (ligands_3d.sdf, manifest.csv, dock/ poses, logs), an24.py (this analysis), dock.out

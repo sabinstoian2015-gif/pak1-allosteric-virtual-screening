@@ -1,0 +1,112 @@
+MODEL 1
+REMARK VINA RESULT:    -8.704      0.000      0.000
+REMARK INTER + INTRA:         -10.272
+REMARK INTER:                 -10.230
+REMARK INTRA:                  -0.042
+REMARK UNBOUND:                -0.042
+REMARK  Name = /root/molgpka/redock/cross/4OR_A.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  N_18
+REMARK    2  A    between atoms: C14_7  and  N4_32
+REMARK    3  A    between atoms: N2_27  and  C9_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  4OR A 601      22.652  10.754  38.345  0.00  0.00    +0.000 A 
+ATOM      2  C3  4OR A 601      23.034  11.443  37.192  0.00  0.00    +0.000 A 
+ATOM      3  C18 4OR A 601      22.076   8.073  39.688  0.00  0.00    +0.000 A 
+ATOM      4  C19 4OR A 601      21.705   6.732  39.567  0.00  0.00    +0.000 A 
+ATOM      5  C20 4OR A 601      22.504   5.859  38.859  0.00  0.00    +0.000 A 
+ATOM      6  C21 4OR A 601      23.677   6.275  38.266  0.00  0.00    +0.000 A 
+ATOM      7  C22 4OR A 601      24.062   7.604  38.386  0.00  0.00    +0.000 A 
+ATOM      8  C23 4OR A 601      23.266   8.524  39.074  0.00  0.00    +0.000 A 
+ATOM      9 CL   4OR A 601      21.995   4.198  38.685  0.00  0.00    +0.000 Cl
+ATOM     10  N   4OR A 601      23.591   9.916  39.041  0.00  0.00    +0.000 N 
+ATOM     11  C8  4OR A 601      21.180   9.025  40.393  0.00  0.00    +0.000 C 
+ATOM     12  N1  4OR A 601      20.843  10.239  39.966  0.00  0.00    +0.000 NA
+ATOM     13  C7  4OR A 601      21.304  10.789  38.755  0.00  0.00    +0.000 A 
+ATOM     14  C6  4OR A 601      20.359  11.455  37.968  0.00  0.00    +0.000 A 
+ATOM     15  C5  4OR A 601      20.788  12.098  36.834  0.00  0.00    +0.000 A 
+ATOM     16  F   4OR A 601      19.864  12.771  36.088  0.00  0.00    +0.000 F 
+ATOM     17  C4  4OR A 601      22.100  12.120  36.430  0.00  0.00    +0.000 A 
+ATOM     18  N2  4OR A 601      20.678   8.570  41.577  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH  18  22
+ATOM     19  C11 4OR A 601      17.576   8.179  42.311  0.00  0.00    +0.000 C 
+ATOM     20  C12 4OR A 601      19.472   8.529  43.780  0.00  0.00    +0.000 C 
+ATOM     21  C13 4OR A 601      18.008   6.553  44.168  0.00  0.00    +0.000 C 
+ATOM     22  C9  4OR A 601      19.730   9.254  42.458  0.00  0.00    +0.000 C 
+ATOM     23  N3  4OR A 601      18.323   7.685  43.478  0.00  0.00    +0.000 N 
+ATOM     24  C10 4OR A 601      18.370   9.400  41.857  0.00  0.00    +0.000 C 
+ATOM     25  O   4OR A 601      18.720   6.133  45.075  0.00  0.00    +0.000 OA
+ATOM     26  N4  4OR A 601      16.816   5.865  43.798  0.00  0.00    +0.000 NA
+BRANCH  26  27
+ATOM     27  C14 4OR A 601      16.274   4.617  44.381  0.00  0.00    +0.000 C 
+ATOM     28  C15 4OR A 601      15.915   4.848  45.841  0.00  0.00    +0.000 C 
+ATOM     29  C16 4OR A 601      17.321   3.520  44.271  0.00  0.00    +0.000 C 
+ATOM     30  C17 4OR A 601      15.036   4.202  43.608  0.00  0.00    +0.000 C 
+ENDBRANCH  26  27
+ENDBRANCH  18  22
+BRANCH  10  31
+ATOM     31  C1  4OR A 601      25.011  10.296  39.044  0.00  0.00    +0.000 C 
+ATOM     32  C   4OR A 601      25.272  11.658  39.651  0.00  0.00    +0.000 C 
+ENDBRANCH  10  31
+TORSDOF 3
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.561      3.691      9.819
+REMARK INTER + INTRA:          -8.929
+REMARK INTER:                  -8.559
+REMARK INTRA:                  -0.370
+REMARK UNBOUND:                -0.042
+REMARK  Name = /root/molgpka/redock/cross/4OR_A.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  N_18
+REMARK    2  A    between atoms: C14_7  and  N4_32
+REMARK    3  A    between atoms: N2_27  and  C9_28
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  4OR A 601      15.363   4.774  46.413  0.00  0.00    +0.000 A 
+ATOM      2  C3  4OR A 601      14.725   4.261  47.546  0.00  0.00    +0.000 A 
+ATOM      3  C18 4OR A 601      17.113   4.249  43.967  0.00  0.00    +0.000 A 
+ATOM      4  C19 4OR A 601      18.078   3.461  43.336  0.00  0.00    +0.000 A 
+ATOM      5  C20 4OR A 601      17.805   2.142  43.044  0.00  0.00    +0.000 A 
+ATOM      6  C21 4OR A 601      16.588   1.572  43.353  0.00  0.00    +0.000 A 
+ATOM      7  C22 4OR A 601      15.616   2.346  43.973  0.00  0.00    +0.000 A 
+ATOM      8  C23 4OR A 601      15.865   3.680  44.308  0.00  0.00    +0.000 A 
+ATOM      9 CL   4OR A 601      19.045   1.167  42.295  0.00  0.00    +0.000 Cl
+ATOM     10  N   4OR A 601      14.919   4.408  45.096  0.00  0.00    +0.000 N 
+ATOM     11  C8  4OR A 601      17.434   5.650  44.341  0.00  0.00    +0.000 C 
+ATOM     12  N1  4OR A 601      17.164   6.225  45.509  0.00  0.00    +0.000 NA
+ATOM     13  C7  4OR A 601      16.524   5.558  46.571  0.00  0.00    +0.000 A 
+ATOM     14  C6  4OR A 601      17.056   5.756  47.849  0.00  0.00    +0.000 A 
+ATOM     15  C5  4OR A 601      16.399   5.211  48.923  0.00  0.00    +0.000 A 
+ATOM     16  F   4OR A 601      16.908   5.434  50.170  0.00  0.00    +0.000 F 
+ATOM     17  C4  4OR A 601      15.242   4.480  48.809  0.00  0.00    +0.000 A 
+ATOM     18  N2  4OR A 601      18.065   6.372  43.370  0.00  0.00    +0.000 NA
+ENDROOT
+BRANCH  18  22
+ATOM     19  C11 4OR A 601      20.892   7.814  42.875  0.00  0.00    +0.000 C 
+ATOM     20  C12 4OR A 601      18.681   8.463  42.122  0.00  0.00    +0.000 C 
+ATOM     21  C13 4OR A 601      20.494   8.213  40.434  0.00  0.00    +0.000 C 
+ATOM     22  C9  4OR A 601      18.555   7.749  43.469  0.00  0.00    +0.000 C 
+ATOM     23  N3  4OR A 601      20.055   8.181  41.723  0.00  0.00    +0.000 N 
+ATOM     24  C10 4OR A 601      19.926   7.843  44.056  0.00  0.00    +0.000 C 
+ATOM     25  O   4OR A 601      19.730   8.432  39.499  0.00  0.00    +0.000 OA
+ATOM     26  N4  4OR A 601      21.880   7.977  40.203  0.00  0.00    +0.000 NA
+BRANCH  26  27
+ATOM     27  C14 4OR A 601      22.589   7.944  38.904  0.00  0.00    +0.000 C 
+ATOM     28  C15 4OR A 601      22.282   9.212  38.121  0.00  0.00    +0.000 C 
+ATOM     29  C16 4OR A 601      22.130   6.726  38.118  0.00  0.00    +0.000 C 
+ATOM     30  C17 4OR A 601      24.082   7.842  39.152  0.00  0.00    +0.000 C 
+ENDBRANCH  26  27
+ENDBRANCH  18  22
+BRANCH  10  31
+ATOM     31  C1  4OR A 601      13.489   4.146  44.878  0.00  0.00    +0.000 C 
+ATOM     32  C   4OR A 601      12.803   5.195  44.030  0.00  0.00    +0.000 C 
+ENDBRANCH  10  31
+TORSDOF 3
+ENDMDL

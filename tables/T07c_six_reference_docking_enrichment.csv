@@ -1,0 +1,5 @@
+ranking,positions_of_6997,AUC,bootstrap_95CI_low,bootstrap_95CI_high,one_sided_p_exact_IrwinHall,one_sided_p_MonteCarlo,note
+"docking Z (best of four receptors), independent conformers","[896, 2076, 3130, 99, 173, 748]",0.83,0.7,0.95,0.0015,0.0015,"independent conformers from the benchmark run (exhaustiveness 32, regenerated receptor files)"
+"docking Z, independent conformers, own-series receptors left out","[739, 1397, 2411, 87, 150, 628]",0.871,0.77,0.95,0.0003,0.0003,"independent conformers from the benchmark run (exhaustiveness 32, regenerated receptor files)"
+"docking Z, crystal-derived input (optimistic)","[8, 184, 378, 2, 1, 1]",0.986,0.97,1.0,0.0000,0.0000,optimistic: input conformers derived from the crystal ligands
+"docking Z, crystal-derived input, own-series receptors left out","[4, 2574, 2943, 3003, 1611, 1272]",0.728,0.62,0.86,0.0255,0.0254,optimistic: input conformers derived from the crystal ligands

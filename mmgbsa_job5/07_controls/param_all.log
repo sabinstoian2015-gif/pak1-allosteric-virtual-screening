@@ -1,0 +1,6 @@
+OK NVS_c1 q_raw=1.0000 residual_redistributed=0.0000
+OK NVS_c5 q_raw=0.9970 residual_redistributed=0.0030
+OK NVS_c11 q_raw=1.0010 residual_redistributed=-0.0010
+OK NVS_c2 q_raw=0.0000 residual_redistributed=-0.0000
+OK NVS_c3 q_raw=-0.0020 residual_redistributed=0.0020
+OK NVS_c13 q_raw=0.0070 residual_redistributed=-0.0070

@@ -1,0 +1,34 @@
+PASS  4zloA_receptor_H.pdbqt: polar hydrogens present
+        507 HD atoms of 2810
+PASS  4zloA_receptor_H.pdbqt: backbone N donors typed correctly
+        280/280 non-Pro backbone N typed N (rest: {'N': 280})
+PASS  4zloA_receptor_H.pdbqt: Lys NZ is donor-capable
+        Lys NZ types Counter({'N': 21})
+PASS  4zloA_receptor_H.pdbqt: no ligand/water/ion/phospho residues
+        found none
+PASS  4zjiA_receptor_H.pdbqt: polar hydrogens present
+        494 HD atoms of 2739
+PASS  4zjiA_receptor_H.pdbqt: backbone N donors typed correctly
+        273/273 non-Pro backbone N typed N (rest: {'N': 273})
+PASS  4zjiA_receptor_H.pdbqt: Lys NZ is donor-capable
+        Lys NZ types Counter({'N': 20})
+PASS  4zjiA_receptor_H.pdbqt: no ligand/water/ion/phospho residues
+        found none
+PASS  4zjiD_receptor_H.pdbqt: polar hydrogens present
+        497 HD atoms of 2757
+PASS  4zjiD_receptor_H.pdbqt: backbone N donors typed correctly
+        275/275 non-Pro backbone N typed N (rest: {'N': 275})
+PASS  4zjiD_receptor_H.pdbqt: Lys NZ is donor-capable
+        Lys NZ types Counter({'N': 20})
+PASS  4zjiD_receptor_H.pdbqt: no ligand/water/ion/phospho residues
+        found none
+PASS  4zjjA_receptor_H.pdbqt: polar hydrogens present
+        499 HD atoms of 2779
+PASS  4zjjA_receptor_H.pdbqt: backbone N donors typed correctly
+        277/277 non-Pro backbone N typed N (rest: {'N': 277})
+PASS  4zjjA_receptor_H.pdbqt: Lys NZ is donor-capable
+        Lys NZ types Counter({'N': 20})
+PASS  4zjjA_receptor_H.pdbqt: no ligand/water/ion/phospho residues
+        found none
+
+OVERALL: PASS - cleared for GPU

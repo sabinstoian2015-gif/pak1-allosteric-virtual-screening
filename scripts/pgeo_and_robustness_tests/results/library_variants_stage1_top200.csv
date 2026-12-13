@@ -1,0 +1,7 @@
+variant,sd_of_axis,top200_shared_with_current,limit_dock,limit_contacts,limit_geo,rho_with_current_Pgeo
+current_4terms,0.156,200,20,10,170,1.0
+current_reranked,0.288,159,52,71,77,0.97
+no_anchor_3terms,0.2,151,55,26,119,0.935
+lean_pocket+agree,0.223,135,37,13,150,0.818
+lean_pocket+agree_reranked,0.286,134,67,66,67,0.818
+agreement_only,0.257,115,18,23,159,0.592

@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Code and data for: Identification of novel putative allosteric PAK1 inhibitors by virtual screening"
+type: software
+license: MIT
+authors:
+  - family-names: Ion
+    given-names: George Nicolae Daniel
+    affiliation: "Faculty of Pharmacy, Carol Davila University of Medicine and Pharmacy, Bucharest, Romania"
+  - family-names: Stoian
+    given-names: Sabin
+    affiliation: "Faculty of Pharmacy, Carol Davila University of Medicine and Pharmacy, Bucharest, Romania"
+    orcid: "https://orcid.org/0009-0001-5836-3846"
+  - family-names: Salisteanu
+    given-names: Briana Maria
+    affiliation: "Faculty of Pharmacy, Carol Davila University of Medicine and Pharmacy, Bucharest, Romania"
+  - family-names: Mihai
+    given-names: Dragos Paul
+    affiliation: "Faculty of Pharmacy, Carol Davila University of Medicine and Pharmacy, Bucharest, Romania"
+  - family-names: Nitulescu
+    given-names: George Mihai
+    affiliation: "Faculty of Pharmacy, Carol Davila University of Medicine and Pharmacy, Bucharest, Romania"
+preferred-citation:
+  type: article
+  title: "Identification of novel putative allosteric PAK1 inhibitors by virtual screening"
+  authors:
+    - family-names: Ion
+      given-names: George Nicolae Daniel
+    - family-names: Stoian
+      given-names: Sabin
+    - family-names: Salisteanu
+      given-names: Briana Maria
+    - family-names: Mihai
+      given-names: Dragos Paul
+    - family-names: Nitulescu
+      given-names: George Mihai
+  journal: "Scientia Pharmaceutica"
+  year: 2026
+  status: submitted
+# Not filled in on purpose: repository-code (URL), doi (Zenodo release), version, date-released, and the volume,
+# issue and article number of the article. Add them at release.

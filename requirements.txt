@@ -1,0 +1,16 @@
+# Pinned environment with the RDKit release named in the Methods (2023.09.6).
+#
+# Python 3.12 (RDKit 2023.09.6 has no wheel for Python 3.13). NumPy must stay below 2: this RDKit release was built
+# against NumPy 1.x; with NumPy 2.x it prints a compatibility error at import and crashes in calls that pass arrays
+# between RDKit and NumPy.
+#
+# Tested on 8 December 2026 in a fresh Python 3.12.16 environment (Linux x86-64): reproduce/run_reproduction.sh
+# finished with exit status 0 and 0 differences from the shipped stage-1 table, final ranking and correction fit.
+#
+#   python3.12 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
+#
+# Other sets: pak1-consensus-scoring/requirements.txt (Python 3.13, numpy 2.5.3, rdkit 2026.9.1) and
+# scripts/revision_analysis/requirements-analysis.txt (the revision analyses ran with numpy 2.5.3 and RDKit 2026.9.x).
+numpy==1.26.4
+pandas==2.2.3
+rdkit==2023.9.6

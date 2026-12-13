@@ -1,0 +1,50 @@
+PLIP ON THE 24 REDOCKED PROTONATION-FIXED COMPOUNDS (2026-10-14)
+================================================================
+Scope: top Vina pose only; 24 compounds x 4 receptors x 2 sets (base = old states, v2 = corrected states) = 192 complexes,
+poses from ../base/dock and ../v2/dock (Uni-Dock, Job 4 settings, seed 42).
+
+1. METHOD (Job 4 recipe, reused)
+ - Script: plip_run_r24.py = the Job 4 plip_run.py (byte-identical to the copies in instance_backup and instance_backup2) with only the
+   two path constants changed (PLIP binary, receptor-PDB folder). Complex = Dock Prep receptor PDB (hydrogens kept) + top PDBQT pose
+   written as HETATM LIG / chain Z / 900 with hydrogens, no CONECT (bonds perceived by Open Babel). PLIP flags:
+   -x -q --nohydro --nofix --nofixfile --maxthreads 1. Only the LIG binding site is parsed.
+ - Receptor PDBs: the four Job 4 Dock Prep files, md5 identical to the copies in PAK1_JOB4_RESULTS_FINAL/instance_backup/receptors_pdb.
+ - Real residue number = model number + offset (4zloA +248; 4zjiA, 4zjiD, 4zjjA +246), as in Job 4. Reference residues: 299, 315, 319, 328, 344, 406, 407, 408.
+ - Software: PLIP 3.0.1 in a private venv (molgpka/redock24/plip/venv_plip_r24, Python 3.12.3, openbabel 3.2.1 + openbabel-wheel 3.1.1.23, lxml, numpy 2.5.4).
+   The Job 4 PLIP venv no longer exists, so its Open Babel build could not be compared (see limits). Temp complexes went to /dev/shm and were deleted by the script.
+
+2. CHECKS
+ - 192 of 192 complexes built and processed, status OK, PLIP report produced, LIG binding site found in all 192.
+ - Ligand atom count in the complex equals the top-pose PDBQT atom count (heavy + polar H) for all 192 (0 mismatches). v2 ligands carry one more polar H than base in some cases (n_atoms max 33 vs 32).
+ - REPRODUCTION A: PLIP rerun on the ORIGINAL Job 4 poses of these 24 ids versus the recorded full_plip_vina_interactions.csv:
+   749 versus 749 interactions; reference-residue set identical 96/96; full (type, residue) interaction set identical 96/96; Glu315 type identical 96/96.
+   So this PLIP installation reproduces the recorded Job 4 PLIP output exactly.
+ - REPRODUCTION B (noise floor): PLIP on the redocked BASE poses (same states and settings as Job 4, new GPU batch) versus the recorded table:
+   reference-residue set identical 83/96, full interaction set 67/96, Glu315 type 90/96, mean |change| in number of reference residues 0.15.
+   This difference comes from the docking, not from PLIP (batch composition changes the search; scores moved by up to 0.44 kcal/mol).
+
+3. RESULTS (redocked top poses)
+ - Mean number of the 8 reference residues per pair: base 1.88, v2 2.03.
+ - Glu315 contacted (any type): base 34/96 pairs, v2 43/96.
+ - v2 versus base: reference-residue set identical in 62/96 pairs (34 changed); full interaction set identical 37/96; Glu315 interaction type changed in 19/96;
+   mean |change| in number of reference residues 0.39 (versus 0.15 for the same-state noise floor in B).
+ - Largest per-compound gains in mean reference residues (v2 minus base, mean over 4 receptors): C766-0003 +1.00, C800-0017 +1.00, A0061211 +0.50, C200-7613 +0.50,
+   C766-0071 +0.50, G199-0607 +0.50, G417-0070 +0.50, P163-0138 +0.50. Largest loss: C365-0001 -0.50. 15 compounds change by 0.25 or less.
+ - Glu315 changes are mostly hydrophobic contact versus hydrogen bond switching (listed in redock24_plip_base_vs_v2.csv; 7 of the 19 gain or lose a hydrogen bond to Glu315).
+ - Read: the v2 states change which residues PLIP reports more than same-state re-docking noise does, with a small net increase in contacts, but with one seed and
+   one top pose per complex this is descriptive. It does not show that the v2 pose is closer to the truth.
+
+4. LIMITS
+ - Top pose only, one seed; contact changes of the size seen in B (13/96 key sets) arise from search noise alone.
+ - Open Babel version of the Job 4 PLIP run is unknown; check A shows identical output on the original poses, so it did not matter here.
+ - PLIP on Vina poses with Dock Prep hydrogens and Open Babel-perceived ligand bonds: same limitation as Job 4 (no GNINA poses here).
+ - Thr406 is almost never reported by PLIP (known from Job 4); reference residue counts are therefore dominated by hydrophobic contacts.
+ - Numbers are not tied to potency; no assay data exist for these compounds.
+
+5. FILES
+ redock24_plip_per_pair.csv        set, ligand, receptor, n_key_residues, key_residues (real numbering), glu315_interaction_types, n_interactions (192 rows)
+ redock24_plip_base_vs_v2.csv      96 rows, base and v2 side by side with change flags
+ plip_base_*.csv / plip_v2_*.csv   raw PLIP interaction tables and status per complex (same columns as Job 4 full_plip_vina_*)
+ plip_orig_*.csv                   PLIP on the original Job 4 poses (reproduction test A)
+ an_plip24.py, _summary.txt        analysis script and its printed output; plip_run_r24.py the PLIP driver
+ Instance copy: molgpka/redock24/plip/

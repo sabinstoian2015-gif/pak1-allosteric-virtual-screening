@@ -1,0 +1,4 @@
+ligand_id,path,n_atoms,n_HD,n_cationicN_retyped,sha256
+NVS1_4PV,/root/molgpka/redock/neutral/ligand_pdbqt/NVS1_4PV.pdbqt,25,1,0,d7e2da3eb90d4d676c2e1e9b8b3786cbca3b07af1ca2ad59c7e13d5330192f47
+NVS11_4OQ,/root/molgpka/redock/neutral/ligand_pdbqt/NVS11_4OQ.pdbqt,26,0,0,104889c8bc99b19a11705e6f891827507f2e09f223dc0b6a0abf2ac071ecc6f2
+NVS2_4OR,/root/molgpka/redock/neutral/ligand_pdbqt/NVS2_4OR.pdbqt,34,2,0,0bc386204a0f81ebc29884fd6c50c15433de83a4d06f92560ed4c6d6e49f9809

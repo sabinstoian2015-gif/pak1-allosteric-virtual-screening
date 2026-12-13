@@ -1,0 +1,1355 @@
+script,table,item,value_in_table,independent_recomputation,status,source,method
+a1,A1,"V3 ranks of the 1,000 recomputed from the per-pose table that differ from the shipped ranks",2,2,PASS,shipped rank_consensus_clean_V3,G.rank_scored on the recomputed family
+a1,A1,top 200 of the recomputed V3 ranking equals the shipped top 200,1,1,PASS,shipped rank_consensus_clean_V3,set comparison
+a1,A1,p_gbsa max abs difference vs shipped (< 1e-3),True,True,PASS,shipped p_gbsa,recomputation
+a1,A1,C (minimum P_cons of the scored set) equals 0.503093194971,0.503093194971,0.503093194971,PASS,V3 table,min of p_cons over the scored set
+a1,A1,"variant G01: top-200 overlap with the primary ranking, recomputed vs shipped",191,191,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G01: number of compounds with an undefined score, recomputed vs shipped",0,0,PASS,shipped library variants table,same
+a1,A1,"variant G02: top-200 overlap with the primary ranking, recomputed vs shipped",199,199,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G02: number of compounds with an undefined score, recomputed vs shipped",1,1,PASS,shipped library variants table,same
+a1,A1,"variant G03: top-200 overlap with the primary ranking, recomputed vs shipped",195,195,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G03: number of compounds with an undefined score, recomputed vs shipped",87,87,PASS,shipped library variants table,same
+a1,A1,"variant G04: top-200 overlap with the primary ranking, recomputed vs shipped",186,186,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G04: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G05: top-200 overlap with the primary ranking, recomputed vs shipped",186,186,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G05: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G06: top-200 overlap with the primary ranking, recomputed vs shipped",194,194,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G06: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G07: top-200 overlap with the primary ranking, recomputed vs shipped",185,185,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G07: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G08: top-200 overlap with the primary ranking, recomputed vs shipped",199,199,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G08: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G09: top-200 overlap with the primary ranking, recomputed vs shipped",186,186,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G09: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G10: top-200 overlap with the primary ranking, recomputed vs shipped",187,187,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G10: number of compounds with an undefined score, recomputed vs shipped",35,35,PASS,shipped library variants table,same
+a1,A1,"variant G11: top-200 overlap with the primary ranking, recomputed vs shipped",188,188,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G11: number of compounds with an undefined score, recomputed vs shipped",57,57,PASS,shipped library variants table,same
+a1,A1,"variant G12: top-200 overlap with the primary ranking, recomputed vs shipped",189,189,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G12: number of compounds with an undefined score, recomputed vs shipped",38,38,PASS,shipped library variants table,same
+a1,A1,"variant G13: top-200 overlap with the primary ranking, recomputed vs shipped",186,186,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G13: number of compounds with an undefined score, recomputed vs shipped",78,78,PASS,shipped library variants table,same
+a1,A1,"variant G14: top-200 overlap with the primary ranking, recomputed vs shipped",189,189,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G14: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G15: top-200 overlap with the primary ranking, recomputed vs shipped",186,186,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G15: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G16: top-200 overlap with the primary ranking, recomputed vs shipped",185,185,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G16: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G17: top-200 overlap with the primary ranking, recomputed vs shipped",188,188,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G17: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G18: top-200 overlap with the primary ranking, recomputed vs shipped",139,139,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G18: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant G19: top-200 overlap with the primary ranking, recomputed vs shipped",145,145,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant G19: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant R1: top-200 overlap with the primary ranking, recomputed vs shipped",175,175,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant R1: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant R2: top-200 overlap with the primary ranking, recomputed vs shipped",130,130,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant R2: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant R3: top-200 overlap with the primary ranking, recomputed vs shipped",154,154,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant R3: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+a1,A1,"variant R4: top-200 overlap with the primary ranking, recomputed vs shipped",70,70,PASS,shipped library variants table,G.family/G.rank_scored with the variant specification
+a1,A1,"variant R4: number of compounds with an undefined score, recomputed vs shipped",17,17,PASS,shipped library variants table,same
+b1,T01,G01 shared with V3 top50,48,48,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G01 shared with V3 top100,97,97,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G01 shared with V3 top200,191,191,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G01 shared with V3 top500,488,488,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G01 shared with V2 top200,153,153,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G01 undefined S,0,0,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G01 Spearman with V3,0.9755,0.9755,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G01 share limited by MM-GBSA,0.173,0.173,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G02 shared with V3 top50,50,50,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G02 shared with V3 top100,100,100,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G02 shared with V3 top200,199,199,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G02 shared with V3 top500,495,495,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G02 shared with V2 top200,153,153,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G02 undefined S,1,1,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G02 Spearman with V3,0.9844,0.9844,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G02 share limited by MM-GBSA,0.176,0.176,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G03 shared with V3 top50,50,50,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G03 shared with V3 top100,98,98,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G03 shared with V3 top200,195,195,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G03 shared with V3 top500,476,476,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G03 shared with V2 top200,152,152,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G03 undefined S,87,87,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G03 Spearman with V3,0.9341,0.9341,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G03 share limited by MM-GBSA,0.253,0.253,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G04 shared with V3 top50,45,45,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G04 shared with V3 top100,92,92,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G04 shared with V3 top200,186,186,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G04 shared with V3 top500,488,488,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G04 shared with V2 top200,155,155,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G04 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G04 Spearman with V3,0.9874,0.9874,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G04 share limited by MM-GBSA,0.186,0.186,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G05 shared with V3 top50,44,44,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G05 shared with V3 top100,92,92,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G05 shared with V3 top200,186,186,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G05 shared with V3 top500,488,488,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G05 shared with V2 top200,155,155,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G05 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G05 Spearman with V3,0.9876,0.9876,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G05 share limited by MM-GBSA,0.183,0.183,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G06 shared with V3 top50,48,48,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G06 shared with V3 top100,98,98,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G06 shared with V3 top200,194,194,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G06 shared with V3 top500,499,499,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G06 shared with V2 top200,154,154,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G06 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G06 Spearman with V3,0.9979,0.9979,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G06 share limited by MM-GBSA,0.197,0.197,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G07 shared with V3 top50,43,43,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G07 shared with V3 top100,90,90,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G07 shared with V3 top200,185,185,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G07 shared with V3 top500,488,488,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G07 shared with V2 top200,152,152,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G07 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G07 Spearman with V3,0.9821,0.982,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G07 share limited by MM-GBSA,0.184,0.184,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G08 shared with V3 top50,50,50,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G08 shared with V3 top100,100,100,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G08 shared with V3 top200,199,199,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G08 shared with V3 top500,499,499,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G08 shared with V2 top200,153,153,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G08 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G08 Spearman with V3,0.9986,0.9986,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G08 share limited by MM-GBSA,0.191,0.191,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G09 shared with V3 top50,45,45,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G09 shared with V3 top100,95,95,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G09 shared with V3 top200,186,186,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G09 shared with V3 top500,484,484,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G09 shared with V2 top200,149,149,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G09 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G09 Spearman with V3,0.9759,0.9759,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G09 share limited by MM-GBSA,0.193,0.193,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G10 shared with V3 top50,45,45,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G10 shared with V3 top100,94,94,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G10 shared with V3 top200,187,187,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G10 shared with V3 top500,483,483,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G10 shared with V2 top200,152,152,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G10 undefined S,35,35,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G10 Spearman with V3,0.9642,0.9642,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G10 share limited by MM-GBSA,0.215,0.215,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G11 shared with V3 top50,46,46,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G11 shared with V3 top100,93,93,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G11 shared with V3 top200,188,188,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G11 shared with V3 top500,481,481,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G11 shared with V2 top200,149,149,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G11 undefined S,57,57,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G11 Spearman with V3,0.9493,0.9493,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G11 share limited by MM-GBSA,0.222,0.222,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G12 shared with V3 top50,46,46,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G12 shared with V3 top100,94,94,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G12 shared with V3 top200,189,189,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G12 shared with V3 top500,486,486,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G12 shared with V2 top200,155,155,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G12 undefined S,38,38,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G12 Spearman with V3,0.9648,0.9648,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G12 share limited by MM-GBSA,0.212,0.212,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G13 shared with V3 top50,43,43,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G13 shared with V3 top100,93,93,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G13 shared with V3 top200,186,186,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G13 shared with V3 top500,464,464,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G13 shared with V2 top200,153,153,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G13 undefined S,78,78,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G13 Spearman with V3,0.9218,0.9218,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G13 share limited by MM-GBSA,0.25,0.25,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G14 shared with V3 top50,47,47,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G14 shared with V3 top100,95,95,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G14 shared with V3 top200,189,189,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G14 shared with V3 top500,489,489,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G14 shared with V2 top200,153,153,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G14 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G14 Spearman with V3,0.9859,0.9859,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G14 share limited by MM-GBSA,0.188,0.188,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G15 shared with V3 top50,44,44,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G15 shared with V3 top100,90,90,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G15 shared with V3 top200,186,186,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G15 shared with V3 top500,485,485,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G15 shared with V2 top200,154,154,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G15 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G15 Spearman with V3,0.9779,0.9779,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G15 share limited by MM-GBSA,0.194,0.194,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G16 shared with V3 top50,48,48,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G16 shared with V3 top100,96,96,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G16 shared with V3 top200,185,185,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G16 shared with V3 top500,483,483,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G16 shared with V2 top200,152,152,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G16 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G16 Spearman with V3,0.9769,0.9769,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G16 share limited by MM-GBSA,0.183,0.183,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G17 shared with V3 top50,42,42,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G17 shared with V3 top100,85,85,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G17 shared with V3 top200,188,188,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G17 shared with V3 top500,473,473,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G17 shared with V2 top200,143,143,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G17 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G17 Spearman with V3,0.9865,0.9865,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G17 share limited by MM-GBSA,0.262,0.262,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G18 shared with V3 top50,25,25,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G18 shared with V3 top100,57,57,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G18 shared with V3 top200,139,139,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G18 shared with V3 top500,381,381,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G18 shared with V2 top200,130,130,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G18 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G18 Spearman with V3,0.7095,0.7095,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G18 share limited by MM-GBSA,0.19,0.19,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,G19 shared with V3 top50,26,26,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G19 shared with V3 top100,62,62,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G19 shared with V3 top200,145,145,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G19 shared with V3 top500,393,393,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,G19 shared with V2 top200,135,135,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G19 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,G19 Spearman with V3,0.7547,0.7547,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,G19 share limited by MM-GBSA,0.19,0.19,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,R1 shared with V3 top50,38,38,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R1 shared with V3 top100,83,83,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R1 shared with V3 top200,175,175,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R1 shared with V3 top500,463,463,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R1 shared with V2 top200,156,156,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,R1 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,R1 Spearman with V3,0.9075,0.9075,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,R1 share limited by MM-GBSA,0.194,0.194,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,R2 shared with V3 top50,25,25,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R2 shared with V3 top100,55,55,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R2 shared with V3 top200,130,130,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R2 shared with V3 top500,297,297,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R2 shared with V2 top200,96,96,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,R2 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,R2 Spearman with V3,0.5348,0.5348,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,R2 share limited by MM-GBSA,0.606,0.606,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,R3 shared with V3 top50,38,38,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R3 shared with V3 top100,76,76,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R3 shared with V3 top200,154,154,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R3 shared with V3 top500,448,448,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R3 shared with V2 top200,194,194,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,R3 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,R3 Spearman with V3,0.8857,0.8857,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,R3 share limited by MM-GBSA,0.19,0.19,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,R4 shared with V3 top50,3,3,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R4 shared with V3 top100,18,18,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R4 shared with V3 top200,70,70,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R4 shared with V3 top500,297,297,PASS,V3/sensitivity/variants_overview.csv,re-run of gbsa_core.family/rank_scored on the shipped per-pose table vs shipped overview
+b1,T01,R4 shared with V2 top200,49,49,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,R4 undefined S,17,17,PASS,V3/sensitivity/variants_overview.csv,same
+b1,T01,R4 Spearman with V3,0.3138,0.3138,PASS,V3/sensitivity/variants_overview.csv,Spearman of rank vectors; tolerance 3e-3 (shipped per-pose dG rounded to 4 decimals)
+b1,T01,R4 share limited by MM-GBSA,0.19,0.19,PASS,V3/sensitivity/variants_overview.csv,weakest_axis contains mmgbsa; tolerance 2e-3
+b1,T01,stability index: V3 top-200 members in >= 16 of 20 rankings,178,178,PASS,manuscript Section 3.4 / V3 README Section 5,recomputed from the 20 rank vectors
+b1,T01,compounds with n_gbsa_variants_top200 >= 16 among V3 top 200 (shipped column),178,178,PASS,V3 ranking_consensus.csv n_gbsa_variants_top200,column count
+b1,T02,overlap with final top200: Raw Vina score (most favorable of the four receptors),28,28,PASS,"V3 ranking_consensus.csv (Tier 1, n=5,011)",pandas stable sort vs numpy lexsort
+b1,T02,overlap with final top200: Best per-receptor Z-score (no size/logP correction),25,25,PASS,"V3 ranking_consensus.csv (Tier 1, n=5,011)",pandas stable sort vs numpy lexsort
+b1,T02,overlap with final top200: Size- and logP-corrected docking score (P_dock axis),29,29,PASS,"V3 ranking_consensus.csv (Tier 1, n=5,011)",pandas stable sort vs numpy lexsort
+b1,T02,overlap with final top200: Interaction contacts alone (P_contact axis),42,42,PASS,"V3 ranking_consensus.csv (Tier 1, n=5,011)",pandas stable sort vs numpy lexsort
+b1,T02,overlap with final top200: Geometric pose score alone (P_geo axis),42,42,PASS,"V3 ranking_consensus.csv (Tier 1, n=5,011)",pandas stable sort vs numpy lexsort
+b1,T02,"overlap with final top200: Two axes: min(P_dock, P_contact)",63,63,PASS,"V3 ranking_consensus.csv (Tier 1, n=5,011)",pandas stable sort vs numpy lexsort
+b1,T02,"overlap with final top200: Three-axis first-stage consensus: min(P_dock, P_contact, P_geo)",153,153,PASS,"V3 ranking_consensus.csv (Tier 1, n=5,011)",pandas stable sort vs numpy lexsort
+b1,T02,"overlap raw Vina (reported in V3/PGEO audit, 28)",28,28,PASS,PAK1_PGEO_TEST/AUDIT_manuscript_v5.md + earlier verification,earlier analysis
+b1,T02,overlap size-corrected Z (29),29,29,PASS,same,earlier analysis
+b1,T02,"overlap min(Pdock,Pcont) (63)",63,63,PASS,same,earlier analysis
+b1,T02,overlap three-axis stage 1 (153; manuscript Section 3.4),153,153,PASS,manuscript,text statement
+b2,T03a,"Tier 1 (n=5,011) p_dock mean",0.5,0.5,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed from V3 table
+b2,T03a,"Tier 1 (n=5,011) p_dock sd",0.289,0.289,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed (ddof=1) from V3 table
+b2,T03a,"Tier 1 (n=5,011) p_dock distinct",4431,4431,PASS,PGEO_TEST stats_A_axis_geometry.csv,nunique
+b2,T03a,"Tier 1 (n=5,011) p_cont mean",0.5,0.5,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed from V3 table
+b2,T03a,"Tier 1 (n=5,011) p_cont sd",0.287,0.287,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed (ddof=1) from V3 table
+b2,T03a,"Tier 1 (n=5,011) p_cont distinct",17,17,PASS,PGEO_TEST stats_A_axis_geometry.csv,nunique
+b2,T03a,"Tier 1 (n=5,011) p_geo mean",0.5,0.5,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed from V3 table
+b2,T03a,"Tier 1 (n=5,011) p_geo sd",0.156,0.156,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed (ddof=1) from V3 table
+b2,T03a,"Tier 1 (n=5,011) p_geo distinct",431,431,PASS,PGEO_TEST stats_A_axis_geometry.csv,nunique
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_dock mean",0.773,0.773,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed from V3 table
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_dock sd",0.144,0.144,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed (ddof=1) from V3 table
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_dock distinct",960,960,PASS,PGEO_TEST stats_A_axis_geometry.csv,nunique
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_cont mean",0.755,0.755,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed from V3 table
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_cont sd",0.159,0.159,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed (ddof=1) from V3 table
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_cont distinct",9,9,PASS,PGEO_TEST stats_A_axis_geometry.csv,nunique
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_geo mean",0.637,0.637,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed from V3 table
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_geo sd",0.085,0.085,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed (ddof=1) from V3 table
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_geo distinct",164,164,PASS,PGEO_TEST stats_A_axis_geometry.csv,nunique
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_gbsa mean",0.748,0.748,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed from V3 table
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_gbsa sd",0.146,0.146,PASS,PGEO_TEST stats_A_axis_geometry.csv,recomputed (ddof=1) from V3 table
+b2,T03a,"MM-GBSA-scored set (n=1,000) p_gbsa distinct",979,979,PASS,PGEO_TEST stats_A_axis_geometry.csv,nunique
+b2,T03c,"rho(geo_mean_cons5, P_geo)",0.678,0.678,PASS,PGEO_TEST component_overlap.csv,scipy spearmanr on V3 table
+b2,T03c,"rho(geo_mean_cons5, P_contact)",0.437,0.437,PASS,PGEO_TEST component_overlap.csv,same
+b2,T03c,"rho(geo_mean_cons5, P_contact) second route",0.437,0.437,PASS,PGEO_TEST component_overlap.csv,Pearson of average ranks (numpy)
+b2,T03c,"rho(geo_in_pocket_nrec, P_geo)",0.772,0.772,PASS,PGEO_TEST component_overlap.csv,scipy spearmanr on V3 table
+b2,T03c,"rho(geo_in_pocket_nrec, P_contact)",0.192,0.192,PASS,PGEO_TEST component_overlap.csv,same
+b2,T03c,"rho(geo_in_pocket_nrec, P_contact) second route",0.192,0.192,PASS,PGEO_TEST component_overlap.csv,Pearson of average ranks (numpy)
+b2,T03c,"rho(geo_anchor_nrec, P_geo)",0.27,0.27,PASS,PGEO_TEST component_overlap.csv,scipy spearmanr on V3 table
+b2,T03c,"rho(geo_anchor_nrec, P_contact)",0.096,0.096,PASS,PGEO_TEST component_overlap.csv,same
+b2,T03c,"rho(geo_anchor_nrec, P_contact) second route",0.096,0.096,PASS,PGEO_TEST component_overlap.csv,Pearson of average ranks (numpy)
+b2,T03c,"rho(pose_agree_2A, P_geo)",0.592,0.592,PASS,PGEO_TEST component_overlap.csv,scipy spearmanr on V3 table
+b2,T03c,"rho(pose_agree_2A, P_contact)",-0.012,-0.012,PASS,PGEO_TEST component_overlap.csv,same
+b2,T03c,"rho(pose_agree_2A, P_contact) second route",-0.012,-0.012,PASS,PGEO_TEST component_overlap.csv,Pearson of average ranks (numpy)
+b2,T04,P_geo reproduced from the four descriptor percentiles (max |diff|),4.991562718714704e-13,0.0,PASS,V3 table p_geo,mean of four average-rank percentiles / N
+b2,T04a,current P_geo (mean of four percentiles): shared top200 (reported 200),200,200,PASS,PGEO_TEST library_variants_stage1_top200.csv,independent re-implementation with explicit tie-break keys (+ligand_id)
+b2,T04a,current P_geo (mean of four percentiles): limiting geometry count,170,170,PASS,PGEO_TEST library_variants_stage1_top200.csv,idxmin of the three axes
+b2,T04a,current P_geo (mean of four percentiles): SD of axis,0.156,0.156,PASS,PGEO_TEST library_variants_stage1_top200.csv,std ddof=1
+b2,T04a,without the Glu315-anchor descriptor (three terms): shared top200 (reported 151),151,151,PASS,PGEO_TEST library_variants_stage1_top200.csv,independent re-implementation with explicit tie-break keys (+ligand_id)
+b2,T04a,without the Glu315-anchor descriptor (three terms): limiting geometry count,119,119,PASS,PGEO_TEST library_variants_stage1_top200.csv,idxmin of the three axes
+b2,T04a,without the Glu315-anchor descriptor (three terms): SD of axis,0.2,0.2,PASS,PGEO_TEST library_variants_stage1_top200.csv,std ddof=1
+b2,T04a,occupancy + agreement only (two terms): shared top200 (reported 135),135,135,PASS,PGEO_TEST library_variants_stage1_top200.csv,independent re-implementation with explicit tie-break keys (+ligand_id)
+b2,T04a,occupancy + agreement only (two terms): limiting geometry count,150,150,PASS,PGEO_TEST library_variants_stage1_top200.csv,idxmin of the three axes
+b2,T04a,occupancy + agreement only (two terms): SD of axis,0.223,0.223,PASS,PGEO_TEST library_variants_stage1_top200.csv,std ddof=1
+b2,T04a,"occupancy + agreement only, re-percentiled: shared top200 (reported 134)",134,134,PASS,PGEO_TEST library_variants_stage1_top200.csv,independent re-implementation with explicit tie-break keys (+ligand_id)
+b2,T04a,"occupancy + agreement only, re-percentiled: limiting geometry count",67,67,PASS,PGEO_TEST library_variants_stage1_top200.csv,idxmin of the three axes
+b2,T04a,"occupancy + agreement only, re-percentiled: SD of axis",0.286,0.286,PASS,PGEO_TEST library_variants_stage1_top200.csv,std ddof=1
+b2,T04a,cross-receptor agreement only: shared top200 (reported 115),115,115,PASS,PGEO_TEST library_variants_stage1_top200.csv,independent re-implementation with explicit tie-break keys (+ligand_id)
+b2,T04a,cross-receptor agreement only: limiting geometry count,159,159,PASS,PGEO_TEST library_variants_stage1_top200.csv,idxmin of the three axes
+b2,T04a,cross-receptor agreement only: SD of axis,0.257,0.257,PASS,PGEO_TEST library_variants_stage1_top200.csv,std ddof=1
+b2,T04a,balanced variant: top 200 identical to the shipped rank_consensus_balanced_clean top 200,200,200,PASS,V3 table rank_consensus_balanced_clean,independent re-implementation vs shipped column
+b2,T04a,balanced variant: shared with the stage-1 top 200 (manuscript/AUDIT 159),159,159,PASS,PGEO_TEST AUDIT_manuscript_v5.md,reported number
+b2,T04a,current P_geo variant equals the shipped V2 top 200 (shared = 200),200,200,PASS,V3 table rank_consensus_clean,reproduction of the shipped stage-1 ranking
+b2,T04a,"balanced variant, stage 1 (manuscript/AUDIT: 159)",159,159,PASS,PAK1_PGEO_TEST/AUDIT_manuscript_v5.md,reported number
+b2,T04b,V3 top 200 reproduced from min of four axes,200,200,PASS,V3 table rank_consensus_clean_V3,min4 + pipeline tie-break
+b2,T04b,balanced final: shared with V3 top 200 (2 Nov report: 144),144,144,PASS,PGEO_TEST REPORT_stats_and_plan.md / stats_B,independent re-implementation
+b2,T04b,limiting counts primary: P_geo 120,120,120,PASS,manuscript Section 3.4,idxmin in AX order
+b2,T04b,limiting counts primary: P_contact 34,34,34,PASS,manuscript,idxmin
+b2,T04b,limiting counts primary: P_dock 23,23,23,PASS,manuscript,idxmin
+b2,T04b,limiting counts primary: P_gbsa 23,23,23,PASS,manuscript,idxmin
+b2,T04b,balanced limiting: P_gbsa 67,67,67,PASS,PGEO_TEST stats_run_log.txt,idxmin
+b2,T04b,balanced limiting: P_dock 53,53,53,PASS,PGEO_TEST stats_run_log.txt,idxmin
+b2,T04b,balanced limiting: P_geo 46,46,46,PASS,PGEO_TEST stats_run_log.txt,idxmin
+b2,T04b,balanced limiting: P_cont 34,34,34,PASS,PGEO_TEST stats_run_log.txt,idxmin
+b2,T04c,"rho(geo_mean_cons5,plip_contacts_mean8)",0.437,0.437,PASS,V3 table (Tier 1),scipy spearmanr vs numpy Pearson of average ranks
+b2,T04c,"rho(geo_mean_cons5,plip_cons5_mean)",0.463,0.463,PASS,V3 table (Tier 1),scipy spearmanr vs numpy Pearson of average ranks
+b2,T04c,"rho(geo_mean_cons5,contacts_3_nonconserved)",0.098,0.098,PASS,V3 table (Tier 1),scipy spearmanr vs numpy Pearson of average ranks
+b2,T04c,"rho(plip_contacts_mean8,plip_cons5_mean)",0.877,0.877,PASS,V3 table (Tier 1),scipy spearmanr vs numpy Pearson of average ranks
+b2,T04c,"rho(p_cont,p_geo)",0.31,0.31,PASS,V3 table (Tier 1),scipy spearmanr vs numpy Pearson of average ranks
+b2,T04c,"rho(p_cont,p_dock)",0.175,0.175,PASS,V3 table (Tier 1),scipy spearmanr vs numpy Pearson of average ranks
+b2,T04c,"rho(p_geo,p_dock)",0.198,0.198,PASS,V3 table (Tier 1),scipy spearmanr vs numpy Pearson of average ranks
+b3,T06,same 24 compounds in ids24.txt,1,1,PASS,ids24.txt,set equality with ids24.txt
+b3,T06,same 24 compounds in per_receptor_redock_24.csv,1,1,PASS,per_receptor_redock_24.csv,set equality with ids24.txt
+b3,T06,same 24 compounds in changes_24_compounds.csv,1,1,PASS,changes_24_compounds.csv,set equality with ids24.txt
+b3,T06,same 24 compounds in changed_compounds_24.csv,1,1,PASS,changed_compounds_24.csv,set equality with ids24.txt
+b3,T06,same 24 compounds in redock24_scores_long.csv,1,1,PASS,redock24_scores_long.csv,set equality with ids24.txt
+b3,T06,same 24 compounds in V3 table gbsa_status = scored (V2 re-docked state),1,1,PASS,V3 table gbsa_status = scored (V2 re-docked state),set equality with ids24.txt
+b3,T06,same 24 compounds in V3 table protonation_v2_update non-empty,1,1,PASS,V3 table protonation_v2_update non-empty,set equality with ids24.txt
+b3,T06,batch reproducibility column equals shipped search_noise column (max abs diff),1.5629858518551032e-15,0.0,PASS,V2_changes/per_receptor_redock_24.csv,recomputed from the three score columns
+b3,T06,protonation effect column equals shipped change_V2_vs_same_state_redock (max abs diff),1.4493614641786223e-15,0.0,PASS,V2_changes/per_receptor_redock_24.csv,recomputed
+b3,T06,combined column equals shipped change_V2_vs_11Oct (max abs diff),1.4641066137244252e-15,0.0,PASS,V2_changes/per_receptor_redock_24.csv,recomputed
+b3,T06,"same-state re-dock scores equal redock24_scores_long (set=base), max abs diff",0.0,0.0,PASS,PROTONATION_V2/redock24/redock24_scores_long.csv,"join on (id, receptor)"
+b3,T06,"V2-state re-dock scores equal redock24_scores_long (set=v2), max abs diff",0.0,0.0,PASS,PROTONATION_V2/redock24/redock24_scores_long.csv,"join on (id, receptor)"
+b3,T06,"11-Oct column equals the original library score (V2 inputs/library_flags_and_pose_metrics_all_6996.csv), max abs diff",0.0,0.0,PASS,V2 inputs/library_flags_and_pose_metrics_all_6996.csv,"lookup by (ligand, receptor)"
+b3,T06,V2-state column equals the score held in the V3 table for the 24 (max abs diff),0.0,0.0,PASS,V3 ranking_consensus.csv vina_<receptor>,"lookup by (ligand, receptor)"
+b3,T06b,(a) SD of differences (paper: 0.077),0.0766,0.077,PASS,manuscript Methods/Results; V2 README 0.5,population SD of 96 differences
+b3,T06b,(a) max |difference| (paper: 0.442),0.442,0.442,PASS,same,max
+b3,T06b,(b) mean |difference| (REPORT_redock24: 0.095),0.095,0.095,PASS,REPORT_redock24.txt,mean
+b3,T06b,(b) max |difference| (REPORT_redock24: 0.755),0.755,0.755,PASS,REPORT_redock24.txt,max
+b3,T06b,(b) pairs with |change| > 0.2 (REPORT: 17),17,17,PASS,REPORT_redock24.txt,count
+b3,T06b,(b) pairs with |change| > 0.5 (REPORT: 1),1,1,PASS,REPORT_redock24.txt,count
+b3,T06b,(a) mean (REPORT_redock24: -0.008),-0.008,-0.008,PASS,REPORT_redock24.txt,mean
+b3,T06b,(a) pairs with |diff| > 0.1 (REPORT: 5),5,5,PASS,REPORT_redock24.txt,count
+b3,T06b,(b) SD (earlier verification: 0.164),0.1635,0.164,PASS,earlier session / V2 README,"population SD, rounded to 3 decimals"
+b3,T06,24 compounds: tier 2 count (V3 README: 20),20,20,PASS,V3 README Section 6,count
+b3,T06,24 compounds: tier 3 count (V3 README: 4),4,4,PASS,V3 README Section 6,count
+b3,T06,would-sit position V2 for F571-0001 (V3 README Section 6),3,3,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for C800-0017 (V3 README Section 6),8,8,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for G199-0607 (V3 README Section 6),51,51,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for C766-0003 (V3 README Section 6),140,140,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for E200-0101 (V3 README Section 6),142,142,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for G417-0070 (V3 README Section 6),338,338,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for P684-3415 (V3 README Section 6),378,378,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for F269-0049 (V3 README Section 6),535,535,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for G199-0067 (V3 README Section 6),673,673,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for A0061211 (V3 README Section 6),897,897,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for C200-7613 (V3 README Section 6),1169,1169,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for P163-0138 (V3 README Section 6),1263,1263,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for C365-0052 (V3 README Section 6),1268,1268,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for C365-0001 (V3 README Section 6),1268,1268,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for E543-0295 (V3 README Section 6),2042,2042,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,would-sit position V2 for E200-0022 (V3 README Section 6),2228,2228,PASS,V3 README Section 6 table / build_v3.py README_V2_WOULD_SIT,"lexicographic count over the 5,011 Tier-1 compounds"
+b3,T06,24 compounds that would sit in the V2 top 200 (V3 README: 5),5,5,PASS,V3 README Section 6,recomputed
+b3,T06,24 compounds that would sit in the V3 top 200 (V3 README: 3),3,3,PASS,V3 README Section 6,recomputed
+b4,T07,c3 mean dG over four receptors equals the mean of the four listed energies,-49.72,-49.72,PASS,V3 controls_six_binders.csv,arithmetic mean
+b4,T07,c3 molecular weight (RDKit MolWt) equals the sum of atomic masses of the explicit-hydrogen structure (Da),479.9,479.9,PASS,parent_smiles,two routes: MolWt vs sum of atom masses
+b4,T07,c3 heavy-atom count of the parent structure equals the controls file,33,33,PASS,V3 controls_six_binders.csv,RDKit vs file
+b4,T07,c3 IC50 equals the controls file,5.2,5.2,PASS,V3 controls_six_binders.csv,lookup
+b4,T07,c3 IC50 equals the conformer/known-binder files,5.2,5.2,PASS,V2 reference/known_binders_would_rank.csv,lookup
+b4,T07,c2 mean dG over four receptors equals the mean of the four listed energies,-50.18,-50.18,PASS,V3 controls_six_binders.csv,arithmetic mean
+b4,T07,c2 molecular weight (RDKit MolWt) equals the sum of atomic masses of the explicit-hydrogen structure (Da),458.0,458.0,PASS,parent_smiles,two routes: MolWt vs sum of atom masses
+b4,T07,c2 heavy-atom count of the parent structure equals the controls file,32,32,PASS,V3 controls_six_binders.csv,RDKit vs file
+b4,T07,c2 IC50 equals the controls file,18.0,18.0,PASS,V3 controls_six_binders.csv,lookup
+b4,T07,c2 IC50 equals the conformer/known-binder files,18.0,18.0,PASS,V2 reference/known_binders_would_rank.csv,lookup
+b4,T07,c13 mean dG over four receptors equals the mean of the four listed energies,-50.85,-50.85,PASS,V3 controls_six_binders.csv,arithmetic mean
+b4,T07,c13 molecular weight (RDKit MolWt) equals the sum of atomic masses of the explicit-hydrogen structure (Da),459.0,459.0,PASS,parent_smiles,two routes: MolWt vs sum of atom masses
+b4,T07,c13 heavy-atom count of the parent structure equals the controls file,32,32,PASS,V3 controls_six_binders.csv,RDKit vs file
+b4,T07,c13 IC50 equals the controls file,190.0,190.0,PASS,V3 controls_six_binders.csv,lookup
+b4,T07,c13 IC50 equals the conformer/known-binder files,190.0,190.0,PASS,V2 reference/known_binders_would_rank.csv,lookup
+b4,T07,c11 mean dG over four receptors equals the mean of the four listed energies,-48.9,-48.9,PASS,V3 controls_six_binders.csv,arithmetic mean
+b4,T07,c11 molecular weight (RDKit MolWt) equals the sum of atomic masses of the explicit-hydrogen structure (Da),372.9,372.9,PASS,parent_smiles,two routes: MolWt vs sum of atom masses
+b4,T07,c11 heavy-atom count of the parent structure equals the controls file,26,26,PASS,V3 controls_six_binders.csv,RDKit vs file
+b4,T07,c11 IC50 equals the controls file,323.0,323.0,PASS,V3 controls_six_binders.csv,lookup
+b4,T07,c11 IC50 equals the conformer/known-binder files,323.0,323.0,PASS,V2 reference/known_binders_would_rank.csv,lookup
+b4,T07,c5 mean dG over four receptors equals the mean of the four listed energies,-41.31,-41.31,PASS,V3 controls_six_binders.csv,arithmetic mean
+b4,T07,c5 molecular weight (RDKit MolWt) equals the sum of atomic masses of the explicit-hydrogen structure (Da),358.8,358.8,PASS,parent_smiles,two routes: MolWt vs sum of atom masses
+b4,T07,c5 heavy-atom count of the parent structure equals the controls file,25,25,PASS,V3 controls_six_binders.csv,RDKit vs file
+b4,T07,c5 IC50 equals the controls file,900.0,900.0,PASS,V3 controls_six_binders.csv,lookup
+b4,T07,c5 IC50 equals the conformer/known-binder files,900.0,900.0,PASS,V2 reference/known_binders_would_rank.csv,lookup
+b4,T07,c1 mean dG over four receptors equals the mean of the four listed energies,-44.37,-44.37,PASS,V3 controls_six_binders.csv,arithmetic mean
+b4,T07,c1 molecular weight (RDKit MolWt) equals the sum of atomic masses of the explicit-hydrogen structure (Da),328.4,328.4,PASS,parent_smiles,two routes: MolWt vs sum of atom masses
+b4,T07,c1 heavy-atom count of the parent structure equals the controls file,24,24,PASS,V3 controls_six_binders.csv,RDKit vs file
+b4,T07,c1 IC50 equals the controls file,12000.0,12000.0,PASS,V3 controls_six_binders.csv,lookup
+b4,T07,c1 IC50 equals the conformer/known-binder files,12000.0,12000.0,PASS,V2 reference/known_binders_would_rank.csv,lookup
+b4,T07,c3 mean dG equals manuscript Appendix Table A1,-49.7162,-49.72,PASS,manuscript Appendix Table A1,transcribed from the manuscript
+b4,T07,c2 mean dG equals manuscript Appendix Table A1,-50.1768,-50.18,PASS,manuscript Appendix Table A1,transcribed from the manuscript
+b4,T07,c13 mean dG equals manuscript Appendix Table A1,-50.852,-50.85,PASS,manuscript Appendix Table A1,transcribed from the manuscript
+b4,T07,c11 mean dG equals manuscript Appendix Table A1,-48.8977,-48.9,PASS,manuscript Appendix Table A1,transcribed from the manuscript
+b4,T07,c5 mean dG equals manuscript Appendix Table A1,-41.3104,-41.31,PASS,manuscript Appendix Table A1,transcribed from the manuscript
+b4,T07,c1 mean dG equals manuscript Appendix Table A1,-44.3729,-44.37,PASS,manuscript Appendix Table A1,transcribed from the manuscript
+b4,T07b,rho for -dG_GB vs pIC50 (manuscript 0.714),0.714,0.714,PASS,manuscript Appendix A1,scipy spearmanr
+b4,T07b,asymptotic p (manuscript 0.111),0.111,0.111,PASS,manuscript Appendix A1,scipy spearmanr p-value
+b4,T07b,exact two-sided permutation p (earlier session: 0.136),0.136,0.136,PASS,earlier verification,720-permutation enumeration
+b4,T07b,S own-series-receptors-left-out rho (V3 README: 0.71),0.714,0.714,PASS,V3 README Section 4,scipy spearmanr
+b4,T07b,S all receptors rho (V3 README: 0.43),0.429,0.429,PASS,V3 README Section 4,scipy spearmanr
+b4,T07b,smallest significant |rho| at n=6 (V3 README: above 0.89 i.e. 0.886),0.8857142857142857,0.886,PASS,V3 README Section 4,exact enumeration
+b4,T07b,"exact p, second route (sum of squared rank differences)",0.136,0.136,PASS,recomputation,enumeration via d^2 formula vs correlation of permuted ranks
+b4,T07c,"one-sided p, docking Z (best of four receptors), independent conformers: Irwin-Hall vs Monte Carlo",0.002,0.002,PASS,recomputation,"closed form vs 400,000 draws"
+b4,T07c,"one-sided p, docking Z, independent conformers, own-series receptors left out: Irwin-Hall vs Monte Carlo",0.0,0.0,PASS,recomputation,"closed form vs 400,000 draws"
+b4,T07c,"one-sided p, docking Z, crystal-derived input (optimistic): Irwin-Hall vs Monte Carlo",0.0,0.0,PASS,recomputation,"closed form vs 400,000 draws"
+b4,T07c,"one-sided p, docking Z, crystal-derived input, own-series receptors left out: Irwin-Hall vs Monte Carlo",0.025,0.025,PASS,recomputation,"closed form vs 400,000 draws"
+b4,T07c,"AUC reported in PGEO_TEST stats_F: docking Z, independent conformers",0.83,0.83,PASS,PGEO_TEST stats_F_six_binders_enrichment.csv,recomputed from the rank positions
+b4,T07c,"AUC reported in PGEO_TEST stats_F: docking Z, independent, own receptors excluded",0.871,0.87,PASS,PGEO_TEST stats_F_six_binders_enrichment.csv,recomputed from the rank positions
+b4,T07c,"AUC reported in PGEO_TEST stats_F: docking Z, crystal-derived input",0.986,0.99,PASS,PGEO_TEST stats_F_six_binders_enrichment.csv,recomputed from the rank positions
+b4,T07c,"AUC reported in PGEO_TEST stats_F: docking Z, crystal-derived, own receptors excluded",0.728,0.73,PASS,PGEO_TEST stats_F_six_binders_enrichment.csv,recomputed from the rank positions
+b5,T05,"ligands whose four poses share the same atom order and bond graph (of 5,011)",5011,5011,PASS,V2 all-poses SDF,comparison of atomic numbers and bond lists across the four records
+b5,T05,"pipeline NN-RMSD recomputed from the SDF vs the shipped pairs.csv (max abs diff over 30,066 pair values, A)",0.0,0.0,PASS,V2 inputs/pairs.csv,replication of pose_agreement.py sym_rmsd on SDF coordinates (3-4 decimal rounding)
+b5,T05,"pose_agree_2A recomputed from SDF NN-RMSD equals the shipped column (compounds differing, of 5,011)",0,0,PASS,V3 table pose_agree_2A,star rule on recomputed NN-RMSD
+b5,T05,"atoms never chosen as nearest neighbor: set-based count equals bincount-based count (pairs differing, of 2,400)",0,0,PASS,recomputation,two implementations of the same count
+b5,T05,"ligands with a failed or non-converged atom-mapped RMSD (of 5,011)",0,0,PASS,RDKit CalcRMS,count of NaN
+b5,T05,pairs where atom-mapped RMSD < nearest-neighbor RMSD by more than 1e-3 A (must be 0),0,0,PASS,both metrics,lower-bound property of the nearest-neighbor metric
+b5,T05,pose_agree_3A recomputed from SDF NN-RMSD equals the shipped column (compounds differing that are NOT a pair value within 0.001 A of the 3.0 A cut-off),0,0,PASS,V3 table pose_agree_3A,star rule on recomputed NN-RMSD; SDF coordinates are rounded to 4 decimals so a pair at exactly 3.0000 can fall on either side
+b5,T05,"final top 200: compounds with all four poses in agreement within 2 A, pipeline metric (manuscript: 13)",13,13,PASS,manuscript Section 3.5,recomputed
+b5,T05,"final top 200: compounds with all four within 3 A, pipeline metric (earlier: 92)",92,92,PASS,earlier verification,recomputed
+b5,T05,final top 200: shipped pose_agree_2A == 4 count,13,13,PASS,V3 table,column count
+b5,T05,final top 200 with a crystal-pocket pose in all four receptors (166),166,166,PASS,earlier verification,value count
+b5,T05,final top 200 with a crystal-pocket pose in exactly three receptors (29),29,29,PASS,earlier verification,value count
+b5,T05,final top 200 with a crystal-pocket pose in exactly two receptors (5),5,5,PASS,earlier verification,value count
+b5,T05,final top 200: pose pairs whose nearest-neighbor matching is not one-to-one,1141,1141,PASS,first computation (ad hoc script),count
+b5,T05,final top 200: share of pose pairs not one-to-one (%),95.1,95.1,PASS,first computation (ad hoc script),share
+b5,T05,final top 200: median number of atoms never chosen per pair (both directions),23.0,23.0,PASS,first computation (ad hoc script),median
+b5,T05,final top 200: pairs within 2 A by the pipeline distance that are not one-to-one,257,257,PASS,first computation (ad hoc script),count
+b5,T05,all Tier-1 compounds: pose pairs whose nearest-neighbor matching is not one-to-one,29434,29434,PASS,first computation (ad hoc script),count
+b5,T05,all Tier-1 compounds: share of pose pairs not one-to-one (%),97.9,97.9,PASS,first computation (ad hoc script),share
+b5,T05,all Tier-1 compounds: median number of atoms never chosen per pair (both directions),27.0,27.0,PASS,first computation (ad hoc script),median
+b5,T05,all Tier-1 compounds: pairs within 2 A by the pipeline distance that are not one-to-one,2959,2959,PASS,first computation (ad hoc script),count
+b5,T05,worked example: explicit best-automorphism RMSD equals RDKit CalcRMS (A),6.355,6.355,PASS,recomputation,explicit automorphism minimum vs rdMolAlign.CalcRMS
+b5,T05,worked example: the selected pair is within 2.0 A by the pipeline distance (selection rule),1,1,PASS,selection rule,check
+b5,T05,worked example: it is the largest atom-mapped RMSD among the pipeline-agreeing pairs of the 15 best compounds,1,1,PASS,selection rule,check
+b5,T05,worked example: final rank,11,11,PASS,first computation (ad hoc script),value
+b5,T05,worked example: heavy atoms,31,31,PASS,first computation (ad hoc script),value
+b5,T05,worked example: atoms matched to a non-counterpart,27,27,PASS,first computation (ad hoc script),value
+b5,T05,worked example: atoms of the second pose never chosen,8,8,PASS,first computation (ad hoc script),value
+b5,T05,worked example: atoms of the first pose never chosen,9,9,PASS,first computation (ad hoc script),value
+b5,T05,worked example: graph automorphisms,1,1,PASS,first computation (ad hoc script),value
+b5,T05,worked example: pipeline distance (A),1.97,1.97,PASS,T05b,value
+b5,T05,worked example: atom-mapped RMSD (A),6.35,6.35,PASS,T05b,value
+b5,T05,independent automorphism-enumeration RMSD equals RDKit CalcRMS (share of 360 sampled pairs within 1e-3 A),1.0,1.0,PASS,recomputation on 60 random Tier-1 compounds,explicit graph-automorphism minimum vs rdMolAlign.CalcRMS
+b5b,T05d,"percentile of the mapped agreement (pandas vs scipy rankdata), max abs diff",0.0,0.0,PASS,recomputation,pandas rank(pct) vs scipy rankdata/N
+b5b,T05d,current P_geo reproduced (max abs diff),4.991562718714704e-13,0.0,PASS,V3 table,mean of four percentiles
+b5b,T05d,"current stage-1 top 200 reproduced with the same routine (shared with shipped, of 200)",200,200,PASS,V3 table rank_consensus_clean,same tie-break keys
+b5b,T05d,MM-GBSA percentile replicated from the scored set (max abs difference to the shipped p_gbsa),0.00026,0.0,PASS,V3 table p_gbsa,C + (1-C) x within-class percentile; undefined S -> C
+b5b,T05d,the four-axis score of a rescored compound never exceeds its three-axis score (bound that keeps the never-rescored entrants out of the final list),1,1,PASS,definition of the minimum,"check on all 1,000 rescored compounds"
+b5b,T05d,"compounds entering the new first-stage top 1,000 without MM-GBSA energies whose three-axis value reaches the final-200 threshold",0,0,PASS,recomputation,count
+b5b,T05d,"compounds entering the new first-stage top 1,000 that were never rescored",63,63,PASS,first computation (ad hoc script),count
+b5b,T05d,top 100 of the current final ranking that stay in the final 200,78,78,PASS,first computation (ad hoc script),count
+b5b,T05d,top 15 of the current final ranking that stay in the final 200,14,14,PASS,first computation (ad hoc script),count
+b5b,T05d,final 200 shared when the MM-GBSA percentiles are also recomputed (B),157,157,PASS,first computation (ad hoc script),count
+b5b,T05e,sum of compounds in the occupancy/agreement table equals 200,200,200,PASS,recomputation,count
+b6,T08,"library: distinct ring-containing frameworks (6,996 compounds)",4276,4276,PASS,manuscript Section 3.1,"RDKit MurckoScaffold on smiles_parent, non-isomeric"
+b6,T08,library: frameworks represented by one compound,3386,3386,PASS,manuscript,same
+b6,T08,library: singleton frameworks as % of frameworks,79.2,79.2,PASS,manuscript,ratio
+b6,T08,library: singleton frameworks as % of compounds,48.4,48.4,PASS,manuscript,ratio
+b6,T08,library: largest framework family,67,67,PASS,manuscript,count
+b6,T08,library: acyclic compounds without a ring framework,1,1,PASS,"manuscript (""one acyclic molecule"")",count of empty scaffold
+b6,T08,top 200: distinct frameworks,171,171,PASS,manuscript abstract/Section 3.5,same method
+b6,T08,top 200: single-compound frameworks,158,158,PASS,manuscript,count
+b6,T08,top 200: frameworks shared by two or more compounds,13,13,PASS,manuscript,count
+b6,T08,top 200: largest framework family,8,8,PASS,manuscript,count
+b6,T08,top 200: second largest framework family,7,7,PASS,manuscript,count
+b6,T08,"top 200: distinct frameworks, second route (a different SMILES: docked protonation state, non-isomeric)",171,171,PASS,recomputation,charged SMILES instead of neutral parent
+b6,T08,top-200 frameworks identical to any of the six reference frameworks,0,0,PASS,manuscript: none shared,string comparison of non-isomeric canonical framework SMILES
+b6,T08,"random Tier-1 subsets: mean number of frameworks (10,000 subsets of 200; seed 20261205)",183.7,183.8,PASS,manuscript,independent draw (own seed); Monte-Carlo SE of the mean 0.04
+b6,T08,random Tier-1 subsets: SD of the number of frameworks,4.1,4.1,PASS,manuscript,independent draw
+b6,T08,"expected number of frameworks in a random 200-subset, exact hypergeometric formula vs the simulation mean",183.75,183.74,PASS,analytic expectation,"sum over frameworks of 1 - C(N-n_f,200)/C(N,200)"
+b6,T08,compounds in multi-compound families of the top 200 (200 - 158 singletons - acyclic),42,42,PASS,recomputation,sum of family sizes
+b6,T08,"Tanimoto matrix of the top 200 (smiles_parent): numpy matrix route vs RDKit BulkTanimoto, max abs diff",2.942507781877879e-08,0.0,PASS,RDKit,two routes
+b6,T08,"Tanimoto matrix of the top 200 (smiles_docked_state): numpy matrix route vs RDKit BulkTanimoto, max abs diff",2.942507781877879e-08,0.0,PASS,RDKit,two routes
+b6,T08,"top 200: median pairwise Tanimoto (Morgan r2, 2048 bits, parent SMILES)",0.154,0.154,PASS,manuscript,matrix route
+b6,T08,top 200: median nearest-neighbor Tanimoto,0.428,0.428,PASS,manuscript,matrix route
+b6,T08,300 random Tier-1 subsets: mean of the median pairwise Tanimoto,0.142,0.142,PASS,manuscript,independent draw
+b6,T08,300 random Tier-1 subsets: mean of the median nearest-neighbor Tanimoto,0.38,0.38,PASS,manuscript,independent draw
+b6,T08,top 200: maximum Tanimoto similarity to any of the six references (not exceeding 0.286),0.286,0.286,PASS,manuscript,"Morgan r2 2048, parent SMILES"
+b7,T09,"complexes entering the correction fit (of 4,000)",3591,3591,PASS,manuscript Section 3.4,"in-pocket poses of the 1,000 scored compounds"
+b7,T09,anionic complexes in the fit,116,116,PASS,manuscript,count
+b7,T09,neutral complexes in the fit,3437,3437,PASS,manuscript,count
+b7,T09,cationic complexes in the fit,38,38,PASS,manuscript,count
+b7,T09,"median -dG anionic (kcal/mol), four-receptor pool",27.3,27.3,PASS,manuscript,median of -dG over the in-pocket complexes
+b7,T09,median -dG neutral,34.4,34.4,PASS,manuscript,same
+b7,T09,median -dG cationic,36.9,36.9,PASS,manuscript,same
+b7,T09,"scored set (1,000 compounds): anionic compounds",32,32,PASS,earlier verification,count
+b7,T09,scored set: cationic compounds,13,13,PASS,earlier verification,count
+b7,T09,"R2 of the correction model, 4zloA (%)",32.7,32.7,PASS,manuscript Section 3.4,OLS
+b7,T09,coefficients of the 4zloA fit equal gbsa_model_fit.csv (max abs diff over the 5 coefficients),1.8148324330002907e-05,0.0,PASS,V3 mmgbsa/gbsa_model_fit.csv,independent numpy lstsq vs shipped (shipped values are rounded to 4 decimals)
+b7,T09,4zloA: number of fitted poses equals gbsa_model_fit.csv,870,870,PASS,V3 mmgbsa/gbsa_model_fit.csv,count
+b7,T09,4zloA anionic (-1): raw mean difference equals offset + size part + logP part (identity),-5.701201,-5.701201,PASS,algebra of OLS with intercept and class dummies,exact identity (class residual means are zero)
+b7,T09,4zloA cationic (+1): raw mean difference equals offset + size part + logP part (identity),2.338315,2.338315,PASS,algebra of OLS with intercept and class dummies,exact identity (class residual means are zero)
+b7,T09,"R2 of the correction model, 4zjiA (%)",39.2,39.2,PASS,manuscript Section 3.4,OLS
+b7,T09,coefficients of the 4zjiA fit equal gbsa_model_fit.csv (max abs diff over the 5 coefficients),1.8543783864011232e-05,0.0,PASS,V3 mmgbsa/gbsa_model_fit.csv,independent numpy lstsq vs shipped (shipped values are rounded to 4 decimals)
+b7,T09,4zjiA: number of fitted poses equals gbsa_model_fit.csv,900,900,PASS,V3 mmgbsa/gbsa_model_fit.csv,count
+b7,T09,4zjiA anionic (-1): raw mean difference equals offset + size part + logP part (identity),-7.601899,-7.601899,PASS,algebra of OLS with intercept and class dummies,exact identity (class residual means are zero)
+b7,T09,4zjiA cationic (+1): raw mean difference equals offset + size part + logP part (identity),0.647768,0.647768,PASS,algebra of OLS with intercept and class dummies,exact identity (class residual means are zero)
+b7,T09,"R2 of the correction model, 4zjiD (%)",34.5,34.5,PASS,manuscript Section 3.4,OLS
+b7,T09,coefficients of the 4zjiD fit equal gbsa_model_fit.csv (max abs diff over the 5 coefficients),1.386774644895894e-05,0.0,PASS,V3 mmgbsa/gbsa_model_fit.csv,independent numpy lstsq vs shipped (shipped values are rounded to 4 decimals)
+b7,T09,4zjiD: number of fitted poses equals gbsa_model_fit.csv,848,848,PASS,V3 mmgbsa/gbsa_model_fit.csv,count
+b7,T09,4zjiD anionic (-1): raw mean difference equals offset + size part + logP part (identity),-6.343368,-6.343368,PASS,algebra of OLS with intercept and class dummies,exact identity (class residual means are zero)
+b7,T09,4zjiD cationic (+1): raw mean difference equals offset + size part + logP part (identity),4.209441,4.209441,PASS,algebra of OLS with intercept and class dummies,exact identity (class residual means are zero)
+b7,T09,"R2 of the correction model, 4zjjA (%)",49.0,49.0,PASS,manuscript Section 3.4,OLS
+b7,T09,coefficients of the 4zjjA fit equal gbsa_model_fit.csv (max abs diff over the 5 coefficients),6.970855601862169e-06,0.0,PASS,V3 mmgbsa/gbsa_model_fit.csv,independent numpy lstsq vs shipped (shipped values are rounded to 4 decimals)
+b7,T09,4zjjA: number of fitted poses equals gbsa_model_fit.csv,973,973,PASS,V3 mmgbsa/gbsa_model_fit.csv,count
+b7,T09,4zjjA anionic (-1): raw mean difference equals offset + size part + logP part (identity),-7.682062,-7.682062,PASS,algebra of OLS with intercept and class dummies,exact identity (class residual means are zero)
+b7,T09,4zjjA cationic (+1): raw mean difference equals offset + size part + logP part (identity),-0.111591,-0.111591,PASS,algebra of OLS with intercept and class dummies,exact identity (class residual means are zero)
+b7,T09,Figure 3a: n of 4ZLO-A complexes,870,870,PASS,manuscript Figure 3 legend,count
+b7,T09,"Figure 3a: Spearman of heavy atoms with -dG, 4ZLO-A",0.496,0.5,PASS,manuscript Figure 3 legend,Spearman
+b7,T09,"Figure 3b: Spearman of heavy atoms with the residual, 4ZLO-A",-0.008,-0.01,PASS,manuscript Figure 3 legend,Spearman
+b7,T09,"range of raw Spearman rho(heavy atoms, -dG) over four receptors: minimum (manuscript: 0.50)",0.496,0.5,PASS,manuscript,Spearman
+b7,T09,"range of raw Spearman rho(heavy atoms, -dG) over four receptors: maximum (manuscript: 0.66)",0.664,0.66,PASS,manuscript,Spearman
+b7,T09,"largest |Spearman rho(heavy atoms, residual)| over four receptors (manuscript: about 0.03 or less)",0.031,0.03,PASS,manuscript,Spearman
+b7,T09,scored compounds with fewer than two in-pocket receptors (undefined MM-GBSA score),17,17,PASS,manuscript,count
+b7,T09,p_gbsa minimum (= C),0.5031,0.5031,PASS,manuscript,min
+b7,T09,p_gbsa maximum,1.0,1.0,PASS,manuscript,max
+b7,T09,"p_gbsa median over the 1,000 scored compounds",0.748,0.748,PASS,manuscript,median
+b7,T09,scored compounds with at least two in-pocket receptors,983,983,PASS,manuscript,count
+b7,T09,G04: shared top-200 recomputed here equals T01 (and the shipped overlap),186,186,PASS,T01,same routine
+b7,T09,G05: shared top-200 recomputed here equals T01 (and the shipped overlap),186,186,PASS,T01,same routine
+b7,T09,G08: shared top-200 recomputed here equals T01 (and the shipped overlap),199,199,PASS,T01,same routine
+b7,T09,"offset-invariance: with class-wise percentiles the charge dummies act only through the slopes (extra variant overlap is reported, not asserted)",198,198,PASS,recomputation,recorded
+b8,T10,vendor copy of 03_assay_flags.py is byte-identical to the release script (SHA-256 equal; 1 = yes),1,1,PASS,<PROJECT_ROOT>/pak1-consensus-scoring/scripts/03_assay_flags.py,SHA-256
+b8,T10,selftest of the release script (failures),0,0,PASS,03_assay_flags.py --selftest,run unmodified under RDKit 2026.09.3
+b8,T10,number of custom SMARTS rules in the script (all compile),35,35,PASS,script,AST parse vs compiled dictionary
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in verdict (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in score (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in pains (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in brenk (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in nih (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in michael_acceptor (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in reactive (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in thiol_reactive (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in coumarin (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in luciferase_chemotype (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in redox_cycler (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in chelator (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in dye_like (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in aggregator_risk (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"re-run of 03_assay_flags.py vs shipped table: compounds differing in large_fused_aromatic (of 6,996)",0,0,PASS,V3 ranking_consensus.csv,unmodified script re-run on parent_neutral_smiles
+b8,T10,"table logP equals RDKit Wildman-Crippen logP of the neutral parent (max abs diff, log units)",0.004999999999999893,0.0,PASS,V3 ranking_consensus.csv logP,RDKit Crippen.MolLogP on parent_neutral_smiles
+b8,T10,"aggregation flag = Crippen logP > 5 and >= 3 aromatic rings, recomputed independently (compounds differing from shipped aggregator_risk)",0,0,PASS,V3 table,independent recomputation
+b8,T10,final top 200: CLEAN,131,131,PASS,manuscript,verdict count
+b8,T10,final top 200: CAUTION,69,69,PASS,manuscript,verdict count
+b8,T10,final top 200: with an aggregation flag,38,38,PASS,manuscript,flag count
+b8,T10,final top 200: HIGH_RISK (must be 0 by construction),0,0,PASS,Tier-1 definition,verdict count
+b8,T10,library: aggregation flags recomputed vs the dictionary count of the release (972),972,972,PASS,column_dictionary.csv n_yes,count
+b8,T10,CAUTION composition table sums to 69,69,69,PASS,recomputation,sum
+b8,T10,all 38 aggregation-flagged top-200 compounds are CAUTION (none CLEAN),38,38,PASS,recomputation,cross-tab
+b8,T10,re-docked revised-protonation compounds that are Tier 2,20,20,PASS,recomputation (V3 table gbsa_status),count
+b8,T10,re-docked revised-protonation compounds that are Tier 3,4,4,PASS,recomputation (V3 table gbsa_status),count
+b8,T10,Tier 1 compounds,5011,5011,PASS,manuscript,count
+b8,T10,Tier 2 compounds,635,635,PASS,manuscript,count
+b8,T10,Tier 3 compounds,1350,1350,PASS,manuscript,count
+b8,T10,MM-GBSA per-pose table logP equals the ranking-table logP (max abs diff over the scored compounds),0.0,0.0,PASS,gbsa_per_pose.csv vs ranking_consensus.csv,comparison
+b8,T10,library: mean Wildman-Crippen logP (recomputed; Table 1 reports the DataWarrior value 3.14),3.75,3.75,PASS,recomputation (table mean 3.75),Crippen
+b9,T11,"corrected best-Z (bestZ_sizecorrected) reproduced for all 6,996 compounds: max abs diff",0.0,0.0,PASS,V3 ranking_consensus.csv,"release 06_consensus.py docking_axis, reference = first-run Vina scores of the V2 flags file"
+b9,T11,best Z (before size/logP correction) reproduced: max abs diff,5.000000000032756e-05,0.0,PASS,V3 table,same
+b9,T11,"R2 of the quadratic size/logP model for the ensemble-best standardized docking score (n = 6,996)",0.594,0.594,PASS,manuscript / Figure 2b,OLS
+b9,T11,docking regression: number of compounds in the fit,6996,6996,PASS,manuscript Section 3.3/Figure 2b,all compounds including Tier 2/3
+b9,T11,docking regression coefficient intercept vs the value noted in the earlier review of the project,7.15596,7.15596,PASS,earlier session note,OLS
+b9,T11,docking regression coefficient heavy_atoms vs the value noted in the earlier review of the project,-0.39357,-0.39357,PASS,earlier session note,OLS
+b9,T11,docking regression coefficient logP vs the value noted in the earlier review of the project,-0.44426,-0.44426,PASS,earlier session note,OLS
+b9,T11,docking regression coefficient heavy_atoms_squared vs the value noted in the earlier review of the project,0.00477,0.00477,PASS,earlier session note,OLS
+b9,T11,docking regression coefficient logP_squared vs the value noted in the earlier review of the project,0.01711,0.01711,PASS,earlier session note,OLS
+b9,T11,docking regression coefficient heavy_atoms_x_logP vs the value noted in the earlier review of the project,0.00701,0.00701,PASS,earlier session note,OLS
+b9,T11,"Figure 2a: Spearman rho, heavy atoms vs -(best raw Vina score), Tier 1",0.641,0.641,PASS,manuscript Figure 2 legend,Spearman
+b9,T11,"Figure 2c: Spearman rho, heavy atoms vs corrected residual, Tier 1 (residual oriented as in panel a: higher = better, i.e. sign-flipped)",-0.006,-0.006,PASS,manuscript Figure 2 legend,Spearman
+b9,T11,Figure 2a: n of Tier-1 compounds,5011,5011,PASS,manuscript Figure 2 legend,count
+b9,T11,"P_dock reproduced for all 6,996 compounds: max abs diff vs shipped p_dock",4.99933427988708e-13,0.0,PASS,V3 table,percentile of the corrected residual within Tier 1 (lower is better)
+b9,T11,share of Tier-1 compounds whose best raw-Vina receptor is the same before/after correction is not asserted; variance explained recorded,0.594,0.594,PASS,recorded,R2
+b10,T10,top 200 mean MW (manuscript 385.1),385.1,385.1,PASS,manuscript,RDKit MolWt on parent
+b10,T10,library mean MW (manuscript 401.1),401.1,401.1,PASS,manuscript,RDKit MolWt
+b10,T10,library SD MW (manuscript 69.3),69.3,69.3,PASS,manuscript,RDKit MolWt
+b10,T10,library mean Fsp3 (manuscript 0.221),0.221,0.221,PASS,manuscript,RDKit CalcFractionCSP3
+b10,T10,top 200 mean Fsp3 (manuscript 0.203),0.203,0.203,PASS,manuscript,RDKit CalcFractionCSP3
+b11,T12,"release config.py: box size / exhaustiveness / modes / seed equal the manuscript (25 A, 16, 9, 42)",1,1,PASS,manuscript Section 2.3,config.py parsed
+b11,T12,receptor_to_4zloA_transform.json hash equals the package MANIFEST,1,1,PASS,MANIFEST.sha256,SHA-256
+b11,T12,"receptor files whose SHA-256 differs between the package, the MANIFEST and the laptop dockprep copy (of 8 files)",0,0,PASS,MANIFEST.sha256 + sha256sum on laptop,three-way comparison
+b11,T12,package MANIFEST lists 29 files and every receptor/transform entry is present,29,29,PASS,MANIFEST.sha256,count
+b11,T12,staged copies of the two unmodified-Gln413 files equal the laptop hashes,2,2,PASS,sha256sum on laptop,comparison
+b11,T12,all four superposition rotations are proper rotations (determinant 1),1,1,PASS,transform JSON,determinant
+b11,T12,Table 2 (cross-docking RMSD) in the manuscript equals the raw matrix file: max abs diff,0.0,0.0,PASS,cross_docking_matrix.txt,16 values
+b11,T12,cross-docking: poses within 2 A (of 16),10,10,PASS,manuscript: 10 (62.5%),count
+b11,T12,cross-docking: cognate (diagonal) poses within 2 A (of 4),4,4,PASS,manuscript,count
+b11,T12,cross-docking: non-cognate poses within 2 A (of 12; manuscript 6 = 50.0%),6,6,PASS,manuscript,count
+b12,T14,rows parsed from Appendix Table B1,15,15,PASS,manuscript,regex on the table text
+b12,T14,B1 rank 1 D451-1422: final rank (rank_consensus_clean_V3),1.0,1.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 1 D451-1422: P_cons,V3",0.831,0.831,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: P_dock,0.977,0.977,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: P_contact,0.938,0.938,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: P_geo,0.831,0.831,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: P_gbsa,0.886,0.886,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: best raw Vina (kcal/mol),-9.67,-9.67,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: mean dG over in-pocket receptors,-36.09,-36.09,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: PLIP contacts (mean of 8 residues),3.0,3.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: MW,355.8,355.8,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: logP (Wildman-Crippen),4.24,4.24,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 1 D451-1422: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 1: P_cons,V3 equals the minimum of the four percentiles",0.831,0.831,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 2 P806-0768: final rank (rank_consensus_clean_V3),2.0,2.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 2 P806-0768: P_cons,V3",0.831,0.831,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: P_dock,0.86,0.86,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: P_contact,0.938,0.938,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: P_geo,0.831,0.831,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: P_gbsa,0.972,0.972,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: best raw Vina (kcal/mol),-9.71,-9.71,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: mean dG over in-pocket receptors,-39.78,-39.78,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: PLIP contacts (mean of 8 residues),3.0,3.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: MW,364.4,364.4,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: logP (Wildman-Crippen),3.61,3.61,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 2 P806-0768: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 2: P_cons,V3 equals the minimum of the four percentiles",0.831,0.831,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 3 K781-9117: final rank (rank_consensus_clean_V3),3.0,3.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 3 K781-9117: P_cons,V3",0.816,0.816,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: P_dock,0.928,0.928,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: P_contact,0.997,0.997,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: P_geo,0.816,0.816,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: P_gbsa,0.84,0.84,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: best raw Vina (kcal/mol),-9.75,-9.75,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: mean dG over in-pocket receptors,-38.07,-38.07,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: PLIP contacts (mean of 8 residues),3.75,3.75,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: MW,477.4,477.4,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: logP (Wildman-Crippen),4.36,4.36,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 3 K781-9117: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 3: P_cons,V3 equals the minimum of the four percentiles",0.816,0.816,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 4 K978-0113: final rank (rank_consensus_clean_V3),4.0,4.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 4 K978-0113: P_cons,V3",0.815,0.815,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: P_dock,0.869,0.869,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: P_contact,0.99,0.99,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: P_geo,0.815,0.815,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: P_gbsa,0.836,0.836,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: best raw Vina (kcal/mol),-9.15,-9.15,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: mean dG over in-pocket receptors,-31.93,-31.93,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: PLIP contacts (mean of 8 residues),3.5,3.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: MW,338.4,338.4,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: logP (Wildman-Crippen),1.63,1.63,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 4 K978-0113: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 4: P_cons,V3 equals the minimum of the four percentiles",0.815,0.815,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 5 F850-0025: final rank (rank_consensus_clean_V3),5.0,5.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 5 F850-0025: P_cons,V3",0.793,0.793,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: P_dock,0.834,0.834,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: P_contact,0.793,0.793,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: P_geo,0.849,0.849,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: P_gbsa,0.929,0.929,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: best raw Vina (kcal/mol),-9.88,-9.88,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: mean dG over in-pocket receptors,-40.83,-40.83,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: PLIP contacts (mean of 8 residues),2.5,2.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: MW,406.9,406.9,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: logP (Wildman-Crippen),4.81,4.81,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 5 F850-0025: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 5: P_cons,V3 equals the minimum of the four percentiles",0.793,0.793,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 6 E018-1502: final rank (rank_consensus_clean_V3),6.0,6.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 6 E018-1502: P_cons,V3",0.793,0.793,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: P_dock,0.927,0.927,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: P_contact,0.793,0.793,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: P_geo,0.838,0.838,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: P_gbsa,0.918,0.918,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: best raw Vina (kcal/mol),-10.3,-10.3,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: mean dG over in-pocket receptors,-39.58,-39.58,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: PLIP contacts (mean of 8 residues),2.5,2.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: MW,372.5,372.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: logP (Wildman-Crippen),5.56,5.56,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 6 E018-1502: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 6: P_cons,V3 equals the minimum of the four percentiles",0.793,0.793,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 7 2169-0049: final rank (rank_consensus_clean_V3),7.0,7.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 7 2169-0049: P_cons,V3",0.793,0.793,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: P_dock,0.817,0.817,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: P_contact,0.793,0.793,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: P_geo,0.816,0.816,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: P_gbsa,0.835,0.835,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: best raw Vina (kcal/mol),-9.34,-9.34,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: mean dG over in-pocket receptors,-38.44,-38.44,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: PLIP contacts (mean of 8 residues),2.5,2.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: MW,410.9,410.9,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: logP (Wildman-Crippen),5.78,5.78,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 7 2169-0049: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 7: P_cons,V3 equals the minimum of the four percentiles",0.793,0.793,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 8 D380-0012: final rank (rank_consensus_clean_V3),8.0,8.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 8 D380-0012: P_cons,V3",0.79,0.79,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: P_dock,0.975,0.975,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: P_contact,0.971,0.971,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: P_geo,0.79,0.79,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: P_gbsa,0.904,0.904,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: best raw Vina (kcal/mol),-9.95,-9.95,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: mean dG over in-pocket receptors,-39.11,-39.11,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: PLIP contacts (mean of 8 residues),3.25,3.25,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: MW,419.3,419.3,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: logP (Wildman-Crippen),5.49,5.49,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 8 D380-0012: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 8: P_cons,V3 equals the minimum of the four percentiles",0.79,0.79,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 9 L775-0976: final rank (rank_consensus_clean_V3),9.0,9.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 9 L775-0976: P_cons,V3",0.789,0.789,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: P_dock,0.789,0.789,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: P_contact,0.881,0.881,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: P_geo,0.816,0.816,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: P_gbsa,0.823,0.823,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: best raw Vina (kcal/mol),-9.88,-9.88,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: mean dG over in-pocket receptors,-37.78,-37.78,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: PLIP contacts (mean of 8 residues),2.75,2.75,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: MW,394.4,394.4,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: logP (Wildman-Crippen),4.04,4.04,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 9 L775-0976: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 9: P_cons,V3 equals the minimum of the four percentiles",0.789,0.789,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 10 F383-0210: final rank (rank_consensus_clean_V3),10.0,10.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 10 F383-0210: P_cons,V3",0.787,0.787,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: P_dock,0.9,0.9,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: P_contact,0.997,0.997,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: P_geo,0.864,0.864,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: P_gbsa,0.787,0.787,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: best raw Vina (kcal/mol),-10.06,-10.06,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: mean dG over in-pocket receptors,-37.34,-37.34,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: PLIP contacts (mean of 8 residues),3.75,3.75,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: MW,426.5,426.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: logP (Wildman-Crippen),3.15,3.15,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 10 F383-0210: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 10: P_cons,V3 equals the minimum of the four percentiles",0.787,0.787,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 11 D063-1114: final rank (rank_consensus_clean_V3),11.0,11.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 11 D063-1114: P_cons,V3",0.778,0.778,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: P_dock,0.784,0.784,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: P_contact,0.881,0.881,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: P_geo,0.778,0.778,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: P_gbsa,0.817,0.817,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: best raw Vina (kcal/mol),-9.79,-9.79,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: mean dG over in-pocket receptors,-37.75,-37.75,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: PLIP contacts (mean of 8 residues),2.75,2.75,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: MW,416.4,416.4,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: logP (Wildman-Crippen),2.65,2.65,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 11 D063-1114: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 11: P_cons,V3 equals the minimum of the four percentiles",0.778,0.778,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 12 G864-0144: final rank (rank_consensus_clean_V3),12.0,12.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 12 G864-0144: P_cons,V3",0.775,0.775,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: P_dock,0.775,0.775,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: P_contact,0.793,0.793,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: P_geo,0.79,0.79,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: P_gbsa,0.949,0.949,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: best raw Vina (kcal/mol),-9.55,-9.55,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: mean dG over in-pocket receptors,-43.11,-43.11,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: PLIP contacts (mean of 8 residues),2.5,2.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: MW,465.5,465.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: logP (Wildman-Crippen),3.21,3.21,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 12 G864-0144: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 12: P_cons,V3 equals the minimum of the four percentiles",0.775,0.775,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 13 L774-0406: final rank (rank_consensus_clean_V3),13.0,13.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 13 L774-0406: P_cons,V3",0.774,0.774,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: P_dock,0.774,0.774,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: P_contact,0.971,0.971,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: P_geo,0.778,0.778,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: P_gbsa,0.963,0.963,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: best raw Vina (kcal/mol),-9.82,-9.82,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: mean dG over in-pocket receptors,-41.62,-41.62,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: PLIP contacts (mean of 8 residues),3.25,3.25,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: MW,407.5,407.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: logP (Wildman-Crippen),3.79,3.79,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 13 L774-0406: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 13: P_cons,V3 equals the minimum of the four percentiles",0.774,0.774,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 14 L874-0053: final rank (rank_consensus_clean_V3),14.0,14.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 14 L874-0053: P_cons,V3",0.771,0.771,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: P_dock,0.869,0.869,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: P_contact,0.881,0.881,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: P_geo,0.771,0.771,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: P_gbsa,0.792,0.792,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: best raw Vina (kcal/mol),-8.93,-8.93,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: mean dG over in-pocket receptors,-32.13,-32.13,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: PLIP contacts (mean of 8 residues),2.75,2.75,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: MW,372.2,372.2,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: logP (Wildman-Crippen),3.72,3.72,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 14 L874-0053: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 14: P_cons,V3 equals the minimum of the four percentiles",0.771,0.771,PASS,Appendix Table B1,min rule
+b12,T14,B1 rank 15 L774-0221: final rank (rank_consensus_clean_V3),15.0,15.0,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,"B1 rank 15 L774-0221: P_cons,V3",0.771,0.771,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: P_dock,0.887,0.887,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: P_contact,0.793,0.793,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: P_geo,0.771,0.771,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: P_gbsa,0.952,0.952,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: best raw Vina (kcal/mol),-10.02,-10.02,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: mean dG over in-pocket receptors,-40.56,-40.56,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: PLIP contacts (mean of 8 residues),2.5,2.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: MW,389.5,389.5,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: logP (Wildman-Crippen),3.95,3.95,PASS,Appendix Table B1 (manuscript),recomputed from V3 table
+b12,T14,B1 rank 15 L774-0221: receptor of the best Vina score,1,1,PASS,Appendix Table B1,receptor label map 4zjiA = 4ZJI-B
+b12,T14,"B1 rank 15: P_cons,V3 equals the minimum of the four percentiles",0.771,0.771,PASS,Appendix Table B1,min rule
+b12,T14,all 15 compounds are Tier 1,15,15,PASS,B1 note,count
+b12,T14,all 15 compounds are neutral in the docked state,15,15,PASS,B1 note,count
+b12,T14,zero PAINS alerts among the 15,0,0,PASS,B1 note,count
+b12,T14,number of CAUTION compounds among the 15,6,6,PASS,B1 note,count
+b12,T14,the six CAUTION IDs equal the list in the B1 note,1,1,PASS,B1 note,set equality
+b12,T14,"aggregation-flagged IDs among the 15 equal E018-1502, 2169-0049, D380-0012",1,1,PASS,B1 note,set equality
+b12,T14,consensus score minimum of the 15 (0.771),0.771,0.771,PASS,manuscript,min
+b12,T14,consensus score maximum of the 15 (0.831),0.831,0.831,PASS,manuscript,max
+b12,T14,distinct Bemis-Murcko frameworks among the 15 (manuscript: all distinct),15,15,PASS,manuscript,count
+b12,T14,"K978-0113 qualifies in three receptors (4ZLO-A, 4ZJI-D, 4ZJJ-A)",1,1,PASS,B1 note,set equality
+b12,T14,K978-0113 mean over the three receptors (-31.93) ,-31.93,-31.93,PASS,B1 note,mean
+b12,T14,K978-0113 mean over all four receptors (-32.10),-32.1,-32.1,PASS,B1 note,mean
+b12,T14,the other 14 compounds qualify in four receptors,14,14,PASS,B1 note,count
+b12,T14,package top-15 CSV vs V3 table: max abs diff of the five scores (15 compounds),0.0,0.0,PASS,PAK1_manuscript_package/top15_consensus_V3.csv,comparison
+b12,T14,top-15 pose package table vs V3 table: max abs diff of the five scores,0.0,0.0,PASS,PAK1_TOP15_V3_poses_and_receptors/top15_V3_table.csv,comparison
+b12,T14,Figure 5 / Table B1 / package order identical (rank_V3 of B1 rows = 1..15),1,1,PASS,V3 table,order
+b12,T14,"Table B1 formatting: underlined cell = limiting axis and P_cons,V3 bold in all 15 rows (rows failing)",0,0,PASS,manuscript docx run formatting vs weakest_axis_V3,python-docx
+b13,T15,"similarity to the six references: BulkTanimoto route equals the matrix route of the scaffold script (max abs diff, 5,011 compounds)",2.6760563376360125e-08,0.0,PASS,b6_scaffolds.py,two routes
+b13,T15,maximum Tanimoto of a top-200 compound to the six references (manuscript: 0.286),0.286,0.286,PASS,manuscript,Morgan r2 2048
+b13,T15,mean similarity of the top 200 to the references vs random Tier-1 subsets (z of the top-200 mean),-1.21,-1.21,PASS,recorded,z-score (not asserted)
+b14,T16,library compounds docked in both receptor versions,300,300,PASS,gln413_test/gln_compare.csv,count
+b14,T16,reference (NVS) compounds docked in both versions,6,6,PASS,gln_compare.csv,count
+b14,T16,top-scoring group (top150) and random group (random150) sizes,1,1,PASS,gln_compare.csv,count
+b14,T16,d = unrepaired - repaired recomputed (max abs diff),4.440892098500626e-16,0.0,PASS,gln_compare.csv,arithmetic
+b14,T16,V3 README: leaving 4ZJI-D out of the MM-GBSA mean (G12) keeps 189 of the V3 top 200,189,189,PASS,V3 README section 8 / T01,recomputed in T01
+b15,T13,rows in the final collection,200,200,PASS,manuscript,count
+b15,T13,final ranks are exactly 1..200 without gaps,1,1,PASS,V3 table,sequence check
+b15,T13,stability index 178 of 200 in at least 16 of the 20 rankings (earlier verification),178,178,PASS,earlier verification,count
+b15,T13,the stability count never exceeds 20,20,20,PASS,V3 table,max
+b15,T13,CLEAN / CAUTION / aggregation counts reproduce the manuscript (131/69/38) - CLEAN,131,131,PASS,manuscript,count
+b15,T13,CAUTION,69,69,PASS,manuscript,count
+b15,T13,aggregation flag,38,38,PASS,manuscript,count
+b15,T13,distinct frameworks,171,171,PASS,manuscript,count
+b15,T13,pose agreement (atom-mapped) distribution sums to 200,200,200,PASS,T05,count
+b15,T13,consensus score range 0.647-0.831: minimum,0.647,0.647,PASS,manuscript,min
+b15,T13,consensus score range: maximum,0.831,0.831,PASS,manuscript,max
+b15,T13,de-identified file contains no identifier or compound SMILES column,1,1,PASS,T13b,column check
+b15,T13,panel (de-identified file): no identifier or compound SMILES column,1,1,PASS,T13d,column check
+b15,T13,panel (de-identified file): same 20 rows and the same values as the identified file in every shared column (cells differing),0,0,PASS,T13c,cell-by-cell comparison after reading both files back from disk
+b15,T13,panel: no compound carries an aggregation flag,1,1,PASS,rule (CLEAN verdicts carry no flag),check
+b15,T13,panel: every compound is among the top 200 in at least 16 of the 20 rankings (smallest value),19,19,PASS,rule,minimum
+b15,T13,panel: final ranks strictly increasing with panel position (best final rank first),1,1,PASS,rule,check
+b15,T13,panel: 20 CLEAN compounds with distinct frameworks and stability >= 16 of 20,20,20,PASS,rule,count
+b15,T13,panel: all CLEAN,1,1,PASS,rule,check
+b15,T13,panel: frameworks distinct,20,20,PASS,rule,count
+b16,FLOW,library size,6996,6996,PASS,manuscript Sec 2.1,count
+b16,FLOW,dockings = library x 4 receptors,27984,27984,PASS,arithmetic,product
+b16,FLOW,Tier 1,5011,5011,PASS,manuscript Sec 3.1,count
+b16,FLOW,Tier 2,635,635,PASS,manuscript Sec 3.1,count
+b16,FLOW,Tier 3,1350,1350,PASS,manuscript Sec 3.1,count
+b16,FLOW,Tier 1 share (%),71.6,71.6,PASS,manuscript Sec 3.1,percentage
+b16,FLOW,Tier 2 share (%),9.1,9.1,PASS,manuscript Sec 3.1,percentage
+b16,FLOW,Tier 3 share (%),19.3,19.3,PASS,manuscript Sec 3.1,percentage
+b16,FLOW,MM-GBSA main cohort,1000,1000,PASS,manuscript Sec 2.6,count
+b16,FLOW,all main-cohort compounds are Tier 1,1,1,PASS,recomputation,check
+b16,FLOW,re-docked revised-protonation compounds,24,24,PASS,manuscript Sec 2.6,count
+b16,FLOW,... of which Tier 2,20,20,PASS,T06,count
+b16,FLOW,... of which Tier 3,4,4,PASS,T06,count
+b16,FLOW,"library complexes in the per-pose table = (1,000 + 24) x 4",4096,4096,PASS,manuscript Sec 2.6,count
+b16,FLOW,library complexes recomputed from compound counts,4096,4096,PASS,arithmetic,product
+b16,FLOW,"reference-inhibitor complexes (6 x 4, controls file)",24,24,PASS,manuscript Sec 2.6,count
+b16,FLOW,all MM-GBSA complexes,4120,4120,PASS,manuscript Sec 2.6,sum
+b16,FLOW,"complexes of the 1,000 main compounds",4000,4000,PASS,manuscript Sec 3.4,count
+b16,FLOW,in-pocket complexes entering the correction fit,3591,3591,PASS,manuscript Sec 2.6,count
+b16,FLOW,scored compounds with a defined score (>= 2 in-pocket receptors),983,983,PASS,manuscript Sec 3.4,count
+b16,FLOW,... remaining compounds with the lowest percentile,17,17,PASS,manuscript Sec 3.4,count
+b16,FLOW,"shipped correction fit uses 3,591 poses = in-pocket poses of the 1,000 main compounds only",3591,3591,PASS,gbsa_model_fit.csv vs per-pose table,count
+b16,FLOW,... and that number differs from the count that would include the 24 re-docked compounds (so they are outside the fit),1,1,PASS,per-pose table,3664 vs 3591
+b16,FLOW,the six reference ligands do not occur in the per-pose table that feeds the fit,0,0,PASS,controls file vs per-pose table,count
+b16,FLOW,the 24 re-docked compounds are placed against the distribution of the 983 defined main-cohort scores (shipped p_within reproduced; max |diff| <= 3 ranks of rounding),1,1,PASS,vendored gbsa_core.pct_vs,"23 of 23 exact, max |diff| 0.0000"
+b16,FLOW,24 re-docked compounds are all ineligible (T06 column),1,1,PASS,T06,check
+b16,FLOW,final 200 are all in the scored main cohort (24 and references excluded),1,1,PASS,recomputation,check
+b16,FLOW,final set size,200,200,PASS,manuscript,count
+b16,FLOW,frameworks in the final 200,171,171,PASS,manuscript,count
+b16,FLOW,single-compound frameworks in the final 200,158,158,PASS,T08a,count
+b16,FLOW,CLEAN,131,131,PASS,manuscript Sec 3.7,count
+b16,FLOW,CAUTION,69,69,PASS,manuscript Sec 3.7,count
+b16,FLOW,aggregation-flagged,38,38,PASS,manuscript Sec 3.7,count
+b16,FLOW,"aggregation-flagged compounds that are CAUTION (so ""of which"" is valid)",38,38,PASS,recomputation,count
+b16,FLOW,re-docked 24 that would be in the top 200 on the three-axis score,5,5,PASS,T06 position_if_eligible_recomputed_V2,count
+b16,FLOW,re-docked 24 that would be in the top 200 on the four-axis score,3,3,PASS,T06 position_if_eligible_recomputed_V3,count
+b16,FLOW,C (rescaling constant) equals the lowest P_cons in the scored set (0.5031),0.5031,0.5031,PASS,manuscript Sec 2.6,min
+b16,FLOW,frame color teal has contrast >= 3:1 against white,1,1,PASS,WCAG 1.4.11 (graphical objects),contrast ratio 5.59
+b16,FLOW,frame color amber has contrast >= 3:1 against white,1,1,PASS,WCAG 1.4.11 (graphical objects),contrast ratio 4.58
+b16,FLOW,frame color grey has contrast >= 3:1 against white,1,1,PASS,WCAG 1.4.11 (graphical objects),contrast ratio 5.21
+b16,FLOW,frame color dark has contrast >= 3:1 against white,1,1,PASS,WCAG 1.4.11 (graphical objects),contrast ratio 10.78
+b16,FLOW,"all box texts lie inside their boxes, bodies/footers/titles do not overlap, free text stays on the page, and no two boxes overlap",1,1,PASS,rendered geometry,"10 boxes, 5 free texts"
+b16,FLOW,the dashed arrows from the 24 and the references end on the MM-GBSA box edge (their y lies inside its span),1,1,PASS,layout,coordinates
+b16,FLOW,the dashed arrows start inside the vertical span of the 24-box / reference box,1,1,PASS,layout,coordinates
+b17,F5,15 compounds with final rank 1..15,15,15,PASS,V3 table,count
+b17,F5,"order and identifiers equal those printed in the existing Figure 5 (earlier draft, read from the image)",1,1,PASS,earlier draft image5.png,list equality
+b17,F5,identifiers equal the T14 mapping (which was checked against Appendix Table B1),1,1,PASS,T14,list equality
+b17,F5,"molecular weight recomputed from the drawn SMILES equals the table MW (max abs difference, Da)",0.01,0.0,PASS,V3 table mw,max abs diff
+b17,F5,"molecular weight recomputed from the drawn SMILES equals Appendix Table B1 MW via T14 (max abs difference, Da)",0.05,0.0,PASS,T14 (Appendix Table B1),max abs diff
+b17,F5,nothing is clipped: smallest pixel margin to the canvas edge is at least 3,1,1,PASS,rendered pixels,min margin 6 px
+b17,F5,all identifiers and subtitles stay inside their own panel column,1,1,PASS,rendered geometry,[]
+b17,F5,CAUTION labels in the figure equal the six compounds named in the Appendix Table B1 note,1,1,PASS,manuscript Appendix B note,set equality
+b17,F5,"aggregation-flag labels equal E018-1502, 2169-0049, D380-0012 (Appendix Table B1 note)",1,1,PASS,manuscript Appendix B note,set equality
+b18,T17,T02 shared with final top 200: raw,28,28,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T02 shared with final top 200: zraw,25,25,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T02 shared with final top 200: pdock,29,29,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T02 shared with final top 200: pcont,42,42,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T02 shared with final top 200: pgeo,42,42,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T02 shared with final top 200: two,63,63,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T02 shared with final top 200: three,153,153,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T01 G18 shared with the final top 200,139,139,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T01 G19 shared with the final top 200,145,145,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T01 G12 shared with the final top 200,189,189,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T01 R2 shared with the final top 200,130,130,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T01 R4 shared with the final top 200,70,70,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T01 rows (19 one-change variants + 4 reference rankings),23,23,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Tier-1 SD of P_dock,0.289,0.289,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Tier-1 SD of P_contact,0.287,0.287,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Tier-1 SD of P_geo,0.156,0.156,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T04b final overlap when P_geo is re-percentiled,144,144,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T04a stage-1 overlap when P_geo is re-percentiled,159,159,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,rho core-residue coverage vs PLIP contacts,0.437,0.437,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,rho P_dock vs P_contact,0.175,0.175,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,rho P_dock vs P_geo,0.198,0.198,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,rho P_contact vs P_geo,0.31,0.31,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"top-200 all-four agreement 2 A, pipeline metric",13,13,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... atom-mapped metric,7,7,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... 3 A pipeline metric,92,92,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... 3 A atom-mapped metric,9,9,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,median RMSD pipeline metric (top 200),2.81,2.81,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,median RMSD atom-mapped (top 200),5.21,5.21,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,final top 200 shared when the mapped metric replaces the descriptor,159,159,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"share of pose pairs whose nearest-neighbor matching is not one-to-one (final 200, %)",95.1,95.1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,top-200 compounds with the pose in the crystal pocket on all four receptors,166,166,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T06b (a) SD,0.0766,0.0766,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T06b (a) max,0.442,0.442,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T06b (b) SD,0.1635,0.1635,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,T06b (b) max,0.755,0.755,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,six references rho,0.714,0.714,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,six references exact two-sided p,0.136,0.136,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,six references asymptotic p,0.111,0.111,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,simulated power (true r = 0.7),0.208,0.208,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"docking-axis AUC, independent conformers",0.83,0.83,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... own series left out,0.871,0.871,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... crystal-derived input,0.986,0.986,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"... crystal-derived, own series left out",0.728,0.728,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,observed frameworks,171.0,171,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,random subsets mean,183.75,183.75,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,random subsets SD,4.06,4.06,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,size-matched mean,185.04,185.04,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,size-matched SD,3.82,3.82,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,z vs random,-3.14,-3.14,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,z vs size-matched,-3.68,-3.68,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,median pairwise Tanimoto top 200,0.154,0.154,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,median pairwise Tanimoto random subsets,0.142,0.142,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,anionic complexes in the fit,116,116,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,cationic complexes in the fit,38,38,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,anionic scored compounds,32,32,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,cationic scored compounds,13,13,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,median -dG anionic,27.3,27.3,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,median -dG neutral,34.4,34.4,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,median -dG cationic,36.9,36.9,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,anionic coefficient is positive (dG) in all four receptors,1,1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,cationic coefficient has the opposite sign in 4ZJJ-A,1,1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,top 200 kept when the charge terms are dropped (class-wise percentiles kept),198,198,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,library HIGH_RISK,1113,1113,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,library CAUTION,1760,1760,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,library CLEAN,4123,4123,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,top-200 CLEAN,131,131,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,top-200 CAUTION,69,69,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,non-cognate combinations,12,12,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,non-cognate combinations recovered within 2 A,6,6,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,largest non-cognate deviation (A),10.59,10.59,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"median max similarity to six references, top 200",0.146,0.146,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... all Tier 1,0.15,0.15,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... max in the top 200,0.286,0.286,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Gln413Ala mean score difference,0.597,0.597,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Gln413Ala score rho,0.608,0.608,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Gln413Ala compounds with |difference| > 0.5,151,151,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,first-test panel size,20,20,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,first-test panel all CLEAN,1,1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,24 compounds that would be in the top 200 (three-axis),5,5,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... (four-axis),3,3,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"expected overlap by chance, 200 x 200 / 5,011",8.0,8.0,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"hypergeometric p of the raw-Vina overlap, recomputed with scipy (N = 5,011, K = n = 200)",3.3223368113637636e-09,3.32e-09,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"hypergeometric p of the corrected-docking overlap, recomputed with scipy",7.216521466404955e-10,7.22e-10,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,anionic coefficient: all four 95% CIs exclude 0,1,1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"cationic coefficient: CI excludes 0 in 4ZLO-A, 4ZJI-B and 4ZJI-D, includes 0 in 4ZJJ-A",1,1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,unique R2 of the charge terms after heavy atoms and logP: smallest (percentage points),1.5,1.5,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... largest,3.0,3.0,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"median heavy atoms, anionic scored compounds",23.0,23.0,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"median heavy atoms, neutral scored compounds",27.0,27.0,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"median heavy atoms, cationic scored compounds",28.0,28.0,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"T09c parts add up to the raw anionic differences (max abs error, kcal/mol)",0.0,0.0,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,charge offset as a share of the raw anionic gap: smallest (%),49,49,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... largest (%),72,72,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,CAUTION compounds of the top 200 with the aggregation flag only,36,36,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... aggregation flag plus a Brenk alert,2,2,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"CAUTION compounds, all alert combinations (T10e)",69,69,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"library mean logP, RDKit Wildman-Crippen",3.75,3.75,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"library mean logP, DataWarrior (as reported)",3.14,3.14,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"top-200 mean logP, RDKit Wildman-Crippen",3.89,3.89,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"top-200 mean logP, DataWarrior (as reported)",3.34,3.34,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,library share with Crippen logP > 5 (%),14.7,14.7,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Spearman of P_geo with maximum similarity to the six references,-0.142,-0.142,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"... partial, controlling for heavy atoms",-0.058,-0.058,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... P_contact,-0.012,-0.012,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... P_dock,-0.015,-0.015,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,top 200 with the pose in the crystal pocket on all four receptors (%),83.0,83.0,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... Tier 1 (%),38.9,38.9,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,stage 1: top-200 compounds limited by the geometric axis,170,170,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"stage 1, re-percentiled P_geo: limited by docking / contacts / geometry (sum)",200,200,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,... limited by geometry,70,70,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,final top 200: limited by P_geo,120,120,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"final top 200, re-percentiled P_geo: limited by P_geo",46,46,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Gln413Ala: mean score difference of the 150 best-scoring compounds,1.004,1.004,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Gln413Ala: mean score difference of the 150 random compounds,0.19,0.19,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Gln413Ala: median top-pose RMSD (A),3.44,3.44,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Gln413Ala: compounds with RMSD > 2 A,187,187,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Gln413Ala test: compounds of the 300 that belong to the final top 200,22,22,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,distinct Bemis-Murcko frameworks among the six reference inhibitors,2,2,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"reference frameworks that occur anywhere among the 6,996 library compounds",0,0,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Table B1 mapping checks (log of b12): number,213,213,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,Table B1 mapping checks (log of b12): all PASS,1,1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,references without a crystal structure,"c13,c3,c5","c13,c3,c5",PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,c3 and c13 inputs carry the 4OR tricycle geometry,1,1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,c5 input carries the 4OQ copy-A tricycle geometry,1,1,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,custom SMARTS rules tabulated,35,35,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,receptor file hashes equal in the manifest and on the laptop (4 of 4),4,4,PASS,source table read by lookup; expected value read from the printed table,lookup
+b18,T17,"every row has a non-empty status, what_was_done and where_in_this_folder",1,1,PASS,table,completeness
+b18,T17,request IDs are unique,1,1,PASS,table,uniqueness
+b19,F6,G864-0144: pose record found for 4zjiD; V2 table consensus pose flag and score are present,1,1,PASS,V2 all-poses SDF,record found
+b19,F6,"G864-0144/4zjiD: the opposite direction (transpose) is implausible (clash or no contact), which confirms the direction used",1,1,PASS,transform JSON,"transpose: 134 atoms within 4 A, min 0.79 A"
+b19,F6,"G864-0144/4zjiD: receptor moved into the pose frame (R x + t) gives a plausible complex (>= 40 receptor atoms within 4 A, no atom closer than 2.0 A)",1,1,PASS,transform JSON + dockprep PDB,"113 atoms, min 2.07 A"
+b19,F6,G864-0144/4zjiD: nearest ligand N/O atom to Lys299 NZ (O atom 2) vs the Figure 6 caption distance,3.15,3.15,PASS,Figure 6 caption,distance in the pose frame
+b19,F6,G864-0144/4zjiD: the pose is the docked pose of that receptor (is_consensus_pose / best Vina recorded),1,1,PASS,V2 all-poses SDF properties,"vina -9.548, consensus pose Yes, in pocket Yes"
+b19,F6,P806-0768: pose record found for 4zjjA; V2 table consensus pose flag and score are present,1,1,PASS,V2 all-poses SDF,record found
+b19,F6,"P806-0768/4zjjA: the opposite direction (transpose) is implausible (clash or no contact), which confirms the direction used",1,1,PASS,transform JSON,"transpose: 0 atoms within 4 A, min 66.65 A"
+b19,F6,"P806-0768/4zjjA: receptor moved into the pose frame (R x + t) gives a plausible complex (>= 40 receptor atoms within 4 A, no atom closer than 2.0 A)",1,1,PASS,transform JSON + dockprep PDB,"79 atoms, min 2.21 A"
+b19,F6,P806-0768/4zjjA: nearest ligand N/O atom to Lys299 NZ (N atom 19) vs the Figure 6 caption distance,3.21,3.21,PASS,Figure 6 caption,distance in the pose frame
+b19,F6,P806-0768/4zjjA: the pose is the docked pose of that receptor (is_consensus_pose / best Vina recorded),1,1,PASS,V2 all-poses SDF properties,"vina -9.711, consensus pose Yes, in pocket Yes"
+b19,F6,panel A input files: Lys299 NZ (residue number 299 in the written receptor) to ligand atom 2 equals the caption distance,3.15,3.15,PASS,written PDB + SDF,distance
+b19,F6,panel A input files: atom count of the written receptor equals the source file,4559,4559,PASS,dockprep PDB,count
+b19,F6,panel A input files: the written ligand PDB has the same atom count as the SDF pose and atom 2 has serial 2 and name O1,1,1,PASS,written ligand PDB,33 atoms
+b19,F6,"panel A input files: residues Lys299, Glu315, Met319 sit at the manuscript numbers in the written receptor",1,1,PASS,written PDB,LYS GLU MET
+b19,F6,panel A input files: no residue number is duplicated after the shift,1,1,PASS,written PDB,uniqueness
+b19,F6,panel B input files: Lys299 NZ (residue number 299 in the written receptor) to ligand atom 19 equals the caption distance,3.21,3.21,PASS,written PDB + SDF,distance
+b19,F6,panel B input files: atom count of the written receptor equals the source file,4595,4595,PASS,dockprep PDB,count
+b19,F6,panel B input files: the written ligand PDB has the same atom count as the SDF pose and atom 19 has serial 19 and name N3,1,1,PASS,written ligand PDB,27 atoms
+b19,F6,"panel B input files: residues Lys299, Glu315, Met319 sit at the manuscript numbers in the written receptor",1,1,PASS,written PDB,LYS GLU MET
+b19,F6,panel B input files: no residue number is duplicated after the shift,1,1,PASS,written PDB,uniqueness
+b20,FIX_LOG,T02 shared with the final top 200: raw,28,28,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T02 shared with the final top 200: P_dock,29,29,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T02 shared with the final top 200: contacts,42,42,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T02 shared with the final top 200: geometry,42,42,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T02 shared with the final top 200: two axes,63,63,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T02 shared with the final top 200: three axes,153,153,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,expected overlap by chance,8.0,8.0,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,all six baseline overlaps have hypergeometric p < 1e-8,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,compounds replaced by MM-GBSA rescoring (200 - stage-1 overlap); earlier draft abstract says 47,47,47,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T01 G09 shared with the final top 200,186,186,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T01 G10 shared with the final top 200,187,187,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T01 G12 shared with the final top 200,189,189,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T01 G18 shared with the final top 200,139,139,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T01 G19 shared with the final top 200,145,145,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T01 one-change variants,19,19,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T01 reference rankings,4,4,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,compounds of the final 200 in the top 200 of at least 16 of the 20 rankings (earlier draft says 178),178,178,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,smallest overlap of the 19 variants,139,139,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,largest overlap of the 19 variants,199,199,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,SD P_dock,0.289,0.289,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,SD P_contact,0.287,0.287,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,SD P_geo,0.156,0.156,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,rho P_dock P_contact,0.175,0.175,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,rho P_dock P_geo,0.198,0.198,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,rho P_contact P_geo,0.31,0.31,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,rho core-residue coverage vs PLIP contacts,0.437,0.437,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,largest P_geo in Tier 1,0.921,0.921,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"final consensus score range, minimum (earlier draft: 0.647)",0.647,0.647,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... maximum (earlier draft: 0.831),0.831,0.831,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,stage 1 limiting axis: docking / contacts / geometry sum to 200,200,200,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,stage 1 limiting geometry,170,170,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,stage 1 re-percentiled limiting: docking,59,59,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... contacts,71,71,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... geometry,70,70,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,stage-1 overlap with re-percentiled P_geo,159,159,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,final top 200 limited by P_geo,120,120,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,final overlap with re-percentiled P_geo,144,144,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 median NN,2.81,2.81,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 median mapped,5.21,5.21,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 all four 2 A NN,13,13,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 all four 2 A mapped,7,7,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 all four 3 A NN,92,92,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 all four 3 A mapped,9,9,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,final overlap with the atom-mapped descriptor,159,159,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,rho of P_geo with the atom-mapped version,0.959,0.959,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,occupancy 4 of 4 in the final 200,166,166,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,pose pairs in the final 200,1200,1200,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"pose pairs in Tier 1 (6 x 5,011)",30066,30066,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"T05 pose pairs whose matching is not one-to-one, final 200",1141,1141,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 ... share (%),95.1,95.1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"T05 ... share (%), all Tier 1",97.9,97.9,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"T05 median number of atoms never chosen per pair, final 200",23.0,23,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 worked example: final rank,11,11,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 worked example: heavy atoms,31,31,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 worked example: pipeline distance,1.97,1.97,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 worked example: atom-mapped RMSD,6.35,6.35,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05 worked example: atoms matched to a non-counterpart,27,27,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05e occupancy 4 of 4 and score 4 (pipeline),13,13,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05e occupancy 4 of 4 and score 4 (atom-mapped),7,7,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05d top 100 retained,78,78,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05d top 15 retained,14,14,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05d final 200 shared (percentiles recomputed),157,157,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05d never-rescored entrants,63,63,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05d highest first-stage value of the entrants,0.526,0.526,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05d final-200 threshold with the alternative descriptor,0.642,0.642,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T05d entrants reaching the final 200,0,0,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b a mean,-0.008,-0.008,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b a SD,0.0766,0.0766,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b a max,0.442,0.442,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b b mean,-0.009,-0.009,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b b SD,0.1635,0.1635,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b b max,0.755,0.755,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b c mean,-0.017,-0.017,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b c SD,0.1451,0.1451,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b c max,0.695,0.695,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T06b number of pairs,96,96,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,re-docked 24: Tier 2,20,20,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,re-docked 24: Tier 3,4,4,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,SD of the protonation change over SD of the batch repeat,2.1,2.1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"24 compounds reaching the top 200 if eligible, three-axis",5,5,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... four-axis,3,3,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,six references rho,0.714,0.714,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,six references exact p,0.136,0.136,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,six references asymptotic p,0.111,0.111,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,smallest |rho| with exact p <= 0.05 at n = 6,0.886,0.886,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,simulated power,0.208,0.208,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,IC50 minimum (nM),5.2,5.2,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,IC50 maximum (nM),12000.0,12000.0,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T07c AUC 0,0.83,0.83,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T07c AUC 1,0.871,0.871,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T07c AUC 2,0.986,0.986,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T07c AUC 3,0.728,0.728,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08a final top 200 frameworks,171,171,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08a final top 200 single,158,158,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08a final top 200 multi,13,13,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08a final top 200 largest family,8,8,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08a final top 200 second family,7,7,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08b random mean,183.75,183.75,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08b random SD,4.06,4.06,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08b random share at or below,0.0028,0.0028,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08b size-matched mean,185.04,185.04,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08b size-matched SD,3.82,3.82,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08b size-matched share,0.0004,0.0004,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08b z random,-3.140394088669951,-3.14,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T08b z size-matched,-3.6753926701570663,-3.68,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,median pairwise Tanimoto top 200,0.154,0.154,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... random,0.142,0.142,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T09a anionic complexes,116,116,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T09a neutral complexes,3437,3437,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T09a cationic complexes,38,38,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T09a anionic compounds,32,32,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T09a cationic compounds,13,13,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,median -dG anionic,27.3,27.3,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,median -dG neutral,34.4,34.4,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,median -dG cationic,36.9,36.9,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,median heavy atoms anionic,23.0,23.0,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,median heavy atoms neutral,27.0,27.0,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,anionic coefficients all positive (less favorable dG) and between 3.1 and 4.7,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,cationic: three negative (3.6 to 5.1 more favorable) and one positive (0.9),1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,anionic CIs exclude 0,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,cationic CI includes 0 only in 4ZJJ-A,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"unique R2 of charge, smallest (points)",1.5,1.5,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... largest,3.0,3.0,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,charge terms dropped,198,198,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,G08 one percentile for all classes,199,199,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"charge offset share of raw anionic gap, smallest",49,49,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... largest,72,72,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,library CLEAN,4123,4123,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,library CAUTION,1760,1760,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,library HIGH_RISK,1113,1113,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,top 200 CLEAN,131,131,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,top 200 CAUTION,69,69,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,aggregation-flagged compounds in the top 200,38,38,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,CAUTION composition adds up to 69,69,69,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,Tier 1 CLEAN,3574,3574,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,Tier 1 CAUTION,1437,1437,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,custom SMARTS rules,35,35,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,SMARTS categories,8,8,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"Crippen mean logP, library",3.75,3.75,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"DataWarrior mean logP, library",3.14,3.14,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"Crippen mean logP, top 200",3.89,3.89,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"DataWarrior mean logP, top 200",3.34,3.34,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,share of the library with Crippen logP > 5 (%),14.7,14.7,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,cognate combinations,4,4,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,cognate combinations within 2 A,4,4,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,non-cognate combinations,12,12,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,non-cognate within 2 A (earlier draft: six of twelve),6,6,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,all combinations within 2 A (earlier draft: 10 of 16),10,10,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,largest deviation,10.59,10.59,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T15a rho P_geo,-0.142,-0.142,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T15a partial rho P_geo,-0.058,-0.058,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T15a rho P_contact,-0.012,-0.012,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T15a rho P_dock,-0.015,-0.015,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,median max similarity top 200,0.146,0.146,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... Tier 1,0.15,0.15,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,max similarity,0.286,0.286,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"pocket 4 of 4, top 200 (%)",83.0,83.0,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"pocket 4 of 4, Tier 1 (%)",38.9,38.9,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"pocket >= 3, top 200 (%)",97.5,97.5,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T16a mean difference,0.597,0.597,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T16a rho,0.608,0.608,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T16a > 0.5,151,151,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T16a top150,1.004,1.004,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T16a random150,0.19,0.19,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T16a median RMSD,3.44,3.44,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,T16a RMSD > 2 A,187,187,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,Gln413Ala compounds in the final top 200,22,22,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,panel size,20,20,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,panel all CLEAN,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,panel frameworks all different,20,20,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,panel: every compound is in the top 200 of at least 16 of the 20 rankings,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,distinct frameworks among the six references,2,2,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,reference frameworks present in the library,0,0,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,Tier 2 compounds,635,635,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,Tier 3 compounds,1350,1350,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,Tiers add up to the library,6996,6996,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,share of the final 200 with Crippen logP > 5 (%),19.5,19.5,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,power simulation draws (read from b4),40000,40000,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,AUC bootstrap resamples (read from b4),20000,20000,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,permutations of six ranks,720,720,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,random subsets (unmatched),10000,10000,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,random subsets (size-matched),10000,10000,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,final 200 with the pose in the crystal pocket in exactly 3 receptors,29,29,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... 3 or 4 receptors = 97.5% of 200,97.5,97.5,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,Gln413Ala compounds re-docked,300,300,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... in the top-150 group,150,150,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... in the random-150 group,150,150,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,abstract length (MDPI limit 200 words),1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"earlier draft abstract length, words",165,165,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,the 47 of the abstract equals 200 - stage-1 overlap,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,"new reference [X] (Lipinski et al.): year, volume, pages and PMID as in the PubMed record",1,1,PASS,PubMed record 11259830 (retrieved while preparing this log),manual lookup
+b20,FIX_LOG,largest molecular weight in Tier 1 (Da; the limit is 500),1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,compounds outside Tier 1,1985,1985,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... share of the library (%),28.4,28.4,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,compounds above 500 Da,252,252,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,... share of the library (%),3.6,3.6,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,HIGH_RISK share of the library (%),15.9,15.9,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,lightest reference inhibitor (Da),328.4,328.4,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,heaviest reference inhibitor (Da),479.9,479.9,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,all six reference inhibitors are at or below 500 Da,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,panel: best final rank,1,1,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,panel: worst final rank,31,31,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,panel: smallest stability count (of 20 rankings),19,19,PASS,source table (lookup); expected value read from the printed table,lookup
+b20,FIX_LOG,quoted earlier draft fragments not found in earlier draft (of 45 quotations),0,0,PASS,earlier_draft.txt,"substring search, whitespace-normalized"
+b20,FIX_LOG,file written,True,True,PASS,FIX_LOG.md,length
+b22,INTERNAL workbook,sheet names unique and <= 31 characters,1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,read back with openpyxl
+b22,INTERNAL workbook,first table sheet is T17 (status of the requests),T17,T17,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,read back with openpyxl
+b22,INTERNAL workbook,"sheet T17 equals tables/T17_revision_requests_status.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T01 equals tables/T01_sensitivity_variants_G01-G19_R1-R4.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T01b equals tables/T01b_rank_of_each_compound_under_each_variant.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T02 equals tables/T02_baselines_vs_final_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T02b equals tables/T02b_property_profile_of_top200_sets.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T03a equals tables/T03a_axis_distributions.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T03b equals tables/T03b_raw_descriptor_distributions.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T03c equals tables/T03c_axis_correlations_spearman.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T04a equals tables/T04a_stage1_geometric_score_variants.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T04b equals tables/T04b_final_ranking_balanced_Pgeo.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T04c equals tables/T04c_contact_vs_geometric_coverage_overlap.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T05a equals tables/T05a_pose_metric_summary.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T05b equals tables/T05b_pose_metric_per_compound_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T05c equals tables/T05c_agreement_class_crosstab_tier1.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T05c top200 equals tables/T05c_agreement_class_crosstab_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T05d equals tables/T05d_effect_of_pose_metric_on_selection.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T05e equals tables/T05e_pocket_occupancy_vs_pose_agreement_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T05f equals tables/T05f_pose_metric_worked_example.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T06 equals tables/T06_the_24_compounds.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T06b equals tables/T06b_24_compounds_comparison_summary.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T06c equals tables/T06c_the_24_compounds_per_receptor_scores_96_pairs.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T07a equals tables/T07a_six_reference_inhibitors.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T07b equals tables/T07b_six_reference_potency_statistics.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T07c equals tables/T07c_six_reference_docking_enrichment.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T08a equals tables/T08a_framework_statistics.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T08b equals tables/T08b_frameworks_top200_vs_random_Tier1_subsets.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T08c equals tables/T08c_fingerprint_similarity_top200_vs_random.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T08d equals tables/T08d_top200_frameworks_shared_by_two_or_more_compounds.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T09a equals tables/T09a_charge_class_composition_and_raw_medians.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T09b equals tables/T09b_charge_correction_regression_per_receptor.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T09c equals tables/T09c_decomposition_of_raw_charge_class_differences.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T09d equals tables/T09d_charge_term_robustness_of_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T09f equals tables/T09f_size_logP_dependence_before_after_correction.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T10b equals tables/T10b_custom_SMARTS_rules_as_implemented.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T10c equals tables/T10c_alert_counts_library_Tier1_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T10d equals tables/T10d_tier_definitions_and_counts.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T10e equals tables/T10e_CAUTION_composition_in_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T10f equals tables/T10f_logP_by_calculation_and_population.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T10g equals tables/T10g_logP_provenance_by_use.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T10h equals tables/T10h_Table1_descriptors_RDKit_vs_manuscript_DataWarrior.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T10i equals tables/T10i_top200_vs_library_descriptors_RDKit.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T11a equals tables/T11a_docking_regression_coefficients.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T11b equals tables/T11b_docking_standardization_constants.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T12a equals tables/T12a_receptors_docking_box_and_file_hashes.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T12b equals tables/T12b_unmodified_Gln413_receptor_files_not_used_for_screening.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T12c equals tables/T12c_receptor_superposition_onto_4zloA.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T12d equals tables/T12d_cross_docking_RMSD_matrix_table2.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T13a equals tables/T13a_final_top200_INTERNAL_identified.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T13b equals tables/T13b_final_top200_DEIDENTIFIED_for_supplement.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T13c equals tables/T13c_suggested_first_test_panel_INTERNAL.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T13d equals tables/T13d_suggested_first_test_panel_DEIDENTIFIED.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T14 equals tables/T14_Figure5_TableB1_TableS1_mapping_top15.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T15a equals tables/T15a_geometric_axes_vs_similarity_to_references_Tier1.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T15b equals tables/T15b_similarity_to_references_by_selection.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T15c equals tables/T15c_pocket_occupancy_and_anchor_profile.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T16a equals tables/T16a_Gln413Ala_sensitivity_summary.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T16b equals tables/T16b_Gln413Ala_sensitivity_reference_compounds.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,"sheet T16c equals tables/T16c_Gln413Ala_sensitivity_per_compound_300.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,INTERNAL workbook,number of table sheets,58,58,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,count of Index rows vs tables selected
+b22,INTERNAL workbook,font of all non-empty cells (first 30 rows of every sheet),Arial,Arial,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_INTERNAL.xlsx,read back with openpyxl
+b22,workbook without identifiers,sheet names unique and <= 31 characters,1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,read back with openpyxl
+b22,workbook without identifiers,first table sheet is T17 (status of the requests),T17,T17,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,read back with openpyxl
+b22,workbook without identifiers,"sheet T17 equals tables/T17_revision_requests_status.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T01 equals tables/T01_sensitivity_variants_G01-G19_R1-R4.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T02 equals tables/T02_baselines_vs_final_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T02b equals tables/T02b_property_profile_of_top200_sets.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T03a equals tables/T03a_axis_distributions.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T03b equals tables/T03b_raw_descriptor_distributions.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T03c equals tables/T03c_axis_correlations_spearman.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T04a equals tables/T04a_stage1_geometric_score_variants.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T04b equals tables/T04b_final_ranking_balanced_Pgeo.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T04c equals tables/T04c_contact_vs_geometric_coverage_overlap.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T05a equals tables/T05a_pose_metric_summary.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T05c equals tables/T05c_agreement_class_crosstab_tier1.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T05c top200 equals tables/T05c_agreement_class_crosstab_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T05d equals tables/T05d_effect_of_pose_metric_on_selection.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T05e equals tables/T05e_pocket_occupancy_vs_pose_agreement_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T06b equals tables/T06b_24_compounds_comparison_summary.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T07a equals tables/T07a_six_reference_inhibitors.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T07b equals tables/T07b_six_reference_potency_statistics.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T07c equals tables/T07c_six_reference_docking_enrichment.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T08a equals tables/T08a_framework_statistics.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T08b equals tables/T08b_frameworks_top200_vs_random_Tier1_subsets.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T08c equals tables/T08c_fingerprint_similarity_top200_vs_random.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T09a equals tables/T09a_charge_class_composition_and_raw_medians.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T09b equals tables/T09b_charge_correction_regression_per_receptor.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T09c equals tables/T09c_decomposition_of_raw_charge_class_differences.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T09d equals tables/T09d_charge_term_robustness_of_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T09f equals tables/T09f_size_logP_dependence_before_after_correction.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T10b equals tables/T10b_custom_SMARTS_rules_as_implemented.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T10c equals tables/T10c_alert_counts_library_Tier1_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T10d equals tables/T10d_tier_definitions_and_counts.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T10e equals tables/T10e_CAUTION_composition_in_top200.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T10f equals tables/T10f_logP_by_calculation_and_population.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T10g equals tables/T10g_logP_provenance_by_use.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T10h equals tables/T10h_Table1_descriptors_RDKit_vs_manuscript_DataWarrior.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T10i equals tables/T10i_top200_vs_library_descriptors_RDKit.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T11a equals tables/T11a_docking_regression_coefficients.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T11b equals tables/T11b_docking_standardization_constants.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T12a equals tables/T12a_receptors_docking_box_and_file_hashes.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T12b equals tables/T12b_unmodified_Gln413_receptor_files_not_used_for_screening.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T12c equals tables/T12c_receptor_superposition_onto_4zloA.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T12d equals tables/T12d_cross_docking_RMSD_matrix_table2.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T13b equals tables/T13b_final_top200_DEIDENTIFIED_for_supplement.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T13d equals tables/T13d_suggested_first_test_panel_DEIDENTIFIED.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T15a equals tables/T15a_geometric_axes_vs_similarity_to_references_Tier1.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T15b equals tables/T15b_similarity_to_references_by_selection.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T15c equals tables/T15c_pocket_occupancy_and_anchor_profile.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T16a equals tables/T16a_Gln413Ala_sensitivity_summary.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,"sheet T16b equals tables/T16b_Gln413Ala_sensitivity_reference_compounds.csv (rows, columns and every cell)",1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,cell-by-cell comparison with the CSV read back with pandas
+b22,workbook without identifiers,number of table sheets,48,48,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,count of Index rows vs tables selected
+b22,workbook without identifiers,font of all non-empty cells (first 30 rows of every sheet),Arial,Arial,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,read back with openpyxl
+b22,workbook without identifiers,cells that look like a library identifier,0,0,PASS,/mnt/user-data/outputs/PAK1_review_response/PAK1_review_tables_no_identifiers.xlsx,regular expression over every cell of every table sheet
+b22,FIX_LOG.docx,word count of the Word copy equals the Markdown source (both through pandoc plain text),9407,9407,PASS,/mnt/user-data/outputs/PAK1_review_response/FIX_LOG.docx,pandoc -t plain on both files
+b22,FIX_LOG.docx,occurrences of [AUTHORS: in the Word copy equal the Markdown source,6,6,PASS,/mnt/user-data/outputs/PAK1_review_response/FIX_LOG.docx,string count in pandoc plain text of both files
+b22,FIX_LOG.docx,occurrences of the opening curly quotation mark in the Word copy equal the Markdown source,78,78,PASS,/mnt/user-data/outputs/PAK1_review_response/FIX_LOG.docx,string count in pandoc plain text of both files
+b22,FIX_LOG.docx,"occurrences of P_cons,2 in the Word copy equal the Markdown source",3,3,PASS,/mnt/user-data/outputs/PAK1_review_response/FIX_LOG.docx,string count in pandoc plain text of both files
+b22,FIX_LOG.docx,occurrences of Appendix. Found while checking in the Word copy equal the Markdown source,1,1,PASS,/mnt/user-data/outputs/PAK1_review_response/FIX_LOG.docx,string count in pandoc plain text of both files

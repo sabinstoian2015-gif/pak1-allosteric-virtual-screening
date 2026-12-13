@@ -1,0 +1,8 @@
+population,n,median_max_sim_6,mean_max_sim_6,p90,max,median_max_sim_3_crystallised
+all Tier 1,5011,0.15,0.153,0.202,0.353,0.145
+final top 200,200,0.146,0.15,0.202,0.286,0.141
+"Tier 1, top decile of P_dock (>= 0.900)",502,0.148,0.15,0.2,0.308,0.143
+"Tier 1, top decile of P_contact (>= 0.881)",778,0.149,0.151,0.196,0.295,0.143
+"Tier 1, top decile of P_geo (>= 0.699)",608,0.143,0.147,0.196,0.337,0.137
+stage-1 consensus top 200 (three axes),200,0.143,0.147,0.196,0.269,0.139
+"random Tier-1 subsets of 200 (2,000 draws): mean of the subset means",200,,0.153,,,

@@ -1,0 +1,106 @@
+PASS SDF records parsed: 24 (expected 24 = 4 receptors x 6 manifest ligands)
+PASS every ligand has exactly the 4 receptor poses (6 ligands)
+PASS NVS_c1: docked-state SMILES parses
+PASS NVS_c1/4zloA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c1/4zloA: formula after AddHs C18H19F2N4+ == SMILES formula C18H19F2N4+
+PASS NVS_c1/4zloA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c1/4zloA: back-transform is rigid (max pair-distance change 4.44e-15)
+PASS NVS_c1/4zjiA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c1/4zjiA: formula after AddHs C18H19F2N4+ == SMILES formula C18H19F2N4+
+PASS NVS_c1/4zjiA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c1/4zjiA: back-transform is rigid (max pair-distance change 1.95e-14)
+PASS NVS_c1/4zjiD: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c1/4zjiD: formula after AddHs C18H19F2N4+ == SMILES formula C18H19F2N4+
+PASS NVS_c1/4zjiD: atom order and bonds identical to the 4zloA pose
+PASS NVS_c1/4zjiD: back-transform is rigid (max pair-distance change 9.33e-15)
+PASS NVS_c1/4zjjA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c1/4zjjA: formula after AddHs C18H19F2N4+ == SMILES formula C18H19F2N4+
+PASS NVS_c1/4zjjA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c1/4zjjA: back-transform is rigid (max pair-distance change 1.42e-14)
+PASS NVS_c5: docked-state SMILES parses
+PASS NVS_c5/4zloA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c5/4zloA: formula after AddHs C19H21ClFN4+ == SMILES formula C19H21ClFN4+
+PASS NVS_c5/4zloA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c5/4zloA: back-transform is rigid (max pair-distance change 3.55e-15)
+PASS NVS_c5/4zjiA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c5/4zjiA: formula after AddHs C19H21ClFN4+ == SMILES formula C19H21ClFN4+
+PASS NVS_c5/4zjiA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c5/4zjiA: back-transform is rigid (max pair-distance change 2.13e-14)
+PASS NVS_c5/4zjiD: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c5/4zjiD: formula after AddHs C19H21ClFN4+ == SMILES formula C19H21ClFN4+
+PASS NVS_c5/4zjiD: atom order and bonds identical to the 4zloA pose
+PASS NVS_c5/4zjiD: back-transform is rigid (max pair-distance change 8.88e-15)
+PASS NVS_c5/4zjjA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c5/4zjjA: formula after AddHs C19H21ClFN4+ == SMILES formula C19H21ClFN4+
+PASS NVS_c5/4zjjA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c5/4zjjA: back-transform is rigid (max pair-distance change 1.60e-14)
+PASS NVS_c11: docked-state SMILES parses
+PASS NVS_c11/4zloA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c11/4zloA: formula after AddHs C20H23ClFN4+ == SMILES formula C20H23ClFN4+
+PASS NVS_c11/4zloA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c11/4zloA: back-transform is rigid (max pair-distance change 4.44e-15)
+PASS NVS_c11/4zjiA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c11/4zjiA: formula after AddHs C20H23ClFN4+ == SMILES formula C20H23ClFN4+
+PASS NVS_c11/4zjiA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c11/4zjiA: back-transform is rigid (max pair-distance change 1.78e-14)
+PASS NVS_c11/4zjiD: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c11/4zjiD: formula after AddHs C20H23ClFN4+ == SMILES formula C20H23ClFN4+
+PASS NVS_c11/4zjiD: atom order and bonds identical to the 4zloA pose
+PASS NVS_c11/4zjiD: back-transform is rigid (max pair-distance change 1.15e-14)
+PASS NVS_c11/4zjjA: formal charge 1 == net_charge_docked_state 1
+PASS NVS_c11/4zjjA: formula after AddHs C20H23ClFN4+ == SMILES formula C20H23ClFN4+
+PASS NVS_c11/4zjjA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c11/4zjjA: back-transform is rigid (max pair-distance change 1.24e-14)
+PASS NVS_c13: docked-state SMILES parses
+PASS NVS_c13/4zloA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c13/4zloA: formula after AddHs C24H28ClFN4O2 == SMILES formula C24H28ClFN4O2
+PASS NVS_c13/4zloA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c13/4zloA: back-transform is rigid (max pair-distance change 7.99e-15)
+PASS NVS_c13/4zjiA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c13/4zjiA: formula after AddHs C24H28ClFN4O2 == SMILES formula C24H28ClFN4O2
+PASS NVS_c13/4zjiA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c13/4zjiA: back-transform is rigid (max pair-distance change 1.95e-14)
+PASS NVS_c13/4zjiD: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c13/4zjiD: formula after AddHs C24H28ClFN4O2 == SMILES formula C24H28ClFN4O2
+PASS NVS_c13/4zjiD: atom order and bonds identical to the 4zloA pose
+PASS NVS_c13/4zjiD: back-transform is rigid (max pair-distance change 1.07e-14)
+PASS NVS_c13/4zjjA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c13/4zjjA: formula after AddHs C24H28ClFN4O2 == SMILES formula C24H28ClFN4O2
+PASS NVS_c13/4zjjA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c13/4zjjA: back-transform is rigid (max pair-distance change 1.60e-14)
+PASS NVS_c2: docked-state SMILES parses
+PASS NVS_c2/4zloA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c2/4zloA: formula after AddHs C24H29ClFN5O == SMILES formula C24H29ClFN5O
+PASS NVS_c2/4zloA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c2/4zloA: back-transform is rigid (max pair-distance change 7.99e-15)
+PASS NVS_c2/4zjiA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c2/4zjiA: formula after AddHs C24H29ClFN5O == SMILES formula C24H29ClFN5O
+PASS NVS_c2/4zjiA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c2/4zjiA: back-transform is rigid (max pair-distance change 2.04e-14)
+PASS NVS_c2/4zjiD: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c2/4zjiD: formula after AddHs C24H29ClFN5O == SMILES formula C24H29ClFN5O
+PASS NVS_c2/4zjiD: atom order and bonds identical to the 4zloA pose
+PASS NVS_c2/4zjiD: back-transform is rigid (max pair-distance change 9.77e-15)
+PASS NVS_c2/4zjjA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c2/4zjjA: formula after AddHs C24H29ClFN5O == SMILES formula C24H29ClFN5O
+PASS NVS_c2/4zjjA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c2/4zjjA: back-transform is rigid (max pair-distance change 1.07e-14)
+PASS NVS_c3: docked-state SMILES parses
+PASS NVS_c3/4zloA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c3/4zloA: formula after AddHs C23H25ClF3N5O == SMILES formula C23H25ClF3N5O
+PASS NVS_c3/4zloA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c3/4zloA: back-transform is rigid (max pair-distance change 7.55e-15)
+PASS NVS_c3/4zjiA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c3/4zjiA: formula after AddHs C23H25ClF3N5O == SMILES formula C23H25ClF3N5O
+PASS NVS_c3/4zjiA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c3/4zjiA: back-transform is rigid (max pair-distance change 1.60e-14)
+PASS NVS_c3/4zjiD: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c3/4zjiD: formula after AddHs C23H25ClF3N5O == SMILES formula C23H25ClF3N5O
+PASS NVS_c3/4zjiD: atom order and bonds identical to the 4zloA pose
+PASS NVS_c3/4zjiD: back-transform is rigid (max pair-distance change 1.07e-14)
+PASS NVS_c3/4zjjA: formal charge 0 == net_charge_docked_state 0
+PASS NVS_c3/4zjjA: formula after AddHs C23H25ClF3N5O == SMILES formula C23H25ClF3N5O
+PASS NVS_c3/4zjjA: atom order and bonds identical to the 4zloA pose
+PASS NVS_c3/4zjjA: back-transform is rigid (max pair-distance change 1.60e-14)
+
+SUMMARY: 6 ligands, 24 poses, 0 FAIL

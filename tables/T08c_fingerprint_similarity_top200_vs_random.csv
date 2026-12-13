@@ -1,0 +1,4 @@
+population,median_pairwise_tanimoto,median_nearest_neighbor_tanimoto
+final top 200,0.154,0.428
+300 random Tier-1 subsets of 200 (mean of the subset medians),0.142,0.38
+300 random Tier-1 subsets of 200 (SD of the subset medians),0.003,0.0128

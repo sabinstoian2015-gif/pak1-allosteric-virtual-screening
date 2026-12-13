@@ -1,0 +1,2451 @@
+[02:09:22] post_run waiting for ALL_DONE
+[05:39:56] main run finished; disk: overlay          32G   16G   17G  50% /
+[05:40:06] retry list: 4
+tag main: 4096 complexes, 4096 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 1024 of 1024
+failed gates:
+warnings (soft gates):
+    outliers beyond 4 SD (0): []
+  4zjiA: n=1024 min -51.7 Q1 -39.9 median -35.6 Q3 -31.3 max -14.0
+    outliers beyond 4 SD (0): []
+  4zjiD: n=1024 min -48.7 Q1 -38.5 median -34.4 Q3 -30.4 max -17.3
+    outliers beyond 4 SD (0): []
+  4zjjA: n=1024 min -57.1 Q1 -41.7 median -37.3 Q3 -32.8 max -13.6
+    outliers beyond 4 SD (0): []
+
+by net charge of the ligand (mean GB delta TOTAL, kcal/mol; compare only within a class):
+  charge -1: n=140 mean -27.5 SD 7.0
+  charge  0: n=3904 mean -34.2 SD 6.5
+  charge  1: n=52 mean -37.4 SD 8.6
+[05:40:37] MAIN_COLLECTED
+control param: 6 ok
+tag main: 24 complexes, 24 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 6 of 6
+failed gates:
+warnings (soft gates):
+[05:45:15] CONTROLS_DONE
+200 100
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --igb: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+usage: run_complex.py [-h] [--tag TAG] [--stage2-wt STAGE2_WT] [--igb IGB]
+                      [--gpu-slots GPU_SLOTS] [--pb]
+                      lid rec work
+run_complex.py: error: argument --stage2-wt: expected one argument
+tag sens_igb5: 0 complexes, 0 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 0 of 0
+tag sens_wt1: 0 complexes, 0 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 0 of 0
+tag sens_wt10: 0 complexes, 0 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 0 of 0
+tag sens_pb: 200 complexes, 200 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 0 of 185
+tag repeat: 100 complexes, 100 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 0 of 96
+[05:59:51] SENSITIVITY_DONE
+tar: complexes/dbg2: File removed before we read it
+tar: complexes/sens_dbg: File removed before we read it
+tar: complexes: file changed as we read it
+tar: The following options were used after non-option arguments.  These options are positional and affect only arguments that follow them.  Please, rearrange them properly.
+tar: --exclude ‘complexes/main’ has no effect
+tar: --exclude ‘complexes/dbg’ has no effect
+tar: Exiting with failure status due to previous errors
+-rw-rw-r-- 1 root root 1360526619 Oct 15 06:01 /root/PAK1_MMGBSA_complexes_main.tar.gz
+-rw-rw-r-- 1 root root 1495744543 Oct 15 06:03 /root/PAK1_MMGBSA_complexes_other.tar.gz
+-rw-rw-r-- 1 root root    8140964 Oct 15 06:03 /root/PAK1_MMGBSA_controls.tar.gz
+-rw-rw-r-- 1 root root   16256450 Oct 15 06:03 /root/PAK1_MMGBSA_ligands.tar.gz
+-rw-rw-r-- 1 root root    2800326 Oct 15 05:59 /root/PAK1_MMGBSA_tables.tar.gz
+[06:03:54] POST_ALL_DONE

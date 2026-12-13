@@ -1,0 +1,4 @@
+population,n,pose_in_crystal_pocket_4_of_4_pct,pose_in_crystal_pocket_ge3_pct,glu315_anchor_ge3_receptors_pct,glu315_anchor_0_receptors_pct,mean_conserved_residue_contacts_of_5,pose_agree_2A_ge3_pct
+all Tier 1,5011,38.9,64.0,1.2,72.4,3.73,8.0
+final top 200,200,83.0,97.5,1.0,55.5,4.37,24.0
+stage-1 consensus top 200,200,87.0,98.5,2.0,56.0,4.41,18.0

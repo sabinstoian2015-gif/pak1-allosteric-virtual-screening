@@ -1,0 +1,44 @@
+frozen reference (V2): per-receptor mean and population SD of the Vina scores, and the size/logP fit, are those of FINAL_properties.csv
+size/logP quadratic fit of best-Z: R^2 = 0.594  (coefficients of 1, n, logP, n^2, logP^2, n*logP = [7.15596, -0.39357, -0.44426, 0.00477, 0.01711, 0.00701])
+
+Comparison with the library table the score was first built from (max |difference| over 6,996 compounds; "n differ" counts differences beyond the tolerance)
+column                        tolerance    max|diff|  n differ
+V2: the 24 re-docked compounds are left out of this comparison (their inputs differ on purpose); the three informational rank columns are not compared
+   (checked: heavy-atom count and logP of the re-docked compounds are unchanged, so the frozen size/logP fit applies to them as it is)
+vina_4zloA                        5e-04    0.000e+00         0
+vina_4zjiA                        5e-04    0.000e+00         0
+vina_4zjiD                        5e-04    0.000e+00         0
+vina_4zjjA                        5e-04    0.000e+00         0
+meanZ                             0e+00    0.000e+00         0
+bestZ                             0e+00    0.000e+00         0
+bestZ_sizecorrected               0e+00    0.000e+00         0
+rank_bestZ_sizecorrected       n/a (V2)
+rank_bestZ                     n/a (V2)
+rank_meanZ                     n/a (V2)
+n_heavy                           0e+00    0.000e+00         0
+logP                              1e-06    0.000e+00         0
+plip_contacts_mean8               1e-09    0.000e+00         0
+plip_contacts_max8                0e+00    0.000e+00         0
+plip_cons5_mean                   1e-09    0.000e+00         0
+geo_anchor_nrec                   0e+00    0.000e+00         0
+geo_glu_donor_nrec                0e+00    0.000e+00         0
+geo_glu_amine_nrec                0e+00    0.000e+00         0
+geo_in_pocket_nrec                0e+00    0.000e+00         0
+geo_all5_nrec                     0e+00    0.000e+00         0
+geo_mean_cons5                    1e-09    0.000e+00         0
+geo_min_centroid_dist             5e-03    5.000e-03         0
+bestvina_pose_in_pocket           0e+00    0.000e+00         0
+anchor_vina_gap                   5e-03    1.776e-15         0
+pose_agree_2A                     0e+00    0.000e+00         0
+pose_agree_3A                     0e+00    0.000e+00         0
+pose_min_pair_rmsd                5e-03    5.000e-03         0
+mw                                5e-03    0.000e+00         0
+net_charge                        0e+00    0.000e+00         0
+prot_any                          0e+00    0.000e+00         0
+prot_likely_wrong                 0e+00    0.000e+00         0
+bestvina_receptor                 exact                      0
+assay_verdict                     exact                      0
+prot_flag                         exact                      0
+
+tiers from the re-derived table: BASE 5646, BASE_CLEAN 5011  (library table: 5646, 5011)
+RESULT: every input of the score re-derived from the raw sources matches the library table

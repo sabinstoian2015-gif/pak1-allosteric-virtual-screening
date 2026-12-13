@@ -1,0 +1,4 @@
+tag repeat: 100 complexes, 100 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 0 of 96
+failed gates:
+warnings (soft gates):

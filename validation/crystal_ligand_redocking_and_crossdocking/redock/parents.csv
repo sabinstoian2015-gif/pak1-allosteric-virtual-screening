@@ -1,0 +1,4 @@
+ligand_id,parent_neutral_smiles,parent_charge
+NVS1_4PV,CN1CCN(C2=Nc3cc(F)ccc3Nc3ccc(F)cc32)CC1,0
+NVS11_4OQ,CCN1c2ccc(F)cc2N=C(N2CCN(C)CC2)c2cc(Cl)ccc21,0
+NVS2_4OR,CCN1c2ccc(F)cc2N=C(N[C@H]2CCN(C(=O)NC(C)(C)C)C2)c2cc(Cl)ccc21,0

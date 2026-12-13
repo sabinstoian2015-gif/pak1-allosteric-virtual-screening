@@ -1,0 +1,20 @@
+# Exact versions of the Python packages used by scripts/ and tests/ in this repository.
+#
+# Tested set: Python 3.13.18, Linux x86-64. With these versions 03_assay_flags.py, 06_consensus.py and
+# 08_final_ranking.py were re-run on the stored data of the study (6,996 compounds) and every output equals the
+# shipped table (README.md, "How this was checked", "Re-run with the pinned versions").
+#
+# rdkit: the Methods name RDKit 2023.09.6. That release was built against NumPy 1.x: with NumPy 2.x it prints a
+# compatibility error when rdkit.Chem is imported and crashes (segmentation fault) in calls that pass arrays between
+# RDKit and NumPy, so it is not combined here with NumPy 2.5.3. The ligand flags are identical for RDKit 2023.09.6
+# (also when run with NumPy 2.5.3), 2025.09.6, 2026.09.1 and 2026.09.3 (all 6,996 compounds), so the newest release
+# that is also cited in the manuscript (RDKit 2026.09.1 documentation, filter catalogs) is pinned here. To run
+# RDKit 2023.09.6 itself use requirements-rdkit2023.txt (Python 3.12, NumPy 1.26).
+numpy==2.5.3
+pandas==3.0.5
+rdkit==2026.9.1
+
+# Not installable with pip (install separately; versions as in the Methods):
+#   Uni-Dock 1.1.0                         01_dock.py
+#   PLIP 3.0.1 with Open Babel 3.1.0       02_plip.py
+#   AmberTools 26.0 (tleap, antechamber, parmchk2, MMPBSA.py 14.0) and pmemd.cuda of Amber 26    07_mmgbsa/

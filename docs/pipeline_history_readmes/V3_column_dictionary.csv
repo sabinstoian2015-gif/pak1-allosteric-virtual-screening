@@ -1,0 +1,133 @@
+column,group,n_nonempty,n_yes,meaning
+rank_V3,ranking V3,6996,,"Position in this file (1 = best): tier 1 in the order of rank_consensus_clean_V3, then tiers 2 and 3 in the order of V2 (rank_consensus_all)."
+ligand_id,ranking,6996,,Library ID.
+tier,ranking,6996,,"""1 clean"" = rankable as it is: ADP-Glo verdict not HIGH_RISK, MW <= 500, protonation not flagged. ""2 protonation-flagged (re-dock before plating)"": passes the first two but carries a protonation flag. ""3 excluded"": HIGH_RISK, MW > 500 or protonation likely wrong."
+exclusion_reason,ranking,1350,,Why a tier-3 compound is excluded (assay HIGH_RISK / MW>500 / protonation likely wrong); empty otherwise.
+rank_consensus_clean_V3,ranking V3,5011,,"HEADLINE RANK OF V3 among the 5,011 tier-1 compounds. Ranks 1-1000 are the 1,000 compounds that were scored with MM-GBSA (V2 ranks 1-1000), re-ordered by p_cons_V3; ranks 1001-5011 are V2's ranks, unchanged (those compounds have no MM-GBSA energy). Ties broken by p_geo, p_cont, p_dock, p_gbsa (descending), then ligand_id. Empty outside tier 1."
+top_pct_clean_V3,ranking V3,5011,,"100 x rank_consensus_clean_V3 / 5,011. Empty outside tier 1."
+rank_band_V3,ranking V3,5011,,"Band of rank_consensus_clean_V3: A 1-50, B 51-200, C 201-500, D 501-1000, E 1001-2500, F 2501+. Exact ranks inside a band carry little information."
+p_cons_V3,ranking V3,6996,,"THE V3 SCORE: min(p_dock, p_cont, p_geo, p_gbsa) for the 1,000 scored compounds and the 24 re-docked V2 compounds; for every other compound the V2 p_cons."
+weakest_axis_V3,ranking V3,6996,,"Which family sets p_cons_V3: docking, contacts, pose or mmgbsa (joined by + when they tie)."
+rank_change_V3_vs_V2,ranking V3,5011,,"rank_consensus_clean (V2) minus rank_consensus_clean_V3; positive = the compound moves up in V3. Tier 1 only; 0 for the 4,011 compounds without an MM-GBSA energy."
+n_gbsa_variants_top200,stability V3,5011,,"Number of the 20 rankings (V3 and its 19 one-change variants of the MM-GBSA family, sensitivity/variants_overview.csv) that place the compound in the top 200. Tier 1 only; 0 for compounds without an MM-GBSA energy."
+robust_top200_V3,stability V3,5011,178,"Yes if the compound is in the top 200 of at least 16 of the 20 rankings. A description of sensitivity to the choices of the MM-GBSA family, not a probability of activity. The V2 robustness variants (S01-S27) were not re-run with the MM-GBSA family."
+gbsa_status,MM-GBSA family,6996,,"scored = one of the 1,000 tier-1 compounds of V2 ranks 1-1000; scored (V2 re-docked state; outside tier 1) = one of the 24 compounds re-docked by V2 (tiers 2 and 3), scored in the V2 state only; not scored = no MM-GBSA energy."
+p_gbsa,MM-GBSA family,1024,,"THE FOURTH FAMILY: C + (1 - C) x p_gbsa_within_class with C = 0.503093194971 (the lowest p_cons inside the scored set), so that it lives on the same interval as the other three families inside the scored set; C if the score is undefined (fewer than 2 receptors with the pose in the pocket). Empty for compounds that were not scored."
+p_gbsa_within_class,MM-GBSA family,1024,,Percentile of gbsa_score among the scored tier-1 compounds of the same net charge (average rank for ties; 1.0 = best); 0 if the score is undefined.
+gbsa_score,MM-GBSA family,1006,,"S = minus the mean of the receptor z-scores gbsa_z_<receptor> over the receptors with the pose in the pocket (higher = more favourable than a compound of the same size, logP and charge class). Defined if at least 2 receptors qualify, else empty."
+gbsa_n_receptors_used,MM-GBSA family,1024,,"Number of receptors (0-4) with the docked pose in the crystal pocket, i.e. entering gbsa_score."
+gbsa_z_4zloA,MM-GBSA family,891,,"Residual of the Job 5 GB energy on 4zloA after the fit on heavy atoms, logP and charge class, divided by the residual SD of that fit (negative = more favourable than expected). Empty if the pose is not in the pocket on 4zloA."
+gbsa_z_4zjiA,MM-GBSA family,916,,"Residual of the Job 5 GB energy on 4zjiA after the fit on heavy atoms, logP and charge class, divided by the residual SD of that fit (negative = more favourable than expected). Empty if the pose is not in the pocket on 4zjiA."
+gbsa_z_4zjiD,MM-GBSA family,863,,"Residual of the Job 5 GB energy on 4zjiD after the fit on heavy atoms, logP and charge class, divided by the residual SD of that fit (negative = more favourable than expected). Empty if the pose is not in the pocket on 4zjiD."
+gbsa_z_4zjjA,MM-GBSA family,994,,"Residual of the Job 5 GB energy on 4zjjA after the fit on heavy atoms, logP and charge class, divided by the residual SD of that fit (negative = more favourable than expected). Empty if the pose is not in the pocket on 4zjjA."
+gbsa_dG_4zloA,MM-GBSA family,1024,,"Job 5 GB energy (""GB delta TOTAL"": complex - receptor - ligand, relaxed single structure, igb=2, no entropy), kcal/mol, on 4zloA."
+gbsa_dG_4zjiA,MM-GBSA family,1024,,"Job 5 GB energy (""GB delta TOTAL"": complex - receptor - ligand, relaxed single structure, igb=2, no entropy), kcal/mol, on 4zjiA."
+gbsa_dG_4zjiD,MM-GBSA family,1024,,"Job 5 GB energy (""GB delta TOTAL"": complex - receptor - ligand, relaxed single structure, igb=2, no entropy), kcal/mol, on 4zjiD."
+gbsa_dG_4zjjA,MM-GBSA family,1024,,"Job 5 GB energy (""GB delta TOTAL"": complex - receptor - ligand, relaxed single structure, igb=2, no entropy), kcal/mol, on 4zjjA."
+gbsa_pocket_4zloA,MM-GBSA family,1024,891,Yes if the pose on 4zloA is in the crystal pocket (the V2 definition); only these receptors enter gbsa_score.
+gbsa_pocket_4zjiA,MM-GBSA family,1024,916,Yes if the pose on 4zjiA is in the crystal pocket (the V2 definition); only these receptors enter gbsa_score.
+gbsa_pocket_4zjiD,MM-GBSA family,1024,863,Yes if the pose on 4zjiD is in the crystal pocket (the V2 definition); only these receptors enter gbsa_score.
+gbsa_pocket_4zjjA,MM-GBSA family,1024,994,Yes if the pose on 4zjjA is in the crystal pocket (the V2 definition); only these receptors enter gbsa_score.
+gbsa_dG_mean4,MM-GBSA family,1024,,"Mean over the four receptors of the Job 5 GB energy dG (igb=2, no entropy term, kcal/mol), whatever the pose location. NOT a binding free energy, and not size-corrected: it correlates with heavy atoms (Spearman -0.66). Not used by the score."
+gbsa_dG_mean4_igb5,MM-GBSA family,1024,,The same for the igb=5 run of Job 5 (sensitivity only).
+p_gbsa_igb5,MM-GBSA family,1024,,"p_gbsa computed with the igb=5 energies, otherwise the same procedure (sensitivity only; not used by the score)."
+rank,ranking V2,6996,,"V2 position in the V2 file. Position in this file (1 = best). Tier 1 first in the order of rank_consensus_clean, then tier 2, then tier 3 (each in the order of rank_consensus_all)."
+rank_consensus_clean,ranking V2,5011,,"V2 headline rank (without MM-GBSA). HEADLINE RANK. Position among the tier-1 compounds by p_cons; ties broken by p_geo, p_cont, p_dock (all descending), then ligand_id. Empty outside tier 1."
+top_pct_clean,ranking V2,5011,,V2 (without MM-GBSA). 100 x rank_consensus_clean / number of tier-1 compounds. Empty outside tier 1.
+rank_band,ranking V2,5011,,"V2 (without MM-GBSA). Band of the headline rank: A 1-50, B 51-200, C 201-500, D 501-1000, E 1001-2500, F 2501+. Exact ranks inside a band carry little information: p_cons is a minimum of three percentiles and many compounds share a value. Read the band and the stability columns."
+p_cons,ranking V2,6996,,"V2 score = min(p_dock, p_cont, p_geo), without MM-GBSA. THE SCORE: min(p_dock, p_cont, p_geo), 0-1, higher = better. Percentiles are taken inside tier 1; compounds outside tier 1 are placed against the same distribution. Written with the 12 decimals the sort uses."
+weakest_axis,ranking V2,6996,,"V2 (without MM-GBSA). Which family sets p_cons: docking, contacts or pose (joined by + when they tie)."
+p_dock,ranking,6996,,Docking family: percentile of bestZ_sizecorrected (lower is better).
+p_cont,ranking,6996,,Contacts family: percentile of plip_contacts_mean8.
+p_geo,ranking,6996,,"Pose-trust family: mean of the percentiles of geo_mean_cons5, geo_in_pocket_nrec, pose_agree_2A and geo_anchor_nrec."
+rank_consensus_balanced_clean,ranking V2,5011,,"V2 (without MM-GBSA). Pre-declared sensitivity ranking: as the headline, but p_geo (a mean of four percentiles, hence compressed) is re-percentiled inside tier 1 before the min. Empty outside tier 1."
+rank_consensus_all,ranking V2,6996,,"V2 (without MM-GBSA). The headline score ranked over all 6,996 compounds, ineligible ones included (a full-library statement only; most of its top is not eligible as it is)."
+rank_best_raw_score,ranking,6996,,"Position in the earlier best-score-only folder (job4alternate ranking): lowest raw Vina score over the four receptors, ties by ligand_id."
+robust_top200,stability,5011,105,"V2 score (without MM-GBSA); the 28 rankings of V2 were not re-run with the MM-GBSA family. Yes if the compound is inside the top 200 in at least 23 of the 28 rankings (headline + 27 one-change specification variants, sensitivity/variants_overview.csv). Tier 1 only. A descriptive stability index, not a confidence level."
+robust_top500,stability,5011,343,V2 score (without MM-GBSA); the 28 rankings of V2 were not re-run with the MM-GBSA family. The same for the top 500.
+rank_variants_min,stability,5011,,V2 score (without MM-GBSA); the 28 rankings of V2 were not re-run with the MM-GBSA family. Best position the compound reaches in any of the 28 rankings.
+rank_variants_median,stability,5011,,V2 score (without MM-GBSA); the 28 rankings of V2 were not re-run with the MM-GBSA family. Median position over the 28 rankings.
+rank_variants_max,stability,5011,,V2 score (without MM-GBSA); the 28 rankings of V2 were not re-run with the MM-GBSA family. Worst position over the 28 rankings.
+n_variants_top100,stability,5011,,V2 score (without MM-GBSA); the 28 rankings of V2 were not re-run with the MM-GBSA family. Number of the 28 rankings that place the compound in the top 100.
+n_variants_top200,stability,5011,,V2 score (without MM-GBSA); the 28 rankings of V2 were not re-run with the MM-GBSA family. Number of the 28 rankings that place the compound in the top 200.
+n_variants_top500,stability,5011,,V2 score (without MM-GBSA); the 28 rankings of V2 were not re-run with the MM-GBSA family. Number of the 28 rankings that place the compound in the top 500.
+plan_cohort_DRAFT,plan,200,,"Cohort of the draft 200-compound selection plan (A1, A2, B, C, D, E, F, R); empty if the compound is not in the plan. From cohort_assignment_DRAFT.csv."
+bestZ_sizecorrected,docking family,6996,,"Docking input of the score: lowest per-receptor Z of the Vina score minus a quadratic fit on heavy atoms and logP (R2 of the fit on the library 0.594), rounded to 4 decimals. Lower = better. V2: the fit is the one of the 11-Oct table, kept fixed."
+bestZ,docking family,6996,,Lowest of the four per-receptor Z-scores.
+meanZ,docking family,6996,,Mean of the four per-receptor Z-scores (not used by the score).
+vina_4zloA,docking family,6996,,"Uni-Dock (Vina scoring) score of the top pose in that receptor, kcal/mol, exhaustiveness 16, seed 42."
+vina_4zjiA,docking family,6996,,The same for 4zjiA.
+vina_4zjiD,docking family,6996,,The same for 4zjiD.
+vina_4zjjA,docking family,6996,,The same for 4zjjA.
+z_4zloA,docking family,6996,,"Z-score of vina_4zloA over the 6,996 compounds (population SD), 5 decimals. Each receptor has its own mean and SD, which removes the receptor offset of the raw scores. V2: mean and SD are those of the 11-Oct scores of all 6,996 compounds, kept fixed, so that only the 24 re-docked compounds move."
+z_4zjiA,docking family,6996,,The same for 4zjiA.
+z_4zjiD,docking family,6996,,The same for 4zjiD.
+z_4zjjA,docking family,6996,,The same for 4zjjA.
+best_raw_vina,docking family,6996,,Lowest raw Vina score of the four receptors (the key of the best-score-only folder). Not used by the score.
+best_raw_vina_receptor,docking family,6996,,"Receptor of best_raw_vina (first in the order 4zloA, 4zjiA, 4zjiD, 4zjjA on an exact tie)."
+rank_bestZ_sizecorrected,docking family,6996,,"Position over all 6,996 by bestZ_sizecorrected (informational; not the score)."
+rank_bestZ,docking family,6996,,"Position over all 6,996 by bestZ (informational)."
+rank_meanZ,docking family,6996,,"Position over all 6,996 by meanZ (informational)."
+plip_contacts_mean8,contacts family,6996,,"Contacts input of the score: mean over the 4 receptors of the number of the 8 reference residues (299, 315, 319, 328, 344, 406, 407, 408) that PLIP finds in the top pose. Your plipVINA_mean_n_novartis_res."
+plip_contacts_max8,contacts family,6996,,The maximum of that number over the 4 receptors.
+plip_cons5_mean,contacts family,6996,,"The same mean restricted to the five residues within 4 A of the ligand in all four crystals (315, 319, 328, 406, 407). Not used by the score (variant S16 uses it)."
+geo_mean_cons5,pose-trust family,6996,,"Mean over the 4 receptors of how many of the five conserved residues (315, 319, 328, 406, 407) have a heavy atom within 4.0 A of a ligand heavy atom of the top pose."
+geo_in_pocket_nrec,pose-trust family,6996,,Number of receptors (0-4) in which the top pose is in the crystal pocket: ligand centroid within 3.5 A of the crystal-ligand centroid and at least half of the crystal-ligand atoms have a docked atom within 2.0 A.
+pose_agree_2A,pose-trust family,6996,,"Size (1-4) of the largest group of receptors whose top poses agree within 2.0 A (nearest same-element atom RMSD both ways, after C-alpha superposition on 4zloA)."
+geo_anchor_nrec,pose-trust family,6996,,"Number of receptors (0-4) in which the top pose has an N/O carrying a polar H, or a protonatable aliphatic amine N, within 3.6 A of a Glu315 carboxylate O (the Glu315 contact seen in all four crystal ligands)."
+geo_glu_donor_nrec,pose-trust family,6996,,Receptors (0-4) with the donor half of that anchor. Not used by the score.
+geo_glu_amine_nrec,pose-trust family,6996,,Receptors (0-4) with the protonatable-amine half of that anchor. Not used by the score.
+geo_all5_nrec,pose-trust family,6996,,Receptors (0-4) in which all five conserved residues are within 4.0 A. Not used by the score.
+geo_min_centroid_dist,pose-trust family,6996,,Smallest distance (A) between the top-pose centroid and the crystal-ligand centroid over the 4 receptors. Not used by the score.
+pose_agree_3A,pose-trust family,6996,,As pose_agree_2A with a 3.0 A tolerance. Not used by the score.
+pose_min_pair_rmsd,pose-trust family,6996,,Smallest pairwise RMSD (A) between the four top poses. Not used by the score.
+bestvina_pose_in_pocket,pose-trust family,6996,5395,Yes if the top pose of the best raw Vina receptor is in the crystal pocket (definition as geo_in_pocket_nrec). Not used by the score.
+anchor_vina_gap,pose-trust family,1945,,Vina score of the best anchor-making top pose minus best_raw_vina (0 = the best-scoring pose is an anchor pose). Empty if no receptor makes the anchor. Not used by the score.
+pose_receptor,displayed pose,6996,,Receptor whose top pose is written to the SDF and described by the pose columns below: the receptor with the lowest Z (the one that sets bestZ).
+pose_vina_score,displayed pose,6996,,Vina score of that pose (kcal/mol).
+pose_in_pocket,displayed pose,6996,5542,Yes if that pose is in the crystal pocket (definition as geo_in_pocket_nrec).
+pose_glu_anchor,displayed pose,6996,660,Yes if that pose makes the Glu315 anchor contact (definition as geo_anchor_nrec).
+pose_centroid_dist_A,displayed pose,6996,,Distance (A) from that pose centroid to the crystal-ligand centroid of the same receptor.
+pose_crystal_ligand_coverage,displayed pose,6996,,Fraction of crystal-ligand heavy atoms with a docked heavy atom within 2.0 A.
+pose_n_conserved5,displayed pose,6996,,How many of the five conserved residues are within 4.0 A of that pose (0-5).
+glu315_plip,displayed pose,6996,3344,PLIP 3.0.1 (your run) reports an interaction of any type between that pose and Glu315.
+glu315_hbond_or_saltbridge_plip,displayed pose,6996,897,"The same, restricted to hydrogen bond or salt bridge."
+lys299_plip,displayed pose,6996,3367,PLIP interaction of any type with Lys299.
+thr406_plip,displayed pose,6996,5,"PLIP interaction with Thr406 (PLIP reports it in only 24 of the 27,984 library poses)."
+glu315_within_4A,displayed pose,6996,6266,Any ligand heavy atom of that pose within 4.0 A of any heavy atom of Glu315 in the crystal receptor.
+lys299_within_4A,displayed pose,6996,4225,The same for Lys299.
+thr406_within_4A,displayed pose,6996,3282,The same for Thr406 (the usable Thr406 check).
+plip_n_key_residues_pose,displayed pose,6996,,How many of the 8 reference residues PLIP finds in that pose.
+plip_key_residues_pose,displayed pose,6520,,Which of the 8 reference residues PLIP finds in that pose.
+plip_score_ge_3_5,displayed pose,6996,108,"Yes if plip_contacts_mean8 >= 3.5, the cut that gave your 108-compound list (the set is identical)."
+protonation_issue,flags,6996,816,"Protonation audit: borderline pKa (within 1 unit of 7.4), forced protonation, veto, or implausible acid pKa."
+protonation_detail,flags,816,,"What the 11-Oct protonation audit found (borderline_pKa, override, veto, implausible_acid_pKa). Not re-run for V2: the flags that set the tiers do not change, because V2 changes the state decision and not the pKa predictions. For the 24 compounds of the V2 update see protonation_v2_update."
+protonation_likely_wrong,flags,6996,37,Protonation audit: chemically implausible charged site (tier 3).
+protonation_v2_update,flags,24,,"Empty, except for the 24 compounds whose docked protonation state was changed by the V2 protonation workflow (14 Oct 2026) and that were docked again: what changed (rule, MolGpKa pKa of the site, net charge before and after). For these 24 rows the docking, contacts, pose and structure columns are the results of the new docking; the 11-Oct values are in V2_changes/."
+pains,flags,6996,90,Alert flag from your ASSAY_FLAGS_all_compounds.csv (pains_match holds the matched pattern).
+brenk,flags,6996,1313,Alert flag (brenk_match holds the pattern).
+nih,flags,6996,60,Alert flag (nih_match holds the pattern).
+michael_acceptor,flags,6996,432,Alert flag (michael_acceptor_match holds the pattern).
+reactive,flags,6996,23,Alert flag.
+thiol_reactive,flags,6996,8,Alert flag.
+coumarin_chromone,flags,6996,163,Alert flag (coumarin / chromone).
+luciferase_chemotype,flags,6996,499,"Alert flag: chemotype that inhibits firefly luciferase, which reads out ADP-Glo."
+redox_cycler,flags,6996,3,Alert flag.
+chelator,flags,6996,31,Alert flag.
+dye_like,flags,6996,113,Alert flag (nitroaromatic / dye-like).
+aggregator_risk,flags,6996,972,Alert flag.
+large_fused_aromatic,flags,6996,2,Alert flag (four or more fused aromatic rings).
+pains_match,flags,90,,Matched PAINS pattern.
+brenk_match,flags,1313,,Matched Brenk pattern.
+nih_match,flags,60,,Matched NIH pattern.
+michael_acceptor_match,flags,432,,Matched Michael-acceptor pattern.
+adpglo_verdict,flags,6996,,CLEAN / CAUTION / HIGH_RISK from your ASSAY_FLAGS file. HIGH_RISK is tier 3; CAUTION is not penalised.
+adpglo_risk_score,flags,6996,,The risk score behind the verdict.
+mw,compound,6996,,Molecular weight of the neutral parent.
+mw_gt_500,compound,6996,252,Yes if MW > 500.
+n_heavy_atoms,compound,6996,,Heavy atoms.
+logP,compound,6996,,logP used in the size correction (from your table).
+net_charge_docked_state,compound,6996,,Net charge of the docked protonation state.
+smiles_docked_state,compound,6996,,"Protonation state that was docked (MolGpKa at pH 7.4; V2 rules of 14 Oct 2026: a ring N-H acid is ionised only if its pKa is below 6.4, a pyrrole/indole-type N-H never). 24 compounds differ from the 11-Oct folder."
+smiles_parent,compound,6996,,Neutral parent SMILES.
+pose_frame,compound,6996,,Frame of the SDF coordinates (4zloA).

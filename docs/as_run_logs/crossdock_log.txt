@@ -1,0 +1,27 @@
+==============================
+*** Open Babel Warning  in PerceiveBondOrders
+  Failed to kekulize aromatic bonds in OBMol::PerceiveBondOrders (title is /root/molgpka/redock/cross/4PV_A.pdb)
+
+dockings finished; exit codes: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+TOP-POSE VINA SCORE (kcal/mol), exhaustiveness 16, seed 42   [rows = ligand from its native PDB; columns = receptor]
+                                         4zloA  4zjiA(=ch B)         4zjiD         4zjjA
+4PV (cpd 1, 12000 nM)                    -9.66         -8.83        -10.09        -10.09
+4OQ chain B (cpd 11, 323 nM)             -7.71        -10.49         -6.59         -8.97
+4OQ chain D (cpd 11, 323 nM)             -9.21         -8.49        -10.89         -9.33
+4OR (cpd 2, 18 nM)                       -8.51         -9.58         -8.70        -12.36
+
+TOP-RANKED POSE RMSD to the ligand's own crystal pose, in the receptor frame (A)   [* = within 2 A]   (best of all modes in brackets)
+                                               4zloA        4zjiA(=ch B)               4zjiD               4zjjA
+4PV (cpd 1, 12000 nM)                0.18* ( 0.18)     3.14  ( 3.14)     0.53* ( 0.53)     1.19* ( 1.19)
+4OQ chain B (cpd 11, 323 nM)         6.16  ( 6.16)     0.28* ( 0.28)    10.59  (10.59)     0.44* ( 0.44)
+4OQ chain D (cpd 11, 323 nM)         0.68* ( 0.68)     3.22  ( 3.22)     0.29* ( 0.29)     0.96* ( 0.96)
+4OR (cpd 2, 18 nM)                   5.82  ( 2.77)     0.91* ( 0.91)     5.13  ( 5.13)     0.25* ( 0.25)
+
+superposition quality (pocket residues, Calpha RMSD after fit): [('4OQ chain B (cpd 11, 323 nM)', '4zloA', 52, 3.59), ('4OR (cpd 2, 18 nM)', '4zloA', 60, 3.38), ('4OQ chain D (cpd 11, 323 nM)', '4zloA', 47, 2.68)] ... (full list in the log file)
+
+RANKING OF THE LIGANDS WITHIN EACH RECEPTOR vs the article potency order (IC50: 4OR 18 nM < 4OQ 323 nM < 4PV 12000 nM)
+  4zloA          Vina best -> worst: 4PV (-9.66)  >  4OQ chain D (-9.21)  >  4OR (-8.51)  >  4OQ chain B (-7.71)   | Spearman vs potency (4 ligands, 2 of them the same compound): -0.63
+  4zjiA(=ch B)   Vina best -> worst: 4OQ chain B (-10.49)  >  4OR (-9.58)  >  4PV (-8.83)  >  4OQ chain D (-8.49)   | Spearman vs potency (4 ligands, 2 of them the same compound): +0.32
+  4zjiD          Vina best -> worst: 4OQ chain D (-10.89)  >  4PV (-10.09)  >  4OR (-8.70)  >  4OQ chain B (-6.59)   | Spearman vs potency (4 ligands, 2 of them the same compound): -0.32
+  4zjjA          Vina best -> worst: 4OR (-12.36)  >  4PV (-10.09)  >  4OQ chain D (-9.33)  >  4OQ chain B (-8.97)   | Spearman vs potency (4 ligands, 2 of them the same compound): +0.32

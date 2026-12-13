@@ -1,0 +1,8 @@
+variable_1,variable_2,comparison,spearman_rho_tier1,second_route_pearson_of_ranks,n
+geo_mean_cons5,plip_contacts_mean8,"core-residue coverage (4 A heavy-atom proximity, 5 residues) vs PLIP contact count (8 residues)",0.437,0.437,5011
+geo_mean_cons5,plip_cons5_mean,core-residue coverage vs PLIP contacts restricted to the same 5 residues,0.463,0.463,5011
+geo_mean_cons5,contacts_3_nonconserved,"core-residue coverage vs PLIP contacts to the 3 residues outside the core set (Lys299, Met344, Phe408)",0.098,0.098,5011
+plip_contacts_mean8,plip_cons5_mean,PLIP contact count (8) vs PLIP contacts restricted to the 5 core residues,0.877,0.877,5011
+p_cont,p_geo,P_contact vs P_geo,0.31,0.31,5011
+p_cont,p_dock,P_contact vs P_dock,0.175,0.175,5011
+p_geo,p_dock,P_geo vs P_dock,0.198,0.198,5011

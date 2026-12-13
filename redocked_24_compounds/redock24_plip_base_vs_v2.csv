@@ -1,0 +1,97 @@
+ligand_id,receptor,n_key_residues_base,key_residues_base,glu315_interaction_types_base,n_key_residues_v2,key_residues_v2,glu315_interaction_types_v2,changed_key,changed_glu
+A0061211,4zloA,1,315,hydrogen_bond,2,315 407,hydrophobic_interaction,True,True
+A0061211,4zjiA,2,299 315,hydrophobic_interaction,2,299 315,hydrogen_bond+hydrophobic_interaction,False,True
+A0061211,4zjiD,2,315 328,hydrophobic_interaction,2,315 328,hydrophobic_interaction,False,False
+A0061211,4zjjA,1,315,hydrophobic_interaction,2,299 319,,True,True
+C200-7454,4zloA,2,315 407,hydrophobic_interaction,2,315 407,hydrophobic_interaction,False,False
+C200-7454,4zjiA,1,299,,1,299,,False,False
+C200-7454,4zjiD,1,407,,1,407,,False,False
+C200-7454,4zjjA,2,299 319,,2,299 319,,False,False
+C200-7613,4zloA,2,328 407,,2,328 407,,False,False
+C200-7613,4zjiA,1,299,,2,299 328,,True,False
+C200-7613,4zjiD,3,299 328 407,,3,299 328 407,,False,False
+C200-7613,4zjjA,2,299 319,,3,299 319 328,,True,False
+C200-7655,4zloA,2,328 407,,2,328 407,,False,False
+C200-7655,4zjiA,1,299,,2,299 328,,True,False
+C200-7655,4zjiD,1,315,hydrophobic_interaction,1,315,hydrophobic_interaction,False,False
+C200-7655,4zjjA,1,299,,1,299,,False,False
+C202-3661,4zloA,3,299 407 408,,2,315 319,hydrophobic_interaction,True,True
+C202-3661,4zjiA,1,315,hydrophobic_interaction,1,315,hydrophobic_interaction,False,False
+C202-3661,4zjiD,0,,,0,,,False,False
+C202-3661,4zjjA,1,407,,1,407,,False,False
+C365-0001,4zloA,2,315 408,hydrophobic_interaction,1,315,hydrophobic_interaction,True,False
+C365-0001,4zjiA,2,299 407,,1,407,,True,False
+C365-0001,4zjiD,3,319 328 407,,2,328 407,,True,False
+C365-0001,4zjjA,2,299 328,,3,299 319 328,,True,False
+C365-0052,4zloA,2,407 408,,2,407 408,,False,False
+C365-0052,4zjiA,3,299 315 407,hydrophobic_interaction,2,299 407,,True,True
+C365-0052,4zjiD,1,315,hydrophobic_interaction,1,315,hydrophobic_interaction,False,False
+C365-0052,4zjjA,2,299 407,,2,299 407,,False,False
+C766-0003,4zloA,2,315 407,hydrophobic_interaction,2,315 407,hydrophobic_interaction,False,False
+C766-0003,4zjiA,1,299,,4,299 315 328 407,hydrogen_bond,True,True
+C766-0003,4zjiD,1,407,,2,315 407,hydrophobic_interaction,True,True
+C766-0003,4zjjA,1,299,,1,407,,True,False
+C766-0071,4zloA,0,,,2,315 407,hydrophobic_interaction,True,True
+C766-0071,4zjiA,1,315,hydrophobic_interaction,1,315,hydrophobic_interaction,False,False
+C766-0071,4zjiD,1,407,,1,407,,False,False
+C766-0071,4zjjA,1,319,,1,319,,False,False
+C800-0017,4zloA,1,315,hydrophobic_interaction,1,315,hydrophobic_interaction,False,False
+C800-0017,4zjiA,2,299 407,,2,299 407,,False,False
+C800-0017,4zjiD,1,315,hydrophobic_interaction,5,299 315 319 328 407,hydrophobic_interaction,True,False
+C800-0017,4zjjA,3,299 328 407,,3,315 328 407,hydrophobic_interaction,True,True
+E200-0022,4zloA,3,299 407 408,,3,299 315 407,hydrogen_bond,True,True
+E200-0022,4zjiA,1,299,,1,299,,False,False
+E200-0022,4zjiD,3,315 328 407,hydrogen_bond,3,315 328 407,hydrogen_bond,False,False
+E200-0022,4zjjA,0,,,0,,,False,False
+E200-0101,4zloA,3,299 407 408,,3,299 407 408,,False,False
+E200-0101,4zjiA,2,299 315,hydrogen_bond+hydrophobic_interaction,2,299 315,hydrogen_bond+hydrophobic_interaction,False,False
+E200-0101,4zjiD,3,315 328 407,hydrogen_bond,3,315 328 407,hydrogen_bond,False,False
+E200-0101,4zjjA,2,299 319,,2,299 319,,False,False
+E543-0295,4zloA,1,299,,1,299,,False,False
+E543-0295,4zjiA,2,299 407,,2,299 407,,False,False
+E543-0295,4zjiD,2,315 319,hydrophobic_interaction,2,315 319,hydrophobic_interaction,False,False
+E543-0295,4zjjA,2,299 319,,2,299 319,,False,False
+F092-0153,4zloA,2,407 408,,1,407,,True,False
+F092-0153,4zjiA,2,299 315,hydrophobic_interaction,3,299 315 407,hydrophobic_interaction,True,False
+F092-0153,4zjiD,2,319 407,,2,319 407,,False,False
+F092-0153,4zjjA,0,,,1,299,,True,False
+F092-0376,4zloA,2,299 407,,2,299 407,,False,False
+F092-0376,4zjiA,2,299 407,,2,299 315,hydrophobic_interaction,True,True
+F092-0376,4zjiD,1,407,,1,407,,False,False
+F092-0376,4zjjA,2,299 407,,2,299 407,,False,False
+F092-0419,4zloA,3,299 407 408,,3,299 315 407,hydrogen_bond,True,True
+F092-0419,4zjiA,2,299 315,hydrophobic_interaction,3,299 315 407,hydrophobic_interaction,True,False
+F092-0419,4zjiD,1,407,,1,407,,False,False
+F092-0419,4zjjA,2,299 407,,2,299 407,,False,False
+F269-0049,4zloA,1,407,,1,407,,False,False
+F269-0049,4zjiA,3,299 328 407,,2,315 328,hydrophobic_interaction,True,True
+F269-0049,4zjiD,1,315,hydrogen_bond,1,315,hydrogen_bond,False,False
+F269-0049,4zjjA,4,299 319 328 407,,4,299 319 328 407,,False,False
+F571-0001,4zloA,2,407 408,,2,407 408,,False,False
+F571-0001,4zjiA,4,299 315 328 407,hydrophobic_interaction,4,299 315 328 407,hydrophobic_interaction,False,False
+F571-0001,4zjiD,2,315 319,hydrophobic_interaction,2,315 319,hydrophobic_interaction,False,False
+F571-0001,4zjjA,4,299 315 319 407,hydrophobic_interaction,4,299 315 319 407,hydrophobic_interaction,False,False
+G199-0067,4zloA,4,315 328 407 408,hydrophobic_interaction,3,328 407 408,,True,True
+G199-0067,4zjiA,3,299 328 407,,3,299 328 407,,False,False
+G199-0067,4zjiD,2,315 319,hydrophobic_interaction,2,315 319,hydrophobic_interaction,False,False
+G199-0067,4zjjA,3,299 319 407,,3,299 319 407,,False,False
+G199-0607,4zloA,4,315 328 407 408,hydrophobic_interaction,4,315 328 407 408,hydrophobic_interaction,False,False
+G199-0607,4zjiA,2,299 407,,4,299 315 328 407,hydrophobic_interaction,True,True
+G199-0607,4zjiD,1,315,hydrophobic_interaction,1,315,hydrophobic_interaction,False,False
+G199-0607,4zjjA,3,299 319 407,,3,299 319 407,,False,False
+G417-0070,4zloA,0,,,1,328,,True,False
+G417-0070,4zjiA,3,299 328 407,,3,299 328 407,,False,False
+G417-0070,4zjiD,1,319,,2,315 319,hydrogen_bond,True,True
+G417-0070,4zjjA,4,299 319 328 407,,4,299 319 328 407,,False,False
+K284-0520,4zloA,2,315 328,hydrophobic_interaction,2,315 328,hydrophobic_interaction,False,False
+K284-0520,4zjiA,1,299,,0,,,True,False
+K284-0520,4zjiD,1,319,,1,319,,False,False
+K284-0520,4zjjA,3,299 315 407,hydrophobic_interaction,3,299 315 407,hydrophobic_interaction,False,False
+P163-0138,4zloA,1,319,,2,315 328,hydrophobic_interaction,True,True
+P163-0138,4zjiA,2,299 315,hydrogen_bond+hydrophobic_interaction,2,299 315,hydrogen_bond+hydrophobic_interaction,False,False
+P163-0138,4zjiD,1,315,hydrophobic_interaction,2,315 328,hydrophobic_interaction,True,False
+P163-0138,4zjjA,2,299 407,,2,299 407,,False,False
+P684-3415,4zloA,3,299 407 408,,3,299 407 408,,False,False
+P684-3415,4zjiA,1,299,,2,299 315,hydrogen_bond,True,True
+P684-3415,4zjiD,2,315 328,hydrophobic_interaction,0,,,True,True
+P684-3415,4zjjA,3,299 315 407,hydrophobic_interaction,3,299 315 407,hydrophobic_interaction,False,False

@@ -1,0 +1,36 @@
+rule,category,weight,smarts
+michael_enone_or_acrylamide,michael_acceptor,3,[CX3;!a]=[CX3;!a]-[CX3]=[OX1]
+michael_vinyl_sulfone,michael_acceptor,3,[CX3;!a]=[CX3;!a]-[SX4](=O)=O
+michael_nitroalkene,michael_acceptor,3,[CX3;!a]=[CX3;!a]-[N+](=O)[O-]
+michael_acrylonitrile,michael_acceptor,2,[CX3;!a]=[CX3;!a]-C#N
+michael_ynone,michael_acceptor,3,C#C-[CX3]=O
+michael_maleimide,michael_acceptor,3,O=C1C=CC(=O)N1
+michael_chalcone,michael_acceptor,3,c-[CX3](=O)-[CX3]=[CX3]-c
+alpha_halo_carbonyl,reactive,3,"[CX4]([Cl,Br,I])[CX3]=O"
+aldehyde,reactive,2,[CX3H1](=O)[#6]
+isothiocyanate_isocyanate,reactive,3,"N=C=[S,O]"
+sulfonyl_or_acyl_halide,reactive,3,"[SX4](=O)(=O)[F,Cl,Br] | [CX3](=O)[Cl,Br,I]"
+epoxide_aziridine,reactive,2,C1OC1 | C1NC1
+alkyl_halide,reactive,1,"[CX4;!$(C(F)(F))][Cl,Br,I]"
+thiol_disulfide,thiol_reactive,3,[SX2H1] | [SX2][SX2]
+azo,dye_like,3,[#6]N=N[#6]
+coumarin,coumarin,2,O=c1ccc2ccccc2o1 | O=C1C=Cc2ccccc2O1 | O=C1CCc2ccccc2O1
+isocoumarin,coumarin,2,O=c1occc2ccccc12
+chromone_flavone_isoflavone,coumarin,2,O=c1cc[o]c2ccccc12 | O=c1c(-[c])coc2ccccc12
+luciferase_benzothiazole,luciferase_chemotype,3,c1ccc2scnc2c1
+luciferase_benzoxazole,luciferase_chemotype,3,c1ccc2ocnc2c1
+luciferase_2arylbenzimidazole,luciferase_chemotype,2,a-c1nc2ccccc2[nH]1
+luciferase_diaryl_oxadiazole,luciferase_chemotype,3,a-c1noc(-a)n1 | a-c1nnc(-a)o1
+luciferase_stilbene,luciferase_chemotype,3,c[CH]=[CH]c
+luciferase_quinoline_arylamide,luciferase_chemotype,1,O=C(Nc1ccc2ncccc2c1)c
+quinone,redox_cycler,3,"[#6]1(=O)[#6]=,:[#6][#6](=O)[#6]=,:[#6]1 | [#6]1(=O)[#6](=O)[#6]=,:[#6][#6]=,:[#6]1"
+catechol_hydroquinone_aminophenol,redox_cycler,3,"[OH]c:c[OH] | [OH]c1ccc([OH,NH2])cc1"
+phenothiazine,redox_cycler,1,c1ccc2Sc3ccccc3Nc2c1
+hydroxamic_acid,chelator,2,C(=O)N[OH]
+hydroxyquinoline_8,chelator,3,[OH]c1cccc2cccnc12
+bipyridyl_phenanthroline,chelator,2,n1ccccc1-c1ccccn1 | c1cnc2c(c1)ccc1cccnc12
+beta_diketone_or_enol,chelator,1,"[CX3](=O)[CH2,CH][CX3]=O | [OH]C=CC=O"
+thiosemicarbazone,chelator,3,C=NNC(=S)
+polyphenol_3plus,redox_cycler,2,[OH]c.[OH]c.[OH]c
+nitroaromatic,dye_like,1,c[N+](=O)[O-]
+anthraquinone_acridine_xanthene,dye_like,3,O=C1c2ccccc2C(=O)c2ccccc12 | c1ccc2nc3ccccc3cc2c1 | c1ccc2oc3ccccc3cc2c1

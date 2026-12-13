@@ -1,0 +1,16 @@
+# Packages imported by the analysis scripts in this folder (a1_*, b1_* ... b22_*), as installed in the
+# environment in which they were run. Tested: a fresh environment built from this file imports every module below.
+#
+# The Methods give pandas 3.0.5, NumPy 2.5.3 and SciPy 1.18.1; matplotlib, Pillow, openpyxl and python-docx are used
+# only for the figures, the workbook and Table B1.
+# rdkit: the revision analyses (Bemis-Murcko frameworks, descriptors, atom-mapped RMSD) ran with RDKit 2026.09.x in
+# that workspace (2026.9.3 when this file was written); the Methods name RDKit 2023.09.6, which was built against
+# NumPy 1.x and is not combined with NumPy 2.x here (see ../../pak1-consensus-scoring/requirements.txt).
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+rdkit==2026.9.3
+matplotlib==3.11.2
+pillow==12.3.0
+openpyxl==3.1.5
+python-docx==1.2.0

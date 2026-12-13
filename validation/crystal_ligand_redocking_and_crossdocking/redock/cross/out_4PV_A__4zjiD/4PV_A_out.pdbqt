@@ -1,0 +1,42 @@
+MODEL 1
+REMARK VINA RESULT:   -10.085      0.000      0.000
+REMARK INTER + INTRA:         -11.032
+REMARK INTER:                 -10.675
+REMARK INTRA:                  -0.358
+REMARK UNBOUND:                -0.358
+REMARK  Name = /root/molgpka/redock/cross/4PV_A.pdb
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C5_12  and  N1_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C11 4PV A 601      22.371  10.629  38.357  0.00  0.00    +0.000 A 
+ATOM      2  C12 4PV A 601      22.605   8.403  39.192  0.00  0.00    +0.000 C 
+ATOM      3  C13 4PV A 601      23.423   7.374  38.716  0.00  0.00    +0.000 C 
+ATOM      4  C14 4PV A 601      22.961   6.069  38.667  0.00  0.00    +0.000 C 
+ATOM      5  C15 4PV A 601      21.681   5.820  39.079  0.00  0.00    +0.000 C 
+ATOM      6  C16 4PV A 601      20.831   6.790  39.557  0.00  0.00    +0.000 C 
+ATOM      7  C17 4PV A 601      21.299   8.107  39.640  0.00  0.00    +0.000 C 
+ATOM      8  F1  4PV A 601      21.213   4.546  39.007  0.00  0.00    +0.000 F 
+ATOM      9  C5  4PV A 601      20.442   9.192  40.206  0.00  0.00    +0.000 C 
+ATOM     10  N3  4PV A 601      23.094   9.729  39.177  0.00  0.00    +0.000 NA
+ATOM     11  C6  4PV A 601      21.003  10.865  38.600  0.00  0.00    +0.000 A 
+ATOM     12  N2  4PV A 601      20.290  10.371  39.710  0.00  0.00    +0.000 NA
+ATOM     13  C10 4PV A 601      23.014  11.260  37.290  0.00  0.00    +0.000 A 
+ATOM     14  C9  4PV A 601      22.309  12.108  36.452  0.00  0.00    +0.000 A 
+ATOM     15  C8  4PV A 601      20.974  12.302  36.698  0.00  0.00    +0.000 A 
+ATOM     16  F   4PV A 601      20.272  13.094  35.850  0.00  0.00    +0.000 F 
+ATOM     17  C7  4PV A 601      20.298  11.715  37.739  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   9  21
+ATOM     18  C1  4PV A 601      17.679   8.614  42.576  0.00  0.00    +0.000 C 
+ATOM     19  C2  4PV A 601      18.562   9.567  41.783  0.00  0.00    +0.000 C 
+ATOM     20  C3  4PV A 601      20.528   8.431  42.650  0.00  0.00    +0.000 C 
+ATOM     21  N1  4PV A 601      19.836   8.911  41.442  0.00  0.00    +0.000 N 
+ATOM     22  C4  4PV A 601      19.614   7.490  43.429  0.00  0.00    +0.000 C 
+ATOM     23  N   4PV A 601      18.360   8.153  43.785  0.00  0.00    +0.000 NA
+ATOM     24  C   4PV A 601      17.497   7.255  44.556  0.00  0.00    +0.000 C 
+ENDBRANCH   9  21
+TORSDOF 1
+ENDMDL

@@ -1,0 +1,28 @@
+Figure legends (all numbers computed by make_figures.py).
+
+Figure 1. Size and lipophilicity bias of the docking score, and its correction.
+(a, c) Best docking Z-score (the lowest of the four per-receptor Z-scores; lower = better) against heavy-atom count (a)
+and logP (c) for the 6,996 library compounds. Larger and more lipophilic compounds score better (Spearman rho
+−0.63 and −0.36). (b, d) The same after subtracting a quadratic least-squares fit on heavy-atom count
+and logP (R2 = 0.594); the residual correlations are −0.01 and −0.02, as expected for the
+residual of such a fit. Line, median per heavy-atom count (a, b) or per 0.4 logP units (c, d), bins with at least 50
+compounds; band, interquartile range. Heavy-atom counts are jittered by +/-0.4 for display only.
+
+Figure 2. Pocket occupancy and pose geometry of the 5,011 ranked compounds, split by whether the top pose of the
+best-Vina receptor lies in the crystal pocket (inside, n = 4,013; outside, n = 998). (a) PLIP contacts with the eight
+reference residues and (b) conserved residues within 4.0 A of the ligand, each averaged over the four receptors
+(empirical distribution functions). (c-e) Shares of each group by the number of receptors in which the top pose is in
+the crystal pocket (c), makes the Glu315 anchor contact (d), and by the size of the largest group of receptors whose top
+poses agree within 2.0 A (e). (f) Separation of the two groups by each metric, as the area under the ROC curve
+(0.5 = none): the two score axes (P_contact, P_geo) in black and the four components of P_geo in grey (AUC inside vs
+outside; ties count one half). *Pocket occupancy is defined with the same pocket criterion as the grouping, so its
+separation is partly by construction. No experimental decoy set was used: the panels show how the contact and
+geometry descriptors co-vary with pocket occupancy, not binder-versus-decoy discrimination.
+
+Figure 3. The non-compensatory consensus score and the top-1,000 selection. (a-c) The three percentile axes of the
+5,011 ranked compounds in pairs. P_cons is the minimum of the three, so a compound is selected only if it lies in the
+shaded box in all three projections (P_cons >= 0.50309, ranks 1-1,000, black); grey points inside the box of one panel fail on the
+third axis. P_contact takes 17 distinct values; points are jittered by +/-0.012 along it for display. (d) P_cons against rank
+(log scale); rank 1,000 has P_cons = 0.503093 and rank 1,001 0.503068. Alternating shading marks the rank bands A-D (ranks 1-50, 51-200, 201-500, 501-1,000). (e) The axis that sets P_cons
+(the lowest of the three percentiles) within each band and over all 1,000 selected compounds; numbers are compound counts; segments narrower than
+12% are not labelled (A: P_contact 4; B: P_dock 10; B: P_contact 6).

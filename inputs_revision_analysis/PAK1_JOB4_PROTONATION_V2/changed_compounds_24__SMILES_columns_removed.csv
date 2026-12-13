@@ -1,0 +1,25 @@
+ligand_id,net_charge,net_charge_v2,vetoes_json,dq,why
+A0061211,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 23, 7.23]]",1,arom NH acid >=6.4
+C200-7454,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 12, 7.34]]",1,arom NH acid >=6.4
+C200-7613,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 11, 6.91]]",1,arom NH acid >=6.4
+C200-7655,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 15, 6.4]]",1,arom NH acid >=6.4
+C202-3661,-2,-1,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 4, 6.99]]",1,arom NH acid >=6.4
+C365-0001,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 2, 7.14]]",1,arom NH acid >=6.4
+C365-0052,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 19, 7.17]]",1,arom NH acid >=6.4
+C766-0003,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 12, 7.04]]",1,arom NH acid >=6.4
+C766-0071,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 2, 6.79]]",1,arom NH acid >=6.4
+C800-0017,-1,0,"[[""v2 pyrrole/indole-type N-H is not acidic"", 4, 7.36]]",1,pyrrole/indole NH
+E200-0022,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 12, 7.09]]",1,arom NH acid >=6.4
+E200-0101,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 8, 7.14]]",1,arom NH acid >=6.4
+E543-0295,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 16, 6.51]]",1,arom NH acid >=6.4
+F092-0153,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 2, 6.57]]",1,arom NH acid >=6.4
+F092-0376,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 20, 6.56]]",1,arom NH acid >=6.4
+F092-0419,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 20, 6.56]]",1,arom NH acid >=6.4
+F269-0049,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 5, 6.85]]",1,arom NH acid >=6.4
+F571-0001,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 18, 7.07]]",1,arom NH acid >=6.4
+G199-0067,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 24, 7.12]]",1,arom NH acid >=6.4
+G199-0607,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 19, 7.08]]",1,arom NH acid >=6.4
+G417-0070,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 16, 7.07]]",1,arom NH acid >=6.4
+K284-0520,-1,0,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 9, 6.98]]",1,arom NH acid >=6.4
+P163-0138,-2,-1,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 18, 7.18]]",1,arom NH acid >=6.4
+P684-3415,-2,-1,"[[""v2 aromatic N-H acid not confidently acidic (pKa >= 6.4)"", 24, 6.8]]",1,arom NH acid >=6.4

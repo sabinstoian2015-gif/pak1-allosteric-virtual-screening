@@ -1,0 +1,165 @@
+FIGURE 1 CHECKS  (Figure1_workflow, wording variant: v3)
+
+1. SPECIFICATION TEXT, BOX BY BOX (the figure is compared with figures/Figure1_content_specification.txt)
+PASS  specification has boxes 1..10  [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]
+PASS  figure has boxes 1..10
+PASS  box  1: text equals the specification (typographic symbols undone)
+PASS  box  1: every number of the specification is in the figure, same count (5 numbers)
+PASS  box  2: text equals the specification (typographic symbols undone; the two v3 wording swaps applied)
+PASS  box  2: every number of the specification is in the figure, same count (11 numbers)
+PASS  box  3: text equals the specification (typographic symbols undone)
+PASS  box  3: every number of the specification is in the figure, same count (4 numbers)
+PASS  box  4: text equals the specification (typographic symbols undone)
+PASS  box  4: every number of the specification is in the figure, same count (5 numbers)
+PASS  box  5: text equals the specification (typographic symbols undone)
+PASS  box  5: every number of the specification is in the figure, same count (6 numbers)
+PASS  box  6: text equals the specification (typographic symbols undone)
+PASS  box  6: every number of the specification is in the figure, same count (6 numbers)
+PASS  box  7: text equals the specification (typographic symbols undone)
+PASS  box  7: every number of the specification is in the figure, same count (10 numbers)
+PASS  box  8: text equals the specification (typographic symbols undone)
+PASS  box  8: every number of the specification is in the figure, same count (7 numbers)
+PASS  box  9: text equals the specification (typographic symbols undone)
+PASS  box  9: every number of the specification is in the figure, same count (3 numbers)
+PASS  box 10: text equals the specification (typographic symbols undone; the two v3 wording swaps applied)
+PASS  box 10: every number of the specification is in the figure, same count (12 numbers)
+   total numbers compared: 69; distinct: 38
+   deliberate wording differences from the specification (version 3 terminology): "one pose and one score" -> "one predicted pose and one score"; "these are the selected compounds" -> "these are the prioritized candidates"
+PASS  box  1: its 2 status line(s) from the specification are present, in bold
+PASS  box  2: its 1 status line(s) from the specification are present, in bold
+PASS  box  3: its 2 status line(s) from the specification are present, in bold
+PASS  box  4: its 2 status line(s) from the specification are present, in bold
+PASS  box  5: its 2 status line(s) from the specification are present, in bold
+PASS  box  6: its 1 status line(s) from the specification are present, in bold
+PASS  box  7: its 2 status line(s) from the specification are present, in bold
+PASS  box  8: its 2 status line(s) from the specification are present, in bold
+PASS  box  9: its 2 status line(s) from the specification are present, in bold
+PASS  box 10: its 1 status line(s) from the specification are present, in bold
+PASS  frame colour hex values found in the specification  [{'dark': '#323F4B', 'teal': '#0B7285', 'amber': '#B45F06', 'gray': '#616E7C'}]
+PASS  box  1: colour class "dark" and frame #323F4B as in the specification
+PASS  box  2: colour class "dark" and frame #323F4B as in the specification
+PASS  box  3: colour class "teal" and frame #0B7285 as in the specification
+PASS  box  4: colour class "amber" and frame #B45F06 as in the specification
+PASS  box  5: colour class "gray" and frame #616E7C as in the specification (dashed)
+PASS  box  6: colour class "teal" and frame #0B7285 as in the specification
+PASS  box  7: colour class "amber" and frame #B45F06 as in the specification
+PASS  box  8: colour class "teal" and frame #0B7285 as in the specification
+PASS  box  9: colour class "amber" and frame #B45F06 as in the specification
+PASS  box 10: colour class "teal" and frame #0B7285 as in the specification
+
+3. CAPTION OF FIGURE 1 (version 3 manuscript, accepted view)
+   caption: "Frame color: dark, the whole library; teal, eligible for selection; amber, docked or scored but not eligible; dashed gray, excluded."
+PASS  caption names four frame colours: dark, teal, amber, dashed gray
+PASS  legend label "Whole library" is the caption wording for dark
+PASS  legend label "Whole library" is drawn
+PASS  legend label "Eligible for selection" is the caption wording for teal
+PASS  legend label "Eligible for selection" is drawn
+PASS  legend label "Docked or scored but not eligible" is the caption wording for amber
+PASS  legend label "Docked or scored but not eligible" is drawn
+PASS  legend label "Excluded" is the caption wording for gray
+PASS  legend label "Excluded" is drawn
+PASS  legend has the four swatches in caption order, the last one dashed
+
+4. TYPOGRAPHY
+   (kind -> sizes in pt, bold): badge: [(7.0, True)]; body: [(8.0, False)]; legend: [(8.0, False)]; status: [(8.0, True)]; title: [(9.5, True)]
+PASS  titles: bold, 9.5 pt (range asked: 9.5-10 pt)
+PASS  body text and legend: regular, 8.0 pt (range asked: 8-8.5 pt)
+PASS  status lines: bold, 8.0 pt
+PASS  only the number badges (1-10) are smaller: 7.0 pt bold
+PASS  PDF fonts: all 5 are DejaVu Sans faces, embedded  [DejaVuSans, DejaVuSans-Bold, DejaVuSans-Oblique]
+
+5. LAYOUT GEOMETRY (extents reported by matplotlib for every text line; all lengths in inches)
+   smallest clear margin between a text line and the frame of its own box: left 0.115, right 0.169, top 0.144, bottom 0.124
+PASS  no text line comes closer than 0.075 in (5.4 pt) to a box border  [closest: (1, 'Screening library: 6,996 compo')]
+PASS  all 85 text lines of the boxes were measured
+PASS  no two text lines overlap (106 lines tested pairwise)  [[]]
+PASS  lines inside a box never touch (smallest gap between neighbouring line extents 0.020 in)
+PASS  number badges keep at least 0.03 in from every text line  [closest 0.056 in]
+PASS  the separator rule of every box lies between lines, never through one  [[]]
+PASS  no two boxes overlap
+PASS  smallest gap between two boxes is 0.140 in
+PASS  every frame lies inside the canvas (smallest outer margin 0.045 in)
+PASS  every number badge lies inside the canvas (smallest margin 0.012 in)
+PASS  every text line lies inside the canvas (smallest margin 0.065 in)
+PASS  legend text lies outside every box
+
+6. ARROWS
+PASS  the 11 arrows of the specification are drawn: 1>2, 2>3, 2>4, 2>5, 3>6, 4>7, 5>7, 6>8, 7>8, 9>8, 8>10
+PASS  solid arrows: 1>2, 2>3/4/5, 3>6, 6>8, 8>10; dashed amber arrows: 4>7, 5>7, 7>8, 9>8
+PASS  every arrow starts on the border of its source box, ends on the border of its target box, and is built of horizontal/vertical segments only
+PASS  no arrow passes through the inside of any box  [[]]
+PASS  no arrow comes closer than 0.07 in (5 pt) to any text line (closest 0.115 in)
+PASS  no arrow touches a number badge (closest 0.162 in)
+PASS  no two arrows cross (2>3, 2>4, 2>5 share one trunk and one bus on purpose)  [[]]
+
+7. PNG FILE (pixels)
+PASS  PNG size 2010 x 3148 px = 6.700 x 10.493 in at 300 dpi; width is 6.70 in (17 cm)
+PASS  PNG resolution tag: 299.9994 x 299.9994 dpi (11811 px/m = 300 dpi)
+PASS  no transparency (alpha = 255 everywhere); corners are white  [corner pixels [(np.int64(255), np.int64(255), np.int64(255)), (np.int64(255), np.int64(255), np.int64(255)), (np.int64(255), np.int64(255), np.int64(255)), (np.int64(255), np.int64(255), np.int64(255))]]
+PASS  PNG pixels: frame colour of every box found in the pixels (stroke centre within 8/255 of the hex) and fill colour = pastel tint  [[]]
+PASS  PNG pixels: the band between 0.02 and 0.07 in inside every border is empty on all four sides of all 10 boxes (no text touches a frame)  [[]]
+PASS  PNG pixels: no stray ink anywhere outside the boxes, arrows, badges and legend (912017 of 6327480 pixels lie outside those areas; all are white)
+PASS  PNG pixels: every arrow is really drawn along its recorded path (solid arrows: >= 97% of the centre line inked, dashed arrows: 35-90%) and has a filled head at its tip  [share of the path inked: 1>2 100%, 2>3 100%, 2>4 100%, 2>5 99%, 3>6 99%, 4>7 84%, 5>7 82%, 6>8 97%, 7>8 82%, 9>8 70%, 8>10 97%]
+PASS  PNG pixels: the frame of box 5 is dashed (60% of its top edge inked) and the frame of box 3 is continuous (100%)
+
+8. PDF FILE (vector)
+PASS  PDF: one page, 482.4 x 755.5 pt = 6.700 x 10.493 in
+PASS  PDF text layer: every number of the specification is present (counts at least as high as in the specification)  [[]]
+PASS  PDF text layer: no number that is not in the specification (apart from the badge numerals 1-10)  [[]]
+PASS  PDF text is real text (not outlines): 3215 characters extracted
+PASS  the two optional legend lines are found in the specification
+PASS  PDF text layer, character by character (spaces ignored): the 2725 characters of the ten boxes, the four legend labels, the two legend lines and the badge numerals 1-10 of the specification are all in the PDF, and the PDF holds no other character
+PASS  PDF text layer: the text of each box is one uninterrupted passage, as specified (boxes that are not: none)
+PASS  PDF contains no raster image (everything is vector paths and text)
+PASS  PDF rasterised at 300 dpi (pdftoppm) has the same pixel size as the PNG (2010 x 3148)
+PASS  PDF pixels: frame colour of every box found in the pixels (stroke centre within 8/255 of the hex) and fill colour = pastel tint  [[]]
+PASS  PDF pixels: the band between 0.02 and 0.07 in inside every border is empty on all four sides of all 10 boxes (no text touches a frame)  [[]]
+PASS  PDF pixels: no stray ink anywhere outside the boxes, arrows, badges and legend (912017 of 6327480 pixels lie outside those areas; all are white)
+PASS  PDF pixels: every arrow is really drawn along its recorded path (solid arrows: >= 97% of the centre line inked, dashed arrows: 35-90%) and has a filled head at its tip  [share of the path inked: 1>2 100%, 2>3 100%, 2>4 100%, 2>5 100%, 3>6 99%, 4>7 84%, 5>7 84%, 6>8 99%, 7>8 84%, 9>8 72%, 8>10 97%]
+PASS  PDF pixels: the frame of box 5 is dashed (60% of its top edge inked) and the frame of box 3 is continuous (100%)
+   (information) position of every text line in the PDF raster relative to the PNG, found by shifting until the two agree: 90 ordinary lines: at most 1 px (0.0033 in = 0.24 pt); 6 lines with mathtext subscripts: at most 4 px (0.0133 in = 0.96 pt); horizontal offset of any line: at most 0 px
+PASS  PDF and PNG agree: no text line is displaced by more than 0.0133 in (0.96 pt), which is less than the smallest clearance between two lines (0.020 in), so the PDF cannot contain a collision the PNG does not
+
+9. OCR OF THE PNG (Tesseract; a legibility test, not a proof)
+   multi-digit numbers of the specification found by OCR: 30 of 30
+PASS  OCR reads at least 90% of the multi-digit numbers  [not read by OCR (checked in the PDF text instead): []]
+
+10. NUMBERS AGAINST THE EARLIER RECOMPUTATION (52 rows, all PASS) AND THE VERSION 3 MANUSCRIPT
+PASS  all 24 counts and percentages printed in the figure equal the recomputed values (all PASS in the table)
+PASS  27,984 = 6,996 x 4 receptors
+PASS  arithmetic printed in the figure: 20+4=24, 24x4=96, 6x4=24, 5,011+635+1,350=6,996, 131+69=200, 983+17=1,000
+PASS  tier percentages: 71.6 / 9.1 / 19.3 recomputed from the counts
+PASS  core numbers and receptor names also appear in the version 3 manuscript text  [not found in the manuscript text: []]
+   (information) in the figure but not as such in the manuscript text: none
+
+11. WORDING
+PASS  figure text does not contain "v3"
+PASS  figure text does not contain "experimental"
+PASS  figure text does not contain "hit"
+PASS  figure text does not contain "scaffold"
+PASS  figure text does not contain "binding mode"
+PASS  figure text does not contain "docked pose"
+PASS  figure text does not contain "promising"
+PASS  figure text does not contain "confirmation"
+PASS  version 3 terminology: "prioritized candidates", "predicted pose"; no "selected compounds"
+PASS  score names P_cons,1 and P_cons,2 (the old label "V3" is absent)
+PASS  last box says "An unvalidated prioritization procedure"
+
+12. BOTH WORDING VARIANTS DIFFER ONLY IN THE TWO PHRASES
+PASS  word-level difference, specification wording -> version 3 wording: [('', 'predicted'), ('selected compounds', 'prioritized candidates')]
+PASS  applying the two substitutions to the specification-wording figure text gives exactly the version 3 figure text
+PASS  same width (6.70 in), same ten boxes in both variants
+   (information) canvas height: this variant 10.493 in, other variant 10.493 in; box heights equal in both: True
+
+13. SIZE (information for placing the figure in Word)
+   file: 6.70 x 10.49 in = 17.0 x 26.7 cm; at 100% the printed text is 8.0 pt (body), 9.5 pt (titles), 7.0 pt (badges)
+   placed 17.0 cm wide -> 26.6 cm tall, text 8.0 / 9.5 pt
+   placed 16.0 cm wide -> 25.1 cm tall, text 7.5 / 8.9 pt
+   placed 15.0 cm wide -> 23.5 cm tall, text 7.1 / 8.4 pt
+   placed 14.0 cm wide -> 21.9 cm tall, text 6.6 / 7.8 pt
+   placed 13.0 cm wide -> 20.4 cm tall, text 6.1 / 7.3 pt
+   pixel SHA-256 of the PNG (RGB): e02801b6cde58b5d7cfa1545aed913d22bb1d1451d7ac960143bc4b299a374fd
+   file SHA-256 of the PNG: eec0cc79faf646d9f0a79d8180aa5fb90853f096531cf30a6bcc0ddcb2b02142
+   file SHA-256 of the PDF: c1745741a2b38491a2d36cc472ce0aaa7eb9508b3191f05757e7967d172de89b
+
+RESULT: ALL CHECKS PASSED

@@ -1,0 +1,12 @@
+NVS1_4PV: 133 conformers generated; MMFF energy spread 7.0 kcal/mol
+NVS11_4OQ: 147 conformers generated; MMFF energy spread 12.7 kcal/mol
+NVS2_4OR: 244 conformers generated; MMFF energy spread 7.4 kcal/mol
+4zloA 4PV: conformer closest to crystal: all-heavy RMSD 0.19 A, core RMSD 0.11 A, MMFF strain 0.0 kcal/mol | median over 300 conformers: all 0.79 A, core 0.11 A | 69/300 conformers have core RMSD < 0.5 A
+4zjiA 4OQ: conformer closest to crystal: all-heavy RMSD 0.37 A, core RMSD 0.06 A, MMFF strain 0.2 kcal/mol | median over 300 conformers: all 2.50 A, core 1.22 A | 70/300 conformers have core RMSD < 0.5 A
+4zjiD 4OQ: conformer closest to crystal: all-heavy RMSD 0.19 A, core RMSD 0.09 A, MMFF strain 0.2 kcal/mol | median over 300 conformers: all 2.30 A, core 1.24 A | 70/300 conformers have core RMSD < 0.5 A
+4zjjA 4OR: conformer closest to crystal: all-heavy RMSD 0.56 A, core RMSD 0.14 A, MMFF strain 1.5 kcal/mol | median over 300 conformers: all 2.24 A, core 0.71 A | 122/300 conformers have core RMSD < 0.5 A
+unidock exit codes: [0, 0, 0, 0, 0, 0, 0, 0]
+RESULT 4zloA (4PV) ORACLE conformer: top-ranked score -10.00, RMSD 0.29 A | ENSEMBLE (4 conformers docked, 4 clusters): best-scoring pose over all conformers -9.16 kcal/mol, RMSD 5.05 A (4zloA_4PV_ENS02) | poses <2 A: 0 of 16
+RESULT 4zjiA (4OQ) ORACLE conformer: top-ranked score -9.34, RMSD 0.72 A | ENSEMBLE (4 conformers docked, 4 clusters): best-scoring pose over all conformers -10.80 kcal/mol, RMSD 4.50 A (4zjiA_4OQ_ENS00) | poses <2 A: 2 of 9, best of those scores -9.29
+RESULT 4zjiD (4OQ) ORACLE conformer: top-ranked score -10.87, RMSD 0.32 A | ENSEMBLE (4 conformers docked, 4 clusters): best-scoring pose over all conformers -8.47 kcal/mol, RMSD 6.43 A (4zjiD_4OQ_ENS02) | poses <2 A: 0 of 9
+RESULT 4zjjA (4OR) ORACLE conformer: top-ranked score -10.71, RMSD 0.54 A | ENSEMBLE (10 conformers docked, 41 clusters): best-scoring pose over all conformers -11.51 kcal/mol, RMSD 0.58 A (4zjjA_4OR_ENS04) | poses <2 A: 5 of 22, best of those scores -11.51

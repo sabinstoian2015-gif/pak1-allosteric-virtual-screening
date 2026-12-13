@@ -1,0 +1,21 @@
+Dimorphite-DL 2.1.0 | pH 7.4
+
+NVS1_4PV: parent CN1CCN(C2=Nc3cc(F)ccc3Nc3ccc(F)cc32)CC1
+  MolGpKa (pipeline) : charge  1  CN1CCN(C2=[NH+]c3cc(F)ccc3Nc3ccc(F)cc32)CC1
+  Dimorphite precision 0.0 (single state): charge +2 C[NH+]1CCN(C2=[NH+]c3cc(F)ccc3Nc3ccc(F)cc32)CC1
+  Dimorphite precision 1.0 (2 states within +-1 pH):
+      charge +1  CN1CCN(C2=[NH+]c3cc(F)ccc3Nc3ccc(F)cc32)CC1
+      charge +2  C[NH+]1CCN(C2=[NH+]c3cc(F)ccc3Nc3ccc(F)cc32)CC1
+
+NVS11_4OQ: parent CCN1c2ccc(F)cc2N=C(N2CCN(C)CC2)c2cc(Cl)ccc21
+  MolGpKa (pipeline) : charge  1  CCN1c2ccc(F)cc2[NH+]=C(N2CCN(C)CC2)c2cc(Cl)ccc21
+  Dimorphite precision 0.0 (single state): charge +2 CCN1c2ccc(F)cc2[NH+]=C(N2CC[NH+](C)CC2)c2cc(Cl)ccc21
+  Dimorphite precision 1.0 (2 states within +-1 pH):
+      charge +1  CCN1c2ccc(F)cc2[NH+]=C(N2CCN(C)CC2)c2cc(Cl)ccc21
+      charge +2  CCN1c2ccc(F)cc2[NH+]=C(N2CC[NH+](C)CC2)c2cc(Cl)ccc21
+
+NVS2_4OR: parent CCN1c2ccc(F)cc2N=C(N[C@H]2CCN(C(=O)NC(C)(C)C)C2)c2cc(Cl)ccc21
+  MolGpKa (pipeline) : charge  0  CCN1c2ccc(F)cc2N=C(N[C@H]2CCN(C(=O)NC(C)(C)C)C2)c2cc(Cl)ccc21
+  Dimorphite precision 0.0 (single state): charge +1 CCN1c2ccc(F)cc2[NH+]=C(N[C@H]2CCN(C(=O)NC(C)(C)C)C2)c2cc(Cl)ccc21
+  Dimorphite precision 1.0 (1 states within +-1 pH):
+      charge +1  CCN1c2ccc(F)cc2[NH+]=C(N[C@H]2CCN(C(=O)NC(C)(C)C)C2)c2cc(Cl)ccc21

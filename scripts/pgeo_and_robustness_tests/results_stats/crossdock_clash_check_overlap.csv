@@ -1,0 +1,17 @@
+ligand,receptor,top_pose_rmsd_A,overlap_A3_crossdock_frame,outcome
+4PV (cpd 1),4zloA,0.18,0.38,cognate
+4PV (cpd 1),4zjiA,3.14,21.88,fail
+4PV (cpd 1),4zjiD,0.53,0.5,success
+4PV (cpd 1),4zjjA,1.19,11.0,success
+4OQ chain B (cpd 11),4zloA,6.16,16.25,fail
+4OQ chain B (cpd 11),4zjiA,0.28,0.75,cognate
+4OQ chain B (cpd 11),4zjiD,10.59,23.62,fail
+4OQ chain B (cpd 11),4zjjA,0.44,5.25,success
+4OQ chain D (cpd 11),4zloA,0.68,3.12,success
+4OQ chain D (cpd 11),4zjiA,3.22,20.62,fail
+4OQ chain D (cpd 11),4zjiD,0.29,0.88,cognate
+4OQ chain D (cpd 11),4zjjA,0.96,15.38,success
+4OR (cpd 2),4zloA,5.82,26.88,fail
+4OR (cpd 2),4zjiA,0.91,10.0,success
+4OR (cpd 2),4zjiD,5.13,38.0,fail
+4OR (cpd 2),4zjjA,0.25,0.12,cognate

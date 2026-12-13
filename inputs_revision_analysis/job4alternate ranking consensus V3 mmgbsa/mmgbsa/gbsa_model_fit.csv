@@ -1,0 +1,5 @@
+receptor,poses_fitted,model,resid_sd,r2,intercept,per_heavy_atom,per_logP_unit,charge_minus1_offset,charge_plus1_offset
+4zloA,870,1+HA+logP+charge,4.001919,0.326912,-11.988793,-0.516211,-0.908821,4.127632,-3.57499
+4zjiA,900,1+HA+logP+charge,4.761889,0.3918,-10.645227,-0.814722,-0.885318,4.254046,-4.271582
+4zjiD,848,1+HA+logP+charge,4.778366,0.344819,-12.290217,-0.722153,-1.029216,3.094396,-5.120289
+4zjjA,973,1+HA+logP+charge,4.755924,0.489962,-6.325222,-1.067583,-0.674529,4.7193,0.922356

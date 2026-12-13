@@ -1,0 +1,4 @@
+ligand_id,path,n_atoms,n_HD,n_cationicN_retyped,sha256
+NVS1_4PV,ligand_pdbqt/NVS1_4PV.pdbqt,26,2,0,a48a76bd2e5a76f3142db3228a31fff9fcf6cab4c8f54a2305bba0add2bcb772
+NVS11_4OQ,ligand_pdbqt/NVS11_4OQ.pdbqt,27,1,0,789ad036adb7f6006b4371bece1fd4921d7be7614e9cf747b4f4697676ccaf72
+NVS2_4OR,ligand_pdbqt/NVS2_4OR.pdbqt,34,2,0,0bc386204a0f81ebc29884fd6c50c15433de83a4d06f92560ed4c6d6e49f9809

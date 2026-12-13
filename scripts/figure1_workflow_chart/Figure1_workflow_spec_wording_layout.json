@@ -1,0 +1,1987 @@
+{
+ "canvas": {
+  "w": 6.7,
+  "h": 10.493333333333334,
+  "dpi": 300
+ },
+ "boxes": [
+  {
+   "id": 1,
+   "color": "dark",
+   "frame": "#323F4B",
+   "fill": "#E4E6E8",
+   "dashed": false,
+   "x": 0.045,
+   "y": 0.1,
+   "w": 3.0,
+   "h": 1.7577777777777774
+  },
+  {
+   "id": 2,
+   "color": "dark",
+   "frame": "#323F4B",
+   "fill": "#E4E6E8",
+   "dashed": false,
+   "x": 3.465,
+   "y": 0.1,
+   "w": 3.1900000000000004,
+   "h": 1.7577777777777774
+  },
+  {
+   "id": 3,
+   "color": "teal",
+   "frame": "#0B7285",
+   "fill": "#D8E8EB",
+   "dashed": false,
+   "x": 0.045,
+   "y": 2.2777777777777777,
+   "w": 2.11,
+   "h": 1.7688888888888883
+  },
+  {
+   "id": 4,
+   "color": "amber",
+   "frame": "#B45F06",
+   "fill": "#F2E4D5",
+   "dashed": false,
+   "x": 2.295,
+   "y": 2.2777777777777777,
+   "w": 2.11,
+   "h": 1.7688888888888883
+  },
+  {
+   "id": 5,
+   "color": "gray",
+   "frame": "#616E7C",
+   "fill": "#ECEEEF",
+   "dashed": true,
+   "x": 4.544999999999999,
+   "y": 2.2777777777777777,
+   "w": 2.1100000000000003,
+   "h": 1.7688888888888883
+  },
+  {
+   "id": 6,
+   "color": "teal",
+   "frame": "#0B7285",
+   "fill": "#D8E8EB",
+   "dashed": false,
+   "x": 0.045,
+   "y": 4.316666666666666,
+   "w": 2.11,
+   "h": 1.4924999999999997
+  },
+  {
+   "id": 7,
+   "color": "amber",
+   "frame": "#B45F06",
+   "fill": "#F2E4D5",
+   "dashed": false,
+   "x": 2.295,
+   "y": 4.316666666666666,
+   "w": 4.36,
+   "h": 1.4924999999999997
+  },
+  {
+   "id": 8,
+   "color": "teal",
+   "frame": "#0B7285",
+   "fill": "#D8E8EB",
+   "dashed": false,
+   "x": 0.045,
+   "y": 6.079166666666666,
+   "w": 3.8,
+   "h": 1.788333333333333
+  },
+  {
+   "id": 9,
+   "color": "amber",
+   "frame": "#B45F06",
+   "fill": "#F2E4D5",
+   "dashed": false,
+   "x": 4.265,
+   "y": 6.079166666666666,
+   "w": 2.3900000000000006,
+   "h": 1.788333333333333
+  },
+  {
+   "id": 10,
+   "color": "teal",
+   "frame": "#0B7285",
+   "fill": "#D8E8EB",
+   "dashed": false,
+   "x": 0.045,
+   "y": 8.1375,
+   "w": 4.070000000000001,
+   "h": 2.307777777777777
+  }
+ ],
+ "texts": [
+  {
+   "box": 1,
+   "kind": "title",
+   "text": "Screening library: 6,996 compounds",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    0.16,
+    0.24404481336805617,
+    2.8544270833333334,
+    0.3759892578125008
+   ],
+   "drawn": "Screening library: 6,996 compounds"
+  },
+  {
+   "box": 1,
+   "kind": "body",
+   "text": "5,000-compound diversity set +",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    0.46273958333333454,
+    1.9531770833333333,
+    0.5738593750000014
+   ],
+   "drawn": "5,000-compound diversity set +"
+  },
+  {
+   "box": 1,
+   "kind": "body",
+   "text": "2,000-compound cysteine-protease-focused",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    0.6127395833333331,
+    2.61015625,
+    0.723859375
+   ],
+   "drawn": "2,000-compound cysteine-protease-focused"
+  },
+  {
+   "box": 1,
+   "kind": "body",
+   "text": "set, merged, duplicates removed",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    0.7627395833333335,
+    2.00046875,
+    0.8738593750000003
+   ],
+   "drawn": "set, merged, duplicates removed"
+  },
+  {
+   "box": 1,
+   "kind": "status",
+   "text": "Model~fitting:",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    1.0030173611111124,
+    1.00828125,
+    1.1141371527777792
+   ],
+   "drawn": "Model fitting:"
+  },
+  {
+   "box": 1,
+   "kind": "status",
+   "text": "yes~– all 6,996 (docking Z-scores; size",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    1.153017361111111,
+    2.52515625,
+    1.2641371527777778
+   ],
+   "drawn": "yes – all 6,996 (docking Z-scores; size"
+  },
+  {
+   "box": 1,
+   "kind": "status",
+   "text": "and logP regression of the docking score)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    1.3030173611111113,
+    2.78046875,
+    1.4141371527777782
+   ],
+   "drawn": "and logP regression of the docking score)"
+  },
+  {
+   "box": 1,
+   "kind": "status",
+   "text": "Eligible~for~selection: Tier~1~only (below)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    1.4835729166666667,
+    2.70671875,
+    1.5946927083333335
+   ],
+   "drawn": "Eligible for selection: Tier 1 only (below)"
+  },
+  {
+   "box": 1,
+   "kind": "badge",
+   "text": "1",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    0.18117187500000004,
+    0.06506694878472175,
+    0.24882812500000004,
+    0.16228917100694495
+   ],
+   "drawn": "1"
+  },
+  {
+   "box": 2,
+   "kind": "title",
+   "text": "Ensemble docking: 27,984 dockings",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    3.58,
+    0.24404481336805617,
+    6.245729166666667,
+    0.3759892578125008
+   ],
+   "drawn": "Ensemble docking: 27,984 dockings"
+  },
+  {
+   "box": 2,
+   "kind": "title",
+   "text": "(6,996~compounds × 4~receptors)",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    3.58,
+    0.4134892578124987,
+    6.06984375,
+    0.5454337022569433
+   ],
+   "drawn": "(6,996 compounds × 4 receptors)"
+  },
+  {
+   "box": 2,
+   "kind": "body",
+   "text": "4ZLO-A, 4ZJI-B, 4ZJI-D (Gln413~modeled~as~Ala),",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    3.58,
+    0.632184027777777,
+    6.2409895833333335,
+    0.7433038194444439
+   ],
+   "drawn": "4ZLO-A, 4ZJI-B, 4ZJI-D (Gln413 modeled as Ala),"
+  },
+  {
+   "box": 2,
+   "kind": "body",
+   "text": "4ZJJ-A; Uni-Dock~1.1.0 (Vina scoring),",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    3.58,
+    0.7821840277777756,
+    5.634270833333333,
+    0.8933038194444425
+   ],
+   "drawn": "4ZJJ-A; Uni-Dock 1.1.0 (Vina scoring),"
+  },
+  {
+   "box": 2,
+   "kind": "body",
+   "text": "exhaustiveness~16, seed~42, 25~Å~box;",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    3.58,
+    0.9134861111111103,
+    5.727708333333333,
+    1.0433038194444446
+   ],
+   "drawn": "exhaustiveness 16, seed 42, 25 Å box;"
+  },
+  {
+   "box": 2,
+   "kind": "body",
+   "text": "highest-ranked pose and score",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    3.58,
+    1.0821840277777781,
+    5.29359375,
+    1.193303819444445
+   ],
+   "drawn": "highest-ranked pose and score"
+  },
+  {
+   "box": 2,
+   "kind": "body",
+   "text": "kept per compound and receptor",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    3.58,
+    1.2321840277777785,
+    5.413385416666666,
+    1.3433038194444453
+   ],
+   "drawn": "kept per compound and receptor"
+  },
+  {
+   "box": 2,
+   "kind": "status",
+   "text": "Output: one pose and one score",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    3.58,
+    1.4724618055555538,
+    5.587291666666666,
+    1.5835815972222207
+   ],
+   "drawn": "Output: one pose and one score"
+  },
+  {
+   "box": 2,
+   "kind": "status",
+   "text": "per compound and receptor",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    3.58,
+    1.622461805555556,
+    5.3259895833333335,
+    1.7335815972222228
+   ],
+   "drawn": "per compound and receptor"
+  },
+  {
+   "box": 2,
+   "kind": "badge",
+   "text": "2",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    3.601171875,
+    0.06506694878472175,
+    3.668828125,
+    0.16228917100694495
+   ],
+   "drawn": "2"
+  },
+  {
+   "box": 3,
+   "kind": "title",
+   "text": "Tier~1: 5,011 (71.6%)",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    0.16,
+    2.4218225911458315,
+    1.7275,
+    2.553767035590277
+   ],
+   "drawn": "Tier 1: 5,011 (71.6%)"
+  },
+  {
+   "box": 3,
+   "kind": "body",
+   "text": "MW~≤~500~Da, no high-risk",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    2.640517361111111,
+    1.6557291666666667,
+    2.7516371527777777
+   ],
+   "drawn": "MW ≤ 500 Da, no high-risk"
+  },
+  {
+   "box": 3,
+   "kind": "body",
+   "text": "alert, no unresolved protonation",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    2.790517361111111,
+    1.954375,
+    2.901637152777778
+   ],
+   "drawn": "alert, no unresolved protonation"
+  },
+  {
+   "box": 3,
+   "kind": "body",
+   "text": "warning; percentile reference",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    2.9405173611111115,
+    1.7990104166666667,
+    3.0516371527777775
+   ],
+   "drawn": "warning; percentile reference"
+  },
+  {
+   "box": 3,
+   "kind": "body",
+   "text": "of $\\mathit{P}_{\\mathrm{dock}}$, $\\mathit{P}_{\\mathrm{contact}}$ and $\\mathit{P}_{\\mathrm{geo}}$",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    3.088277777777778,
+    1.4833333333333334,
+    3.208277777777778
+   ],
+   "drawn": "of $\\mathit{P}_{\\mathrm{dock}}$, $\\mathit{P}_{\\mathrm{contact}}$ and $\\mathit{P}_{\\mathrm{geo}}$"
+  },
+  {
+   "box": 3,
+   "kind": "status",
+   "text": "Model~fitting:",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    3.330795138888888,
+    1.00828125,
+    3.441914930555555
+   ],
+   "drawn": "Model fitting:"
+  },
+  {
+   "box": 3,
+   "kind": "status",
+   "text": "yes~– docking fit only",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    3.4807951388888876,
+    1.4779166666666668,
+    3.5919149305555544
+   ],
+   "drawn": "yes – docking fit only"
+  },
+  {
+   "box": 3,
+   "kind": "status",
+   "text": "Eligible~for~selection: yes",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    3.661350694444443,
+    1.7438541666666667,
+    3.7724704861111107
+   ],
+   "drawn": "Eligible for selection: yes"
+  },
+  {
+   "box": 3,
+   "kind": "badge",
+   "text": "3",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    0.18117187500000004,
+    2.242844726562499,
+    0.24882812500000004,
+    2.340066948784722
+   ],
+   "drawn": "3"
+  },
+  {
+   "box": 4,
+   "kind": "title",
+   "text": "Tier~2: 635 (9.1%)",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    2.41,
+    2.4218225911458315,
+    3.7438541666666665,
+    2.553767035590277
+   ],
+   "drawn": "Tier 2: 635 (9.1%)"
+  },
+  {
+   "box": 4,
+   "kind": "body",
+   "text": "borderline protonation",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    2.640517361111111,
+    3.6571354166666667,
+    2.7516371527777777
+   ],
+   "drawn": "borderline protonation"
+  },
+  {
+   "box": 4,
+   "kind": "body",
+   "text": "assignment; docked, not ranked;",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    2.790517361111111,
+    4.23640625,
+    2.901637152777778
+   ],
+   "drawn": "assignment; docked, not ranked;"
+  },
+  {
+   "box": 4,
+   "kind": "body",
+   "text": "20~of~them re-docked (box~7)",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    2.9405173611111115,
+    4.034114583333333,
+    3.0516371527777775
+   ],
+   "drawn": "20 of them re-docked (box 7)"
+  },
+  {
+   "box": 4,
+   "kind": "status",
+   "text": "Model~fitting:",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    3.1807951388888895,
+    3.25828125,
+    3.2919149305555564
+   ],
+   "drawn": "Model fitting:"
+  },
+  {
+   "box": 4,
+   "kind": "status",
+   "text": "yes~– docking fit only",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    3.330795138888888,
+    3.7279166666666668,
+    3.441914930555555
+   ],
+   "drawn": "yes – docking fit only"
+  },
+  {
+   "box": 4,
+   "kind": "status",
+   "text": "Eligible~for~selection: no",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    3.5113506944444444,
+    3.9353645833333335,
+    3.622470486111111
+   ],
+   "drawn": "Eligible for selection: no"
+  },
+  {
+   "box": 4,
+   "kind": "badge",
+   "text": "4",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    2.431171875,
+    2.242844726562499,
+    2.498828125,
+    2.340066948784722
+   ],
+   "drawn": "4"
+  },
+  {
+   "box": 5,
+   "kind": "title",
+   "text": "Tier~3: 1,350 (19.3%)",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    4.659999999999999,
+    2.4218225911458315,
+    6.227499999999999,
+    2.553767035590277
+   ],
+   "drawn": "Tier 3: 1,350 (19.3%)"
+  },
+  {
+   "box": 5,
+   "kind": "body",
+   "text": "high-risk alert, MW~>~500~Da",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.659999999999999,
+    2.640517361111111,
+    6.273854166666666,
+    2.7516371527777777
+   ],
+   "drawn": "high-risk alert, MW > 500 Da"
+  },
+  {
+   "box": 5,
+   "kind": "body",
+   "text": "or implausible formal charge;",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.659999999999999,
+    2.790517361111111,
+    6.294739583333333,
+    2.901637152777778
+   ],
+   "drawn": "or implausible formal charge;"
+  },
+  {
+   "box": 5,
+   "kind": "body",
+   "text": "excluded from prioritization;",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.659999999999999,
+    2.9405173611111115,
+    6.233854166666666,
+    3.0516371527777775
+   ],
+   "drawn": "excluded from prioritization;"
+  },
+  {
+   "box": 5,
+   "kind": "body",
+   "text": "4~of~them re-docked (box~7)",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.659999999999999,
+    3.090517361111111,
+    6.2134374999999995,
+    3.201637152777778
+   ],
+   "drawn": "4 of them re-docked (box 7)"
+  },
+  {
+   "box": 5,
+   "kind": "status",
+   "text": "Model~fitting:",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    4.659999999999999,
+    3.330795138888888,
+    5.50828125,
+    3.441914930555555
+   ],
+   "drawn": "Model fitting:"
+  },
+  {
+   "box": 5,
+   "kind": "status",
+   "text": "yes~– docking fit only",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    4.659999999999999,
+    3.4807951388888876,
+    5.977916666666666,
+    3.5919149305555544
+   ],
+   "drawn": "yes – docking fit only"
+  },
+  {
+   "box": 5,
+   "kind": "status",
+   "text": "Eligible~for~selection:",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    4.659999999999999,
+    3.661350694444443,
+    5.991249999999999,
+    3.7724704861111107
+   ],
+   "drawn": "Eligible for selection:"
+  },
+  {
+   "box": 5,
+   "kind": "status",
+   "text": "no~(excluded)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    4.659999999999999,
+    3.8113506944444433,
+    5.520156249999999,
+    3.92247048611111
+   ],
+   "drawn": "no (excluded)"
+  },
+  {
+   "box": 5,
+   "kind": "badge",
+   "text": "5",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    4.6811718749999995,
+    2.242844726562499,
+    4.748828124999999,
+    2.340066948784722
+   ],
+   "drawn": "5"
+  },
+  {
+   "box": 6,
+   "kind": "title",
+   "text": "Stage~1: three-axis",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    0.16,
+    4.460711480034722,
+    1.5809895833333334,
+    4.592655924479167
+   ],
+   "drawn": "Stage 1: three-axis"
+  },
+  {
+   "box": 6,
+   "kind": "title",
+   "text": "consensus (Tier~1)",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    0.16,
+    4.630155924479166,
+    1.5296354166666666,
+    4.76210036892361
+   ],
+   "drawn": "consensus (Tier 1)"
+  },
+  {
+   "box": 6,
+   "kind": "body",
+   "text": "$\\mathit{P}_{\\mathrm{cons{,}1}}$~=~min($\\mathit{P}_{\\mathrm{dock}}$, $\\mathit{P}_{\\mathrm{contact}}$, $\\mathit{P}_{\\mathrm{geo}}$);",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    4.846611111111111,
+    1.9566666666666668,
+    4.966611111111111
+   ],
+   "drawn": "$\\mathit{P}_{\\mathrm{cons{,}1}}$ = min($\\mathit{P}_{\\mathrm{dock}}$, $\\mathit{P}_{\\mathrm{contact}}$, $\\mathit{P}_{\\mathrm{geo}}$);"
+  },
+  {
+   "box": 6,
+   "kind": "body",
+   "text": "5,011~ranked; the best",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    5.0335729166666665,
+    1.42734375,
+    5.1446927083333325
+   ],
+   "drawn": "5,011 ranked; the best"
+  },
+  {
+   "box": 6,
+   "kind": "body",
+   "text": "1,000 pass to MM-GBSA",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    5.183581597222222,
+    1.4945833333333334,
+    5.294692708333333
+   ],
+   "drawn": "1,000 pass to MM-GBSA"
+  },
+  {
+   "box": 6,
+   "kind": "status",
+   "text": "Model~fitting: no~new~model",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    5.423850694444445,
+    1.9219791666666666,
+    5.534970486111111
+   ],
+   "drawn": "Model fitting: no new model"
+  },
+  {
+   "box": 6,
+   "kind": "status",
+   "text": "(percentiles~within~Tier~1)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    5.5738506944444435,
+    1.7898958333333332,
+    5.68497048611111
+   ],
+   "drawn": "(percentiles within Tier 1)"
+  },
+  {
+   "box": 6,
+   "kind": "badge",
+   "text": "6",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    0.18117187500000004,
+    4.2817336154513885,
+    0.24882812500000004,
+    4.378955837673611
+   ],
+   "drawn": "6"
+  },
+  {
+   "box": 7,
+   "kind": "title",
+   "text": "24~re-docked compounds (20~Tier~2, 4~Tier~3)",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    2.41,
+    4.460711480034722,
+    5.7628125,
+    4.592655924479167
+   ],
+   "drawn": "24 re-docked compounds (20 Tier 2, 4 Tier 3)"
+  },
+  {
+   "box": 7,
+   "kind": "body",
+   "text": "revised protonation state; 96~complexes scored with the same",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    4.67940625,
+    5.885208333333333,
+    4.790526041666667
+   ],
+   "drawn": "revised protonation state; 96 complexes scored with the same"
+  },
+  {
+   "box": 7,
+   "kind": "body",
+   "text": "correction, placed against the percentile distribution of the",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    4.82940625,
+    5.689947916666667,
+    4.940526041666666
+   ],
+   "drawn": "correction, placed against the percentile distribution of the"
+  },
+  {
+   "box": 7,
+   "kind": "body",
+   "text": "983~main-cohort scores; if they had been eligible, 5~would reach",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    4.979406249999999,
+    5.99703125,
+    5.090526041666666
+   ],
+   "drawn": "983 main-cohort scores; if they had been eligible, 5 would reach"
+  },
+  {
+   "box": 7,
+   "kind": "body",
+   "text": "the top~200 on the three-axis score and 3~on the four-axis score",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    5.129406250000001,
+    5.963385416666667,
+    5.240526041666667
+   ],
+   "drawn": "the top 200 on the three-axis score and 3 on the four-axis score"
+  },
+  {
+   "box": 7,
+   "kind": "status",
+   "text": "Model~fitting: no (outside~the~MM-GBSA~fit)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    5.369684027777777,
+    5.12859375,
+    5.480803819444444
+   ],
+   "drawn": "Model fitting: no (outside the MM-GBSA fit)"
+  },
+  {
+   "box": 7,
+   "kind": "status",
+   "text": "Eligible~for~selection: no (never~ranked)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    2.41,
+    5.550239583333333,
+    4.906041666666667,
+    5.661359374999999
+   ],
+   "drawn": "Eligible for selection: no (never ranked)"
+  },
+  {
+   "box": 7,
+   "kind": "badge",
+   "text": "7",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    2.431171875,
+    4.2817336154513885,
+    2.498828125,
+    4.378955837673611
+   ],
+   "drawn": "7"
+  },
+  {
+   "box": 8,
+   "kind": "title",
+   "text": "MM-GBSA rescoring: best",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    0.16,
+    6.223211480034721,
+    2.05390625,
+    6.355155924479166
+   ],
+   "drawn": "MM-GBSA rescoring: best"
+  },
+  {
+   "box": 8,
+   "kind": "title",
+   "text": "1,000 Tier-1 compounds",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    0.16,
+    6.392655924479166,
+    1.9573958333333332,
+    6.524600368923609
+   ],
+   "drawn": "1,000 Tier-1 compounds"
+  },
+  {
+   "box": 8,
+   "kind": "body",
+   "text": "4,000~complexes (GB-OBC1, one minimized structure",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    6.611350694444443,
+    3.1297916666666667,
+    6.72247048611111
+   ],
+   "drawn": "4,000 complexes (GB-OBC1, one minimized structure"
+  },
+  {
+   "box": 8,
+   "kind": "body",
+   "text": "each); 3,591~in-pocket complexes fit the per-receptor",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    6.7613506944444435,
+    3.1275,
+    6.8724704861111094
+   ],
+   "drawn": "each); 3,591 in-pocket complexes fit the per-receptor"
+  },
+  {
+   "box": 8,
+   "kind": "body",
+   "text": "correction; 983~compounds have a score (≥~2~in-pocket",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    6.911350694444444,
+    3.2546875,
+    7.022470486111111
+   ],
+   "drawn": "correction; 983 compounds have a score (≥ 2 in-pocket"
+  },
+  {
+   "box": 8,
+   "kind": "body",
+   "text": "receptors), the other 17~get the lowest percentile;",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    7.061350694444444,
+    2.9491666666666667,
+    7.172470486111111
+   ],
+   "drawn": "receptors), the other 17 get the lowest percentile;"
+  },
+  {
+   "box": 8,
+   "kind": "body",
+   "text": "percentiles are taken within each net-charge class",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    7.211350694444443,
+    2.9609895833333333,
+    7.32247048611111
+   ],
+   "drawn": "percentiles are taken within each net-charge class"
+  },
+  {
+   "box": 8,
+   "kind": "status",
+   "text": "Model~fitting: yes (correction, charge-class~percentiles)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    7.451628472222222,
+    3.6478645833333334,
+    7.5627482638888885
+   ],
+   "drawn": "Model fitting: yes (correction, charge-class percentiles)"
+  },
+  {
+   "box": 8,
+   "kind": "status",
+   "text": "Eligible~for~selection: yes",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    7.632184027777777,
+    1.7438541666666667,
+    7.743303819444444
+   ],
+   "drawn": "Eligible for selection: yes"
+  },
+  {
+   "box": 8,
+   "kind": "badge",
+   "text": "8",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    0.18117187500000004,
+    6.044233615451388,
+    0.24882812500000004,
+    6.14145583767361
+   ],
+   "drawn": "8"
+  },
+  {
+   "box": 9,
+   "kind": "title",
+   "text": "6~reference inhibitors",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    4.38,
+    6.223211480034721,
+    5.996302083333333,
+    6.355155924479166
+   ],
+   "drawn": "6 reference inhibitors"
+  },
+  {
+   "box": 9,
+   "kind": "title",
+   "text": "(dibenzodiazepines)",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    4.38,
+    6.392655924479166,
+    5.881927083333333,
+    6.524600368923609
+   ],
+   "drawn": "(dibenzodiazepines)"
+  },
+  {
+   "box": 9,
+   "kind": "body",
+   "text": "24~complexes scored with the same",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.38,
+    6.611350694444443,
+    6.3810416666666665,
+    6.72247048611111
+   ],
+   "drawn": "24 complexes scored with the same"
+  },
+  {
+   "box": 9,
+   "kind": "body",
+   "text": "correction; energies compared",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.38,
+    6.7613506944444435,
+    6.082760416666667,
+    6.8724704861111094
+   ],
+   "drawn": "correction; energies compared"
+  },
+  {
+   "box": 9,
+   "kind": "body",
+   "text": "with reported IC$_{50}$ values (n~=~6)",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.38,
+    6.909111111111111,
+    6.203333333333333,
+    7.022470486111111
+   ],
+   "drawn": "with reported IC$_{50}$ values (n = 6)"
+  },
+  {
+   "box": 9,
+   "kind": "status",
+   "text": "Model~fitting:",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    4.38,
+    7.151628472222221,
+    5.22828125,
+    7.262748263888888
+   ],
+   "drawn": "Model fitting:"
+  },
+  {
+   "box": 9,
+   "kind": "status",
+   "text": "no (outside~the~MM-GBSA~fit)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    4.38,
+    7.301628472222221,
+    6.211614583333334,
+    7.412748263888888
+   ],
+   "drawn": "no (outside the MM-GBSA fit)"
+  },
+  {
+   "box": 9,
+   "kind": "status",
+   "text": "Eligible~for~selection:",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    4.38,
+    7.482184027777777,
+    5.71125,
+    7.5933038194444435
+   ],
+   "drawn": "Eligible for selection:"
+  },
+  {
+   "box": 9,
+   "kind": "status",
+   "text": "no (never~ranked)",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    4.38,
+    7.632184027777777,
+    5.50609375,
+    7.743303819444444
+   ],
+   "drawn": "no (never ranked)"
+  },
+  {
+   "box": 9,
+   "kind": "badge",
+   "text": "9",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    4.401171874999999,
+    6.044233615451388,
+    4.468828124999999,
+    6.14145583767361
+   ],
+   "drawn": "9"
+  },
+  {
+   "box": 10,
+   "kind": "title",
+   "text": "Final four-axis score and the",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    0.16,
+    8.281544813368054,
+    2.2924479166666667,
+    8.4134892578125
+   ],
+   "drawn": "Final four-axis score and the"
+  },
+  {
+   "box": 10,
+   "kind": "title",
+   "text": "200~prioritized candidates",
+   "bold": true,
+   "size": 9.5,
+   "bbox": [
+    0.16,
+    8.4509892578125,
+    2.116979166666667,
+    8.582933702256945
+   ],
+   "drawn": "200 prioritized candidates"
+  },
+  {
+   "box": 10,
+   "kind": "body",
+   "text": "$\\mathit{P}_{\\mathrm{cons{,}2}}$~=~min($\\mathit{P}_{\\mathrm{dock}}$, $\\mathit{P}_{\\mathrm{contact}}$, $\\mathit{P}_{\\mathrm{geo}}$, $\\mathit{P}_{\\mathrm{gbsa}}$);",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    8.667444444444444,
+    2.283333333333333,
+    8.787444444444443
+   ],
+   "drawn": "$\\mathit{P}_{\\mathrm{cons{,}2}}$ = min($\\mathit{P}_{\\mathrm{dock}}$, $\\mathit{P}_{\\mathrm{contact}}$, $\\mathit{P}_{\\mathrm{geo}}$, $\\mathit{P}_{\\mathrm{gbsa}}$);"
+  },
+  {
+   "box": 10,
+   "kind": "body",
+   "text": "$\\mathit{P}_{\\mathrm{gbsa}}$~=~C~+~(1~−~C)~× within-class percentile, C~=~0.5031",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    8.817444444444444,
+    3.33,
+    8.937444444444443
+   ],
+   "drawn": "$\\mathit{P}_{\\mathrm{gbsa}}$ = C + (1 − C) × within-class percentile, C = 0.5031"
+  },
+  {
+   "box": 10,
+   "kind": "body",
+   "text": "selected only from the 1,000~MM-GBSA-scored Tier-1",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    9.00440625,
+    3.0991145833333333,
+    9.115526041666667
+   ],
+   "drawn": "selected only from the 1,000 MM-GBSA-scored Tier-1"
+  },
+  {
+   "box": 10,
+   "kind": "body",
+   "text": "compounds (the re-docked 24 and the references cannot enter)",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    9.15440625,
+    3.7056770833333332,
+    9.265526041666666
+   ],
+   "drawn": "compounds (the re-docked 24 and the references cannot enter)"
+  },
+  {
+   "box": 10,
+   "kind": "body",
+   "text": "171~Bemis-Murcko frameworks (158~with a single",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    9.339128472222223,
+    2.9086458333333334,
+    9.45024826388889
+   ],
+   "drawn": "171 Bemis-Murcko frameworks (158 with a single"
+  },
+  {
+   "box": 10,
+   "kind": "body",
+   "text": "compound); 131~CLEAN and 69~CAUTION annotations,",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    9.489128472222221,
+    3.1714583333333333,
+    9.600248263888888
+   ],
+   "drawn": "compound); 131 CLEAN and 69 CAUTION annotations,"
+  },
+  {
+   "box": 10,
+   "kind": "body",
+   "text": "38~of the CAUTION set aggregation-flagged",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    9.639128472222222,
+    2.5732291666666667,
+    9.750248263888889
+   ],
+   "drawn": "38 of the CAUTION set aggregation-flagged"
+  },
+  {
+   "box": 10,
+   "kind": "status",
+   "text": "An unvalidated prioritization procedure",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    9.879406249999999,
+    2.645,
+    9.990526041666666
+   ],
+   "drawn": "An unvalidated prioritization procedure"
+  },
+  {
+   "box": 10,
+   "kind": "status",
+   "text": "Eligible~for~selection:",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    10.059961805555554,
+    1.49125,
+    10.171081597222221
+   ],
+   "drawn": "Eligible for selection:"
+  },
+  {
+   "box": 10,
+   "kind": "status",
+   "text": "yes~– these are the selected compounds",
+   "bold": true,
+   "size": 8.0,
+   "bbox": [
+    0.16,
+    10.209961805555555,
+    2.6699479166666666,
+    10.321081597222221
+   ],
+   "drawn": "yes – these are the selected compounds"
+  },
+  {
+   "box": 10,
+   "kind": "badge",
+   "text": "10",
+   "bold": true,
+   "size": 7.0,
+   "bbox": [
+    0.14734375000000005,
+    8.102566948784721,
+    0.28265625000000005,
+    8.199789171006943
+   ],
+   "drawn": "10"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "Whole library",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.625000000000001,
+    8.177184027777777,
+    5.365208333333334,
+    8.288303819444444
+   ],
+   "drawn": "Whole library"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "Eligible for selection",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.625000000000001,
+    8.402184027777777,
+    5.750833333333334,
+    8.513303819444443
+   ],
+   "drawn": "Eligible for selection"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "Docked or scored but not eligible",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.625000000000001,
+    8.627184027777778,
+    6.465677083333334,
+    8.738303819444445
+   ],
+   "drawn": "Docked or scored but not eligible"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "Excluded",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.625000000000001,
+    8.852184027777778,
+    5.130781250000001,
+    8.963303819444445
+   ],
+   "drawn": "Excluded"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "Dashed arrows: groups that",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.755000000000001,
+    9.107184027777778,
+    6.2969791666666675,
+    9.218303819444445
+   ],
+   "drawn": "Dashed arrows: groups that"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "are re-docked or scored",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.755000000000001,
+    9.257184027777777,
+    6.073697916666667,
+    9.368303819444444
+   ],
+   "drawn": "are re-docked or scored"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "but cannot be selected.",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.755000000000001,
+    9.407184027777777,
+    6.070000000000001,
+    9.518303819444444
+   ],
+   "drawn": "but cannot be selected."
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "Percentile references: Tier~1 for the three",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.255000000000001,
+    9.642184027777777,
+    6.549583333333334,
+    9.753303819444444
+   ],
+   "drawn": "Percentile references: Tier 1 for the three"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "first-stage axes; the 983~compounds",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.255000000000001,
+    9.792184027777777,
+    6.295104166666667,
+    9.903303819444444
+   ],
+   "drawn": "first-stage axes; the 983 compounds"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "with a defined MM-GBSA score, within",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.255000000000001,
+    9.942184027777778,
+    6.369114583333334,
+    10.053303819444444
+   ],
+   "drawn": "with a defined MM-GBSA score, within"
+  },
+  {
+   "box": "legend",
+   "kind": "legend",
+   "text": "each net-charge class, for $\\mathit{P}_{\\mathrm{gbsa}}$.",
+   "bold": false,
+   "size": 8.0,
+   "bbox": [
+    4.255000000000001,
+    10.089944444444445,
+    6.025,
+    10.209944444444444
+   ],
+   "drawn": "each net-charge class, for $\\mathit{P}_{\\mathrm{gbsa}}$."
+  }
+ ],
+ "arrows": [
+  {
+   "id": "1>2",
+   "frm": 1,
+   "to": 2,
+   "kind": "solid",
+   "pts": [
+    [
+     3.045,
+     0.9788888888888887
+    ],
+    [
+     3.465,
+     0.9788888888888887
+    ]
+   ]
+  },
+  {
+   "id": "2>3",
+   "frm": 2,
+   "to": 3,
+   "kind": "solid",
+   "pts": [
+    [
+     5.0600000000000005,
+     1.8577777777777775
+    ],
+    [
+     5.0600000000000005,
+     2.0277777777777777
+    ],
+    [
+     1.0999999999999999,
+     2.0277777777777777
+    ],
+    [
+     1.0999999999999999,
+     2.2777777777777777
+    ]
+   ]
+  },
+  {
+   "id": "2>4",
+   "frm": 2,
+   "to": 4,
+   "kind": "solid",
+   "pts": [
+    [
+     5.0600000000000005,
+     1.8577777777777775
+    ],
+    [
+     5.0600000000000005,
+     2.0277777777777777
+    ],
+    [
+     3.3499999999999996,
+     2.0277777777777777
+    ],
+    [
+     3.3499999999999996,
+     2.2777777777777777
+    ]
+   ]
+  },
+  {
+   "id": "2>5",
+   "frm": 2,
+   "to": 5,
+   "kind": "solid",
+   "pts": [
+    [
+     5.0600000000000005,
+     1.8577777777777775
+    ],
+    [
+     5.0600000000000005,
+     2.0277777777777777
+    ],
+    [
+     5.6,
+     2.0277777777777777
+    ],
+    [
+     5.6,
+     2.2777777777777777
+    ]
+   ]
+  },
+  {
+   "id": "3>6",
+   "frm": 3,
+   "to": 6,
+   "kind": "solid",
+   "pts": [
+    [
+     1.0999999999999999,
+     4.046666666666666
+    ],
+    [
+     1.0999999999999999,
+     4.316666666666666
+    ]
+   ]
+  },
+  {
+   "id": "4>7",
+   "frm": 4,
+   "to": 7,
+   "kind": "dashed",
+   "pts": [
+    [
+     3.3499999999999996,
+     4.046666666666666
+    ],
+    [
+     3.3499999999999996,
+     4.316666666666666
+    ]
+   ]
+  },
+  {
+   "id": "5>7",
+   "frm": 5,
+   "to": 7,
+   "kind": "dashed",
+   "pts": [
+    [
+     5.6,
+     4.046666666666666
+    ],
+    [
+     5.6,
+     4.316666666666666
+    ]
+   ]
+  },
+  {
+   "id": "6>8",
+   "frm": 6,
+   "to": 8,
+   "kind": "solid",
+   "pts": [
+    [
+     1.0999999999999999,
+     5.809166666666666
+    ],
+    [
+     1.0999999999999999,
+     6.079166666666666
+    ]
+   ]
+  },
+  {
+   "id": "7>8",
+   "frm": 7,
+   "to": 8,
+   "kind": "dashed",
+   "pts": [
+    [
+     3.07,
+     5.809166666666666
+    ],
+    [
+     3.07,
+     6.079166666666666
+    ]
+   ]
+  },
+  {
+   "id": "9>8",
+   "frm": 9,
+   "to": 8,
+   "kind": "dashed",
+   "pts": [
+    [
+     4.265,
+     6.659166666666666
+    ],
+    [
+     3.8449999999999998,
+     6.659166666666666
+    ]
+   ]
+  },
+  {
+   "id": "8>10",
+   "frm": 8,
+   "to": 10,
+   "kind": "solid",
+   "pts": [
+    [
+     1.9449999999999998,
+     7.867499999999999
+    ],
+    [
+     1.9449999999999998,
+     8.1375
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "box": 1,
+   "y": 0.9381944444444443,
+   "x0": 0.16,
+   "x1": 2.9299999999999997
+  },
+  {
+   "box": 2,
+   "y": 1.4076388888888889,
+   "x0": 3.58,
+   "x1": 6.54
+  },
+  {
+   "box": 3,
+   "y": 3.265972222222222,
+   "x0": 0.16,
+   "x1": 2.0399999999999996
+  },
+  {
+   "box": 4,
+   "y": 3.115972222222222,
+   "x0": 2.41,
+   "x1": 4.289999999999999
+  },
+  {
+   "box": 5,
+   "y": 3.265972222222222,
+   "x0": 4.659999999999999,
+   "x1": 6.539999999999999
+  },
+  {
+   "box": 6,
+   "y": 5.3590277777777775,
+   "x0": 0.16,
+   "x1": 2.0399999999999996
+  },
+  {
+   "box": 7,
+   "y": 5.30486111111111,
+   "x0": 2.41,
+   "x1": 6.54
+  },
+  {
+   "box": 8,
+   "y": 7.386805555555554,
+   "x0": 0.16,
+   "x1": 3.7299999999999995
+  },
+  {
+   "box": 9,
+   "y": 7.0868055555555545,
+   "x0": 4.38,
+   "x1": 6.54
+  },
+  {
+   "box": 10,
+   "y": 9.814583333333331,
+   "x0": 0.16,
+   "x1": 4.000000000000001
+  }
+ ],
+ "legend": [
+  {
+   "kind": "swatch",
+   "color": "dark",
+   "dashed": false,
+   "dx": 0.0,
+   "dy": 0.020000000000000004,
+   "w": 0.3,
+   "h": 0.15,
+   "x": 4.255000000000001,
+   "y": 8.157499999999999
+  },
+  {
+   "kind": "swatch",
+   "color": "teal",
+   "dashed": false,
+   "dx": 0.0,
+   "dy": 0.245,
+   "w": 0.3,
+   "h": 0.15,
+   "x": 4.255000000000001,
+   "y": 8.382499999999999
+  },
+  {
+   "kind": "swatch",
+   "color": "amber",
+   "dashed": false,
+   "dx": 0.0,
+   "dy": 0.47000000000000003,
+   "w": 0.3,
+   "h": 0.15,
+   "x": 4.255000000000001,
+   "y": 8.6075
+  },
+  {
+   "kind": "swatch",
+   "color": "gray",
+   "dashed": true,
+   "dx": 0.0,
+   "dy": 0.6950000000000001,
+   "w": 0.3,
+   "h": 0.15,
+   "x": 4.255000000000001,
+   "y": 8.8325
+  },
+  {
+   "kind": "darrow",
+   "dx": 0.0,
+   "dx2": 0.4,
+   "dy": 1.175,
+   "x": 4.255000000000001,
+   "x2": 4.655000000000001,
+   "y": 9.3125
+  }
+ ],
+ "badges": [
+  {
+   "box": 1,
+   "x": 0.21500000000000002,
+   "y": 0.1,
+   "r": 0.088
+  },
+  {
+   "box": 2,
+   "x": 3.635,
+   "y": 0.1,
+   "r": 0.088
+  },
+  {
+   "box": 3,
+   "x": 0.21500000000000002,
+   "y": 2.2777777777777777,
+   "r": 0.088
+  },
+  {
+   "box": 4,
+   "x": 2.465,
+   "y": 2.2777777777777777,
+   "r": 0.088
+  },
+  {
+   "box": 5,
+   "x": 4.714999999999999,
+   "y": 2.2777777777777777,
+   "r": 0.088
+  },
+  {
+   "box": 6,
+   "x": 0.21500000000000002,
+   "y": 4.316666666666666,
+   "r": 0.088
+  },
+  {
+   "box": 7,
+   "x": 2.465,
+   "y": 4.316666666666666,
+   "r": 0.088
+  },
+  {
+   "box": 8,
+   "x": 0.21500000000000002,
+   "y": 6.079166666666666,
+   "r": 0.088
+  },
+  {
+   "box": 9,
+   "x": 4.435,
+   "y": 6.079166666666666,
+   "r": 0.088
+  },
+  {
+   "box": 10,
+   "x": 0.21500000000000002,
+   "y": 8.1375,
+   "r": 0.088
+  }
+ ],
+ "wording": "spec"
+}

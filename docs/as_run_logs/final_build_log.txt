@@ -1,0 +1,67 @@
+##### final build waiting 2026-10-11T01:38:56+00:00
+PASS  F3a every GNINA-selected compound belongs to the library id list  [0 outside]
+PASS  F1 every library id present in parents / states / manifest / assay flags / Vina ensemble table  [6996 ids]
+PASS  F2 no duplicate ids in the id list  [6996 ids]
+PASS  F3 GNINA-selected ids are a subset of the library and each has 4 receptors  [3498 selected]
+PASS  F4 GNINA results exist ONLY for selected ids (no stray rows)  [3498 vs 3498]
+PASS  F5 every selected GNINA pair has status OK and numeric rescore + minimize values  [0 bad pairs []]
+PASS  F6 residue names at the 8 Novartis positions match the expected residue in every PLIP row (offset check)  [100105 rows checked; mismatches []]
+PASS  F6a PLIP (Vina poses) analysed every library compound x receptor  [0 missing []]
+PASS  F6b PLIP (GNINA poses) analysed every selected compound x receptor  [0 missing []]
+PASS  F7 [vina] Novartis contact counts agree with an independent recount from the raw PLIP rows  [27984 complexes]
+PASS  F7 [gnina] Novartis contact counts agree with an independent recount from the raw PLIP rows  [13992 complexes]
+PASS  F8 FINAL_ALL_COMPOUNDS.sdf has exactly one record per library compound, same ids  [6996 records, 6996 unique]
+PASS  F9 every record carries Vina + assay-flag properties (read back from the written file)  [0 records missing]
+PASS  F10 GNINA properties present exactly for the GNINA-selected compounds (never filled with Vina values or zeros)  [3498 with GNINA]
+PASS  F11 heavy-atom count of every record equals the library parent (DataWarrior geometry intact)  [0 differ []]
+PASS  F12 GNINA pose SDF has 4 records per selected compound  [13992 records for 3498 compounds]
+PASS  F13 every pose has the atom count of its docking input (pdbqt) and a readable structure  [0 problems []]
+PASS  F14 pose-embedded minimizedAffinity equals the GNINA results table  [0 differ]
+PASS  F15 each new top-200 list has exactly 200 distinct compounds; every overlap is a subset of both lists
+JOB 3 vs JOB 4 - HOW MUCH OF THE OLD TOP 200 SURVIVES THE CORRECTED PIPELINE
+====================================================================================================
+New library: 6996 compounds (Job 3 library: 6322).  Old ids absent from the new library: 0
+New top-200 definitions: (V) 200 best ensemble-mean Vina score (4 receptors) - same criterion as Job 3's raw ranking; (G) 200 best mean GNINA minimised Vina score; (C) 200 best mean GNINA CNN score (both among the GNINA-selected top 50%)
+
+A_Job3_raw_ensemble_Vina_top200                         vs new-V:  92 / 200 in both lists (46.0%)
+A_Job3_raw_ensemble_Vina_top200                         vs new-G:  96 / 200 in both lists (48.0%)
+A_Job3_raw_ensemble_Vina_top200                         vs new-C:   8 / 200 in both lists (4.0%)
+
+B_Job3_TOP300_shortlist_ranks_1-200                     vs new-V:  94 / 200 in both lists (47.0%)
+B_Job3_TOP300_shortlist_ranks_1-200                     vs new-G:  98 / 200 in both lists (49.0%)
+B_Job3_TOP300_shortlist_ranks_1-200                     vs new-C:   9 / 200 in both lists (4.5%)
+
+C_Job3_FINAL_200_CANDIDATES_(ten-team analysis)         vs new-V:  64 / 200 in both lists (32.0%)
+C_Job3_FINAL_200_CANDIDATES_(ten-team analysis)         vs new-G:  65 / 200 in both lists (32.5%)
+C_Job3_FINAL_200_CANDIDATES_(ten-team analysis)         vs new-C:   9 / 200 in both lists (4.5%)
+
+Spearman rank correlation of ensemble-mean Vina, old vs new, over the 6322 shared compounds: rho = 0.869
+Where the 200 old top-Vina compounds land in the new Vina ranking: median new rank 215, best 1, worst 5688; inside new top 200: 92, top 500: 152, top 1000: 175
+
+NEW top-200 (V) quality control:
+  ADP-Glo verdict: {'HIGH_RISK': 40, 'CAUTION': 64, 'CLEAN': 96}
+  PAINS 1, Michael acceptor 10, coumarin/chromone 2, luciferase chemotype 26, Brenk 24
+  Job-3 gate (Glu315 + Val328/Met319) in >=1 receptor, vina poses: 131 of 200;  in >=2 receptors: 49
+  Job-3 gate (Glu315 + Val328/Met319) in >=1 receptor, gnina poses: 140 of 200;  in >=2 receptors: 51
+=== STAGE 8 final build: 19 checks, 0 FAIL, 0 WARN -> CLEARED
+total 168260
+drwxrwxr-x 2 root root      4096 Oct 11 09:05 .
+drwxrwxr-x 3 root root       171 Oct 11 09:05 ..
+-rw-rw-r-- 1 root root    396182 Oct 11 09:05 ASSAY_FLAGS_all_compounds.csv
+-rw-rw-r-- 1 root root  53793889 Oct 11 09:05 FINAL_ALL_COMPOUNDS.sdf
+-rw-rw-r-- 1 root root 111739703 Oct 11 09:05 FINAL_GNINA_POSES.sdf
+-rw-rw-r-- 1 root root   4013529 Oct 11 09:05 FINAL_properties.csv
+-rw-rw-r-- 1 root root      2044 Oct 11 09:05 JOB3_OVERLAP_REPORT.txt
+-rw-rw-r-- 1 root root     20974 Oct 11 09:05 NEW_TOP200_by_vina_mean.csv
+-rw-rw-r-- 1 root root    776079 Oct 11 09:05 NOVARTIS_CONTACTS_gnina.csv
+-rw-rw-r-- 1 root root   1498037 Oct 11 09:05 NOVARTIS_CONTACTS_vina.csv
+-rw-rw-r-- 1 root root        80 Oct 11 09:05 overlap_A_vs_newC.txt
+-rw-rw-r-- 1 root root       960 Oct 11 09:05 overlap_A_vs_newG.txt
+-rw-rw-r-- 1 root root       920 Oct 11 09:05 overlap_A_vs_newV.txt
+-rw-rw-r-- 1 root root        90 Oct 11 09:05 overlap_B_vs_newC.txt
+-rw-rw-r-- 1 root root       980 Oct 11 09:05 overlap_B_vs_newG.txt
+-rw-rw-r-- 1 root root       940 Oct 11 09:05 overlap_B_vs_newV.txt
+-rw-rw-r-- 1 root root        90 Oct 11 09:05 overlap_C_vs_newC.txt
+-rw-rw-r-- 1 root root       650 Oct 11 09:05 overlap_C_vs_newG.txt
+-rw-rw-r-- 1 root root       640 Oct 11 09:05 overlap_C_vs_newV.txt
+##### final build done 2026-10-11T09:05:34+00:00

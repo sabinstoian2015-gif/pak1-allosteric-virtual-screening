@@ -1,0 +1,4 @@
+tag main_igb5: 24 complexes, 24 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 6 of 6
+failed gates:
+warnings (soft gates):

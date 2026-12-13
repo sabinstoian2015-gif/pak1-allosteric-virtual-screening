@@ -1,0 +1,33 @@
+sanity: ligand H atoms present in SDF? 25 atoms; total Hs on atom0 record: 18
+
+HALOGENATED RING contacts (<=4.0 A) with the 8 reference residues, per compound over the 4 receptors (n of 4 poses):
+  D451-1422  Glu315 4, Met319 2
+  P806-0768  Glu315 3, Met319 2, Val328 1, Thr406 1, Asp407 1, Lys299 1
+  K781-9117  Asp407 4, Glu315 3, Lys299 2, Met319 2, Met344 1
+  F850-0025  Glu315 4, Met319 1
+  2169-0049  Met319 3, Glu315 1, Lys299 1, Asp407 1
+  D380-0012  Glu315 4, Met319 2
+  L775-0976  Met319 3, Val328 1, Asp407 1, Glu315 1
+  L774-0406  Val328 4, Thr406 4, Asp407 4, Met319 1
+  L874-0053  Met319 4, Val328 1
+  compounds (of 9 halogenated) whose halogenated ring contacts the residue in >=1 of 4 poses: {'Lys299': 3, 'Glu315': 7, 'Met319': 9, 'Val328': 4, 'Met344': 1, 'Thr406': 2, 'Asp407': 5, 'Phe408': 0}
+
+Residues contacted (<=4.0 A, any ligand atom) in >=1 of the 4 receptor poses, n compounds of 15:
+{'Lys299': 14, 'Glu315': 15, 'Met319': 15, 'Val328': 15, 'Met344': 15, 'Thr406': 15, 'Asp407': 15, 'Phe408': 9}
+
+Donor (N/O with H) distance to Glu315 carboxylate O / Lys299 NZ, min over the 4 poses (A) [H counted on the SDF molecule]:
+  D451-1422  Glu315 min  3.0 (1/4 poses <=3.6)   Lys299 NZ min  6.1 (0/4 poses <=4.0)
+  P806-0768  Glu315 min  3.1 (1/4 poses <=3.6)   Lys299 NZ min  3.4 (2/4 poses <=4.0)
+  K781-9117  Glu315 min  2.9 (1/4 poses <=3.6)   Lys299 NZ min  4.4 (0/4 poses <=4.0)
+  K978-0113  Glu315 min  3.3 (1/4 poses <=3.6)   Lys299 NZ min  3.8 (2/4 poses <=4.0)
+  F850-0025  Glu315 min  3.1 (2/4 poses <=3.6)   Lys299 NZ min  3.8 (1/4 poses <=4.0)
+  E018-1502  Glu315 min  3.0 (1/4 poses <=3.6)   Lys299 NZ min  3.9 (1/4 poses <=4.0)
+  2169-0049  Glu315 min  3.1 (1/4 poses <=3.6)   Lys299 NZ min  4.8 (0/4 poses <=4.0)
+  D380-0012  Glu315 min  3.6 (0/4 poses <=3.6)   Lys299 NZ min  4.0 (1/4 poses <=4.0)
+  L775-0976  Glu315 min  3.0 (1/4 poses <=3.6)   Lys299 NZ min  4.0 (0/4 poses <=4.0)
+  F383-0210  Glu315 min  3.0 (2/4 poses <=3.6)   Lys299 NZ min  5.3 (0/4 poses <=4.0)
+  D063-1114  Glu315 min  nan (0/4 poses <=3.6)   Lys299 NZ min  nan (0/4 poses <=4.0)
+  G864-0144  Glu315 min  3.2 (1/4 poses <=3.6)   Lys299 NZ min  4.6 (0/4 poses <=4.0)
+  L774-0406  Glu315 min  nan (0/4 poses <=3.6)   Lys299 NZ min  nan (0/4 poses <=4.0)
+  L874-0053  Glu315 min  5.1 (0/4 poses <=3.6)   Lys299 NZ min  6.9 (0/4 poses <=4.0)
+  L774-0221  Glu315 min  nan (0/4 poses <=3.6)   Lys299 NZ min  nan (0/4 poses <=4.0)

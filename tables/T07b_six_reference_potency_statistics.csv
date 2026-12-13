@@ -1,0 +1,4 @@
+predictor,n,spearman_rho,p_asymptotic_t_approximation_scipy,p_exact_two_sided_permutation,n_permutations,smallest_|rho|_with_exact_two_sided_p<=0.05_at_n6,exact_p_at_that_threshold,simulated_power_if_true_Pearson_r_is_0.7
+-mean dG_GB over four receptors (manuscript Appendix A1),6,0.714,0.111,0.136,720,0.886,0.0333,0.208
+"S (size/logP/charge-corrected), all four receptors, logP 3.6",6,0.429,0.397,0.419,720,0.886,0.0333,0.208
+"S, own-series receptors left out, logP 3.6",6,0.714,0.111,0.136,720,0.886,0.0333,0.208

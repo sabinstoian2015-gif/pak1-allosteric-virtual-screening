@@ -1,0 +1,9 @@
+# Alternative to requirements.txt: the RDKit release named in the Methods (2023.09.6).
+# RDKit 2023.09.6 was built against NumPy 1.x. With NumPy 2.x it prints a compatibility error when rdkit.Chem is
+# imported and crashes (segmentation fault) in calls that pass arrays between RDKit and NumPy (tested: converting a
+# fingerprint to a NumPy array), so this set uses NumPy 1.26. RDKit 2023.09.6 has no wheel for Python 3.13, so it
+# needs Python 3.12.
+# Tested: 03_assay_flags.py, 06_consensus.py and 08_final_ranking.py give outputs identical to the shipped tables.
+numpy==1.26.4
+pandas==2.2.3
+rdkit==2023.9.6

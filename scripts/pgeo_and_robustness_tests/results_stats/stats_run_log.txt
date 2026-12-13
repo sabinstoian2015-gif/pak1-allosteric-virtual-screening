@@ -1,0 +1,117 @@
+tier-1 n=5011  scored n=1000  scored all tier-1: True
+V3 top 200 reproduced from min(4 axes) + pipeline tie-break: True (identical order: True )
+
+A. AXIS GEOMETRY
+          set   axis  mean    sd   min   max  distinct
+ tier1 (5011) p_dock 0.500 0.289 0.000 1.000      4431
+ tier1 (5011) p_cont 0.500 0.287 0.001 1.000        17
+ tier1 (5011)  p_geo 0.500 0.156 0.164 0.921       431
+scored (1000) p_dock 0.773 0.144 0.503 1.000       960
+scored (1000) p_cont 0.755 0.159 0.523 1.000         9
+scored (1000)  p_geo 0.637 0.085 0.503 0.895       164
+scored (1000) p_gbsa 0.748 0.146 0.503 1.000       979
+limiting axis in V3 top 200: {'p_geo': 120, 'p_cont': 34, 'p_dock': 23, 'p_gbsa': 23}
+expected limiting counts if the 4 axes were exchangeable (200 perms of column labels per compound): {'p_dock': np.float64(49.9), 'p_cont': np.float64(49.5), 'p_geo': np.float64(50.2), 'p_gbsa': np.float64(50.4)}
+
+B. ABLATION inside the 1,000 scored compounds (top 200 of 1,000)
+                                                          variant  top200_shared_with_V3  chance_expected  spearman_over_1000_with_V3  ties_at_200th
+                                 V3 full: min(dock,cont,geo,gbsa)                    200             40.0                       1.000              1
+                             drop gbsa (= V2: min(dock,cont,geo))                    153             40.0                       0.885             52
+                                    drop geo: min(dock,cont,gbsa)                    109             40.0                       0.763              1
+                                    drop cont: min(dock,geo,gbsa)                    164             40.0                       0.822             32
+                                    drop dock: min(cont,geo,gbsa)                    163             40.0                       0.919             53
+                              docking + PLIP only: min(dock,cont)                     73             40.0                       0.577            110
+                       docking + PLIP + gbsa: min(dock,cont,gbsa)                    109             40.0                       0.763              1
+                                                     docking only                     55             40.0                       0.246              1
+                                               PLIP contacts only                     71             40.0                       0.462            104
+                                                        Pgeo only                     96             40.0                       0.571              7
+                                                     MM-GBSA only                     70             40.0                       0.312              1
+                                               mean of the 4 axes                    139             40.0                       0.698              1
+                                     geometric mean of the 4 axes                    145             40.0                       0.743              1
+min4 with Pgeo re-percentiled (uniform) [pre-declared 'balanced']                    144             40.0                       0.956              6
+limiting axis in the 'balanced' top 200: {'p_gbsa': 67, 'p_dock': 53, 'p_geo': 46, 'p_cont': 34}
+
+C. DOCKING+PLIP-ONLY BASELINE over all 5,011 clean compounds (min(Pdock,Pcont); 17 distinct Pcont values)
+  V3 top-200 members that are inside the docking+PLIP top 200: 63/200   (chance 8.0)
+  V3 top-200 members that are inside the docking+PLIP top 500: 144/200   (chance 20.0)
+  V3 top-200 members that are inside the docking+PLIP top 1000: 200/200   (chance 39.9)
+  median docking+PLIP rank of the V3 top 200: 328  (pool median 2505 )
+  Spearman(V3 p_cons_V3 rank, docking+PLIP rank) over the 1,000 scored: 0.577
+  top 200: docking+PLIP vs V2 (3-axis) share 86; docking+PLIP vs V3 share 63; V2 vs V3 share 153
+
+D. SIZE DEPENDENCE (Spearman)
+vs                     logP     mw  n_heavy_atoms
+set        axis                                  
+scored1000 p_cons_V3  0.032 -0.076         -0.043
+           p_cont     0.052  0.144          0.215
+           p_dock     0.042 -0.033          0.021
+           p_gbsa     0.016  0.048         -0.006
+           p_geo     -0.021 -0.143         -0.122
+tier1      p_cons_V3  0.075 -0.033          0.032
+           p_cont     0.122  0.158          0.217
+           p_dock     0.025 -0.100         -0.006
+           p_geo     -0.002 -0.302         -0.314
+  medians: heavy atoms V3 top 200 = 28.0  scored = 27.0  tier1 = 27.0
+
+E. AGGREGATION-RULE SWEEP: 3000 schemes = power mean (p in -8,-4,-2,-1,0,1) x Dirichlet(1,1,1,1) axis weights, scored 1000
+  V3 top-200 members inside the top 200 in >= 90% of schemes: 54/200
+  V3 top-200 members inside the top 200 in >= 75% of schemes: 87/200
+  V3 top-200 members inside the top 200 in >= 50% of schemes: 144/200
+  V3 top-200 members inside the top 200 in >= 25% of schemes: 166/200
+  compounds outside the V3 top 200 that are inside the top 200 in >= 50% of schemes: 27
+  compounds inside the top 200 in >= 50% of schemes (any): 171
+  equal weights, power mean p -> shared with V3 top 200: {-8: 174, -4: 165, -2: 153, -1: 151, 0: 145, 1: 139}
+ rank_V3 ligand_id weakest_axis_V3  frac_top200_aggsweep  frac_top50_aggsweep  n_gbsa_variants_top200  n_heavy_atoms
+       1 D451-1422            pose                 1.000                0.957                    20.0             25
+       2 P806-0768            pose                 0.995                0.930                    20.0             27
+       3 K781-9117            pose                 0.993                0.880                    20.0             29
+       4 K978-0113            pose                 0.983                0.777                    20.0             25
+       5 F850-0025        contacts                 0.905                0.541                    20.0             29
+       6 E018-1502        contacts                 0.953                0.696                    20.0             27
+       7 2169-0049        contacts                 0.751                0.282                    20.0             28
+       8 D380-0012            pose                 1.000                0.980                    20.0             27
+       9 L775-0976         docking                 0.847                0.343                    20.0             29
+      10 F383-0210          mmgbsa                 0.965                0.750                    20.0             30
+      11 D063-1114            pose                 0.800                0.195                    20.0             31
+      12 G864-0144         docking                 0.805                0.321                    20.0             33
+      13 L774-0406         docking                 0.947                0.729                    20.0             30
+      14 L874-0053            pose                 0.906                0.297                    20.0             23
+      15 L774-0221            pose                 0.934                0.561                    20.0             29
+
+F. SIX KNOWN BINDERS (n = 6; c1 12 uM ... c3 5.2 nM)
+ligand  ic50_nM  n_heavy  consensus_rank_clean_central_crystalinput  dockZ_rank_independent  dockZ_rank_independent_noOwnRec
+    c1  12000.0       24                                          1                     896                              739
+   c11    323.0       26                                        644                    3130                             2411
+   c13    190.0       32                                        132                      99                               87
+    c2     18.0       32                                          3                     173                              150
+    c3      5.2       33                                          3                     748                              628
+    c5    900.0       25                                        854                    2076                             1397
+                                                    predictor  spearman_with_pIC50  exact_two_sided_p
+                                     heavy atoms (size alone)                 0.99              0.006
+                 consensus (V2, crystal-derived input; -rank)                 0.12              0.839
+                             Pdock (crystal input; range mid)                 0.37              0.467
+                             Pcont (crystal input; range mid)                 0.03              0.978
+                              Pgeo (crystal input; range mid)                -0.03              1.000
+               docking Z rank, independent conformers (-rank)                 0.54              0.297
+  docking Z rank, independent, own receptors excluded (-rank)                 0.54              0.297
+                        docking Z rank, crystal input (-rank)                 0.75              0.106
+docking Z rank, crystal input, own receptors excluded (-rank)                -0.09              0.919
+                                     MM-GBSA S, all receptors                 0.43              0.419
+                     MM-GBSA S, own-series receptors excluded                 0.71              0.136
+  n=6, exact permutation: smallest |rho| with TWO-sided p<0.05 = 0.8857 (p=0.033); with ONE-sided p<0.05 = 0.8286 (p=0.029); two-sided p at 0.8286 = 0.058
+
+  ENRICHMENT of the six among the library (AUC vs presumed-inactive library; mean-rank permutation p)
+                                           ranking                         positions  AUC_approx  one_sided_p_vs_random
+                 docking Z, independent conformers   [896, 3130, 99, 173, 748, 2076]        0.83                 0.0016
+    docking Z, independent, own receptors excluded   [739, 2411, 87, 150, 628, 1397]        0.87                 0.0003
+                  docking Z, crystal-derived input            [8, 378, 2, 1, 1, 184]        0.99                 0.0000
+docking Z, crystal-derived, own receptors excluded [4, 2943, 3003, 1611, 1272, 2574]        0.73                 0.0258
+      V2 consensus (3 axes), crystal-derived input          [1, 644, 132, 3, 3, 854]        0.95                 0.0000
+  library compounds with 24-33 heavy atoms (the six span 24-33): 4874 of 6996 (70%); library median heavy atoms 28; six median 29.0
+
+G. CROSS-DOCKING (4 crystal-ligand inputs x 4 receptors, Vina exh 16): top-pose RMSD to own crystal pose
+  4PV (cpd 1, 12000 nM) [0.18, 3.14, 0.53, 1.19]
+  4OQ chain B (cpd 11, 323 nM) [6.16, 0.28, 10.59, 0.44]
+  4OQ chain D (cpd 11, 323 nM) [0.68, 3.22, 0.29, 0.96]
+  4OR (cpd 2, 18 nM) [5.82, 0.91, 5.13, 0.25]
+  self-docking within 2 A: 4/4;  cross-docking within 2 A: 6/12  Clopper-Pearson 95% CI 0.21-0.79

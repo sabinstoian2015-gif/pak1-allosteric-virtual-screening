@@ -1,0 +1,40 @@
+Numbers computed from the V2 tables for the figures (inputs read-only).
+'library' = 6,996 compounds; 'ranked' = the 5,011 compounds that were ranked (tier 1).
+
+  fig1 quadratic OLS R2 (library n=6,996): 0.5936
+  fig1 corr(OLS residual, bestZ_sizecorrected): 1.0
+  fig1 Spearman n_heavy vs bestZ (library n=6,996): -0.6306
+  fig1 Spearman n_heavy vs bestZ_sizecorrected (library n=6,996): -0.0125
+  fig1 Spearman logP vs bestZ (library n=6,996): -0.362
+  fig1 Spearman logP vs bestZ_sizecorrected (library n=6,996): -0.0154
+  [ranked set n=5,011, not drawn] Spearman n_heavy vs bestZ: -0.6386
+  [ranked set n=5,011, not drawn] Spearman n_heavy vs bestZ_sizecorrected: 0.0059
+  [ranked set n=5,011, not drawn] Spearman logP vs bestZ: -0.3824
+  [ranked set n=5,011, not drawn] Spearman logP vs bestZ_sizecorrected: -0.025
+  fig2 ranked compounds, best-Vina top pose inside crystal pocket: 4013
+  fig2 ranked compounds, best-Vina top pose outside crystal pocket: 998
+  fig2 AUC inside vs outside: p_cont: 0.6392
+  fig2 AUC inside vs outside: p_geo: 0.8264
+  fig2 AUC inside vs outside: geo_in_pocket_nrec: 0.9061
+  fig2 AUC inside vs outside: geo_mean_cons5: 0.6714
+  fig2 AUC inside vs outside: pose_agree_2A: 0.6498
+  fig2 AUC inside vs outside: geo_anchor_nrec: 0.4888
+  fig3 compounds with P_cons >= 0.503: 1006
+  fig3 compounds with P_cons >= 0.5031: 999
+  fig3 compounds with P_cons >= 0.503093: 1000
+  fig3 P_cons at rank 999 / 1000 / 1001: (0.503293, 0.503093, 0.503068)
+  fig3 weakest axis = docking, ranks 1-50: 10
+  fig3 weakest axis = contacts, ranks 1-50: 4
+  fig3 weakest axis = pose, ranks 1-50: 36
+  fig3 weakest axis = docking, ranks 51-200: 10
+  fig3 weakest axis = contacts, ranks 51-200: 6
+  fig3 weakest axis = pose, ranks 51-200: 134
+  fig3 weakest axis = docking, ranks 201-500: 57
+  fig3 weakest axis = contacts, ranks 201-500: 46
+  fig3 weakest axis = pose, ranks 201-500: 197
+  fig3 weakest axis = docking, ranks 501-1000: 85
+  fig3 weakest axis = contacts, ranks 501-1000: 181
+  fig3 weakest axis = pose, ranks 501-1000: 234
+  fig3 weakest axis = docking, ranks 1-1000: 162
+  fig3 weakest axis = contacts, ranks 1-1000: 237
+  fig3 weakest axis = pose, ranks 1-1000: 601

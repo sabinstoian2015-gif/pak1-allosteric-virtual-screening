@@ -1,0 +1,74 @@
+PAK1 JOB 4 - PROTONATION REVIEW AND V2 RULES
+============================================
+Run 2026-10-14 on a fresh rented GPU instance (4 x RTX 3060, GPU idle check passed: 0 %, 13-22 W, no compute
+processes). No docking was run. Only the CPU protonation stage (stage 2, MolGpKa) was re-run.
+
+1. WHY
+------
+Amphoters / zwitterions and over-ionised ring N-H groups were flagged in the Job 4 protonation output.
+The Karpov 2015 paper also says the charged amine of compound 11 forms a salt bridge to Glu315, while Job 4
+protonated the amidine imine N instead (pKa 7.69-7.75 vs 7.39 for the N-methylpiperazine N).
+
+2. ENVIRONMENT AND BASELINE (reproducibility)
+---------------------------------------------
+Rebuilt with remote/setup_env.sh: Python 3.9 venv, torch 2.0.1+cpu, torch_geometric 2.3.1, torch_scatter 2.1.2,
+RDKit 2023.09.6, Open Babel 3.1.0. MolGpKa commit 4dc835219baad18c2e705274ac54d49597703966; weight hashes identical
+to the Job 4 record. Input source_6996.sdf SHA-256 7ca5975a... identical locally and on the instance.
+Baseline run with the UNCHANGED Job 4 rules: 6,996 compounds, 6,996 identical protonation SMILES and net charges
+compared with FINAL_properties.csv. 11 forced-protonation overrides and 18 vetoes, as recorded.
+
+3. WHAT WAS FOUND (before any change)
+-------------------------------------
+- 25 compounds are zwitterions in the final state (15 are ammonium + carboxylate, which is normal).
+- 785 compounds (11.2 %) have an ionisable site within 1 pK unit of 7.4.
+- 102 compounds carry an aromatic [n-] (deprotonated ring N-H). Several protonation assignments deviate from expected physiological states: C800-0017 has a deprotonated
+  indole N (real pKa about 15).
+- Net charge outliers 1682-3513+LIB_0129 and D667-0140+LIB_1649 (-3). Both kept (MolGpKa pKa below the new limit; see section 5).
+- The MolGpKa wrapper is in PAK1_JOB4_LIGANDS\molgpka\remote (molgpka_core.py). C304-0158+LIB_1005 and C350-0817+LIB_1027 hold a nitro group
+  and an N-oxide (net charge 0), not two cations.
+
+4. V2 RULES (molgpka_core_v2.py, applied to all 6,996 compounds)
+----------------------------------------------------------------
+Rule 4. Ring N-H acids (lactam, thione, azole, indole): ionised only if MolGpKa predicts pKa < 6.4.
+        Pyrrole/indole-type N-H (a 5-ring with one heteroatom) is never ionised.
+Rule 5. If the protonated site is an N-aryl amidine imine N and an aliphatic amine with pKa within 1.0 of it exists,
+        the proton goes to the amine (net charge unchanged).
+The 6.4 limit and the 1.0 window are heuristics chosen by the authors, not published values.
+All other Job 4 rules are unchanged.
+
+5. RESULT
+---------
+Library: 24 of 6,996 compounds change state (23 by rule 4, 1 by the pyrrole/indole rule). All 24 lose one negative charge.
+  Net charge: -2 compounds 14 -> 11; -1 compounds 433 -> 415; neutral 6,305 -> 6,326. Zwitterions 25 -> 25.
+  Round-trip check: 0 failures. Every change has a recorded veto reason; none are unexplained.
+  Rule 5 never fires in the library (0 compounds). The other 102 - 24 = 78 [n-] compounds stay ionised because MolGpKa's
+  own pKa for them is below 6.4.
+Where the 24 sit in the full-library ensemble ranking: best ranks 733 and 879; none in the top 500; two in the top 1000.
+Novartis reference compounds (rule 5 fires): c1, c5, c11 now carry the charge on the piperazine amine instead of the
+  imine N; net charge stays +1. c2, c3, c13 (no basic amine) unchanged and neutral.
+
+6. WHAT THIS MEANS
+------------------
+- The 200-compound selection is not affected: no changed compound is in the top 500, so no re-docking is needed for it.
+- The Novartis reference docking (c1, c5, c11) used the imine protomer. If these are used for any comparison,
+  rebuild their 3D/PDBQT from novartis6_states_v2.csv and re-dock (18 dockings).
+- MM-PBSA: use the v2 states; they are the better-justified charges. Compare only within the same net charge;
+  use force-field charges, not the Gasteiger charges in the PDBQT; minimise the complex before a single-frame calculation.
+- The borderline set (785 compounds) is unchanged and remains uncertain by about 1 pK unit.
+
+7. LIMITS
+---------
+- Not re-run: stages 3 and 4 (3D coordinates, PDBQT), docking, GNINA, PLIP. Only the stage-2 states were regenerated.
+- The piperazine rule rests on one paper statement plus clozapine pKa values of about 3.7 and 7.5
+  (not verified here).
+- Thresholds were set by looking at the library; they are a documented heuristic and a sensitivity test is advisable.
+
+8. FILES (this folder)
+----------------------
+molgpka_core_v2.py                       patched wrapper (diff against the Job 4 file shows only the two rules)
+states_baseline_job4_reproduced.csv      baseline run, identical to Job 4
+states_v2.csv                            v2 run
+changed_compounds_24.csv                 the 24 changes with reasons
+novartis6_states_baseline.csv / _v2.csv  the six reference compounds under both rule sets
+diff_v2.py                               comparison script
+On the instance: molgpka/ (venv39, MolGpKa, remote, remote_v2, work_base, work_v2). Original files were not modified.

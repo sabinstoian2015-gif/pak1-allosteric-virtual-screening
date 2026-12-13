@@ -1,0 +1,5 @@
+component,rho_with_Pgeo,rho_with_Pcontact,rho_with_Pdock,n_distinct_values
+geo_mean_cons5,0.678,0.437,0.118,16
+geo_in_pocket_nrec,0.772,0.192,0.185,5
+geo_anchor_nrec,0.27,0.096,0.014,5
+pose_agree_2A,0.592,-0.012,0.14,4

@@ -1,0 +1,170 @@
+PASS  [R1 4zloA] only ATOM records (no ligand/glycerol/water/ion)
+        Counter()
+PASS  [R1 4zloA] no alternate locations
+        
+PASS  [R1 4zloA] heavy atoms identical to SWISS-MODEL input
+        2303 vs 2303 atoms, max shift 0.0000 A (tolerance 0.002) 
+PASS  [R1 4zloA] elements consistent with atom names
+        
+PASS  [R1 4zloA] only C/N/O/S/H elements
+        {'O', 'S', 'N', 'H', 'C'}
+PASS  [R1 4zloA] every residue has the expected hydrogen count
+        0 deviations: []
+PASS  [R1 4zloA] X-H bond lengths (0.90-1.15 A; S-H 1.25-1.45 A)
+        0 of 2341 outside range
+PASS  [R1 4zloA] net charge of titratable residues reported
+        Lys+Arg-Asp-Glu net -8; His tautomers as built
+PASS  [R2 4zloA] PDBQT atoms = heavy + polar hydrogens
+        2810 vs 2303+507
+PASS  [R2 4zloA] HD count equals polar-H count in the PDB
+        HD 507 vs polar H 507
+PASS  [R2 4zloA] no non-polar hydrogens left (type H)
+        
+PASS  [R2 4zloA] PDBQT coordinates equal PDB (max shift)
+        0.0000 A
+PASS  [R2 4zloA] non-Pro backbone N typed N (donor), none typed NA
+        {'N': 280}
+PASS  [R2 4zloA] Lys NZ typed N (donor)
+        {'N': 21}
+PASS  [R2 4zloA] charges present and finite
+        
+PASS  [R3 4zloA] box centre = centroid of crystal 4PV heavy atoms
+        difference 0.000 A (centre (42.569, 4.944, -16.727))
+WARN  [R3 4zloA] all residues within 6 A of ligand fully inside the box
+        20 pocket residues; 1 partly outside (max 1.2 A): [(72, 'ARG')]
+PASS  [R4 4zloA] no protein heavy atom <2.5 A from the crystal ligand
+        closest 3.07 A (HIS139CD2)
+PASS  [R4 4zloA] no protein hydrogen <2.0 A from the crystal ligand
+        closest 2.39 A (HIS139HD2)
+PASS  [R5 4zloA] histidines within 6 A of the ligand (tautomer, review by eye)
+        His387:HIE
+PASS  [R6 4zloA] PDBQT identical to the locally verified file
+        sha256 7e34cc5e6cd9 matches the locally verified file
+PASS  [R1 4zjiA] only ATOM records (no ligand/glycerol/water/ion)
+        Counter()
+PASS  [R1 4zjiA] no alternate locations
+        
+PASS  [R1 4zjiA] heavy atoms identical to SWISS-MODEL input
+        2245 vs 2245 atoms, max shift 0.0000 A (tolerance 0.002) 
+PASS  [R1 4zjiA] elements consistent with atom names
+        
+PASS  [R1 4zjiA] only C/N/O/S/H elements
+        {'O', 'S', 'N', 'H', 'C'}
+PASS  [R1 4zjiA] every residue has the expected hydrogen count
+        0 deviations: []
+PASS  [R1 4zjiA] X-H bond lengths (0.90-1.15 A; S-H 1.25-1.45 A)
+        0 of 2288 outside range
+PASS  [R1 4zjiA] net charge of titratable residues reported
+        Lys+Arg-Asp-Glu net -6; His tautomers as built
+PASS  [R2 4zjiA] PDBQT atoms = heavy + polar hydrogens
+        2739 vs 2245+494
+PASS  [R2 4zjiA] HD count equals polar-H count in the PDB
+        HD 494 vs polar H 494
+PASS  [R2 4zjiA] no non-polar hydrogens left (type H)
+        
+PASS  [R2 4zjiA] PDBQT coordinates equal PDB (max shift)
+        0.0000 A
+PASS  [R2 4zjiA] non-Pro backbone N typed N (donor), none typed NA
+        {'N': 273}
+PASS  [R2 4zjiA] Lys NZ typed N (donor)
+        {'N': 20}
+PASS  [R2 4zjiA] charges present and finite
+        
+PASS  [R3 4zjiA] box centre = centroid of crystal 4OQ heavy atoms
+        difference 0.001 A (centre (-31.938, 47.232, 14.324))
+WARN  [R3 4zjiA] all residues within 6 A of ligand fully inside the box
+        26 pocket residues; 1 partly outside (max 0.1 A): [(74, 'ARG')]
+PASS  [R4 4zjiA] no protein heavy atom <2.5 A from the crystal ligand
+        closest 2.61 A (GLU69OE1)
+PASS  [R4 4zjiA] no protein hydrogen <2.0 A from the crystal ligand
+        closest 2.51 A (LEU159HG)
+PASS  [R5 4zjiA] histidines within 6 A of the ligand (tautomer, review by eye)
+        His387:HIE
+PASS  [R6 4zjiA] PDBQT identical to the locally verified file
+        sha256 97327d596d57 matches the locally verified file
+PASS  [R1 4zjiD] only ATOM records (no ligand/glycerol/water/ion)
+        Counter()
+PASS  [R1 4zjiD] no alternate locations
+        
+PASS  [R1 4zjiD] heavy atoms identical to SWISS-MODEL input
+        2256 vs 2256 atoms, max shift 0.1376 A (tolerance 0.15) [declared: Gln413->Ala, CB re-placed]
+PASS  [R1 4zjiD] elements consistent with atom names
+        
+PASS  [R1 4zjiD] only C/N/O/S/H elements
+        {'O', 'S', 'N', 'H', 'C'}
+PASS  [R1 4zjiD] every residue has the expected hydrogen count
+        0 deviations: []
+PASS  [R1 4zjiD] X-H bond lengths (0.90-1.15 A; S-H 1.25-1.45 A)
+        0 of 2303 outside range
+PASS  [R1 4zjiD] net charge of titratable residues reported
+        Lys+Arg-Asp-Glu net -6; His tautomers as built
+PASS  [R2 4zjiD] PDBQT atoms = heavy + polar hydrogens
+        2751 vs 2256+495
+PASS  [R2 4zjiD] HD count equals polar-H count in the PDB
+        HD 495 vs polar H 495
+PASS  [R2 4zjiD] no non-polar hydrogens left (type H)
+        
+PASS  [R2 4zjiD] PDBQT coordinates equal PDB (max shift)
+        0.0000 A
+PASS  [R2 4zjiD] non-Pro backbone N typed N (donor), none typed NA
+        {'N': 275}
+PASS  [R2 4zjiD] Lys NZ typed N (donor)
+        {'N': 20}
+PASS  [R2 4zjiD] charges present and finite
+        
+PASS  [R3 4zjiD] box centre = centroid of crystal 4OQ heavy atoms
+        difference 0.001 A (centre (21.239, 9.624, 39.401))
+PASS  [R3 4zjiD] all residues within 6 A of ligand fully inside the box
+        25 pocket residues; 0 partly outside (max 0.0 A): []
+PASS  [R4 4zjiD] no protein heavy atom <2.5 A from the crystal ligand
+        closest 2.79 A (ALA166O)
+PASS  [R4 4zjiD] no protein hydrogen <2.0 A from the crystal ligand
+        closest 2.50 A (HIS141HD2)
+PASS  [R5 4zjiD] histidines within 6 A of the ligand (tautomer, review by eye)
+        His387:HIE
+PASS  [R6 4zjiD] PDBQT identical to the locally verified file
+        sha256 567659fd821c matches the locally verified file
+PASS  [R1 4zjjA] only ATOM records (no ligand/glycerol/water/ion)
+        Counter()
+PASS  [R1 4zjjA] no alternate locations
+        
+PASS  [R1 4zjjA] heavy atoms identical to SWISS-MODEL input
+        2280 vs 2280 atoms, max shift 0.0000 A (tolerance 0.002) 
+PASS  [R1 4zjjA] elements consistent with atom names
+        
+PASS  [R1 4zjjA] only C/N/O/S/H elements
+        {'O', 'S', 'N', 'H', 'C'}
+PASS  [R1 4zjjA] every residue has the expected hydrogen count
+        0 deviations: []
+PASS  [R1 4zjjA] X-H bond lengths (0.90-1.15 A; S-H 1.25-1.45 A)
+        0 of 2315 outside range
+PASS  [R1 4zjjA] net charge of titratable residues reported
+        Lys+Arg-Asp-Glu net -9; His tautomers as built
+PASS  [R2 4zjjA] PDBQT atoms = heavy + polar hydrogens
+        2779 vs 2280+499
+PASS  [R2 4zjjA] HD count equals polar-H count in the PDB
+        HD 499 vs polar H 499
+PASS  [R2 4zjjA] no non-polar hydrogens left (type H)
+        
+PASS  [R2 4zjjA] PDBQT coordinates equal PDB (max shift)
+        0.0000 A
+PASS  [R2 4zjjA] non-Pro backbone N typed N (donor), none typed NA
+        {'N': 277}
+PASS  [R2 4zjjA] Lys NZ typed N (donor)
+        {'N': 20}
+PASS  [R2 4zjjA] charges present and finite
+        
+PASS  [R3 4zjjA] box centre = centroid of crystal 4OR heavy atoms
+        difference 0.000 A (centre (12.89, 45.403, 43.635))
+WARN  [R3 4zjjA] all residues within 6 A of ligand fully inside the box
+        33 pocket residues; 2 partly outside (max 0.6 A): [(65, 'LEU'), (94, 'LEU')]
+PASS  [R4 4zjjA] no protein heavy atom <2.5 A from the crystal ligand
+        closest 3.12 A (GLU69OE1)
+PASS  [R4 4zjjA] no protein hydrogen <2.0 A from the crystal ligand
+        closest 2.32 A (MET55HE1)
+PASS  [R5 4zjjA] histidines within 6 A of the ligand (tautomer, review by eye)
+        His387:HIE
+PASS  [R6 4zjjA] PDBQT identical to the locally verified file
+        sha256 c0c1e50af78e matches the locally verified file
+
+PROTEIN CHECKS: 84 checks, 0 FAIL, 3 WARN -> CLEARED

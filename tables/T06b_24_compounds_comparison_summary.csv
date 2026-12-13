@@ -1,0 +1,4 @@
+comparison,ligand_preparation,purpose,n_pairs,mean,sd,sd_ddof1,mean_abs,max_abs,n_abs_gt_0_2,n_abs_gt_0_5
+(a) same-state re-dock (batch of 24) minus 11-Oct library score,identical protonation state and 3D input (held constant),batch / search reproducibility of the Uni-Dock score (Methods 2.3),96,-0.008,0.0766,0.077,0.037,0.442,3,0
+(b) V2-state re-dock minus same-state re-dock (both batch of 24),"protonation state changed (V2 rules 4/5), same batch composition and protocol",effect of the revised protonation state (Methods 2.6),96,-0.009,0.1635,0.1643,0.095,0.755,17,1
+(c) V2-state re-dock minus 11-Oct library score,protonation state changed AND different batch,combined change; NOT a pure reproducibility or pure protonation test,96,-0.017,0.1451,0.1459,0.085,0.695,14,1

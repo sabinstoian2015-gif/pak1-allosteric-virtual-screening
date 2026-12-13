@@ -1,0 +1,12 @@
+predictor,spearman_with_pIC50,exact_two_sided_p
+heavy atoms (size alone),0.99,0.006
+"consensus (V2, crystal-derived input; -rank)",0.12,0.839
+Pdock (crystal input; range mid),0.37,0.467
+Pcont (crystal input; range mid),0.03,0.978
+Pgeo (crystal input; range mid),-0.03,1.0
+"docking Z rank, independent conformers (-rank)",0.54,0.297
+"docking Z rank, independent, own receptors excluded (-rank)",0.54,0.297
+"docking Z rank, crystal input (-rank)",0.75,0.106
+"docking Z rank, crystal input, own receptors excluded (-rank)",-0.09,0.919
+"MM-GBSA S, all receptors",0.43,0.419
+"MM-GBSA S, own-series receptors excluded",0.71,0.136

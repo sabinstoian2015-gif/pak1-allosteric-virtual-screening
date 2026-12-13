@@ -1,0 +1,40 @@
+SENSITIVITY, DETERMINISM AND POSITIVE CONTROLS
+All dG in kcal/mol, GB unless stated. "main" = igb=2, stage-2 backbone restraint 5 kcal/mol/A^2.
+
+1. DETERMINISM: 100 complexes re-run from scratch (new topology, relaxation and scoring): max |difference| in dG_GB = 0.000000, mean 0.000000
+
+2. SENSITIVITY on the 200 complexes (50 per receptor, random, cohort A): each variant vs main
+   variant                        n   rho(all)  rho per receptor (4zloA 4zjiA 4zjiD 4zjjA)   mean shift  SD of shift  max|shift|  top-quartile overlap
+   GB-OBC2 igb=5 (relax+score)    200   0.968    0.93 0.97 0.94 0.96                   -2.55       2.30       11.62     42/50
+   stage-2 restraint 1 kcal/mol/A2 200   0.998    1.00 0.99 0.99 1.00                   -0.62       0.42        2.50     48/50
+   stage-2 restraint 10 kcal/mol/A2 200   0.999    1.00 1.00 1.00 1.00                    0.30       0.19        1.13     49/50
+
+3. GB vs PB (MMPBSA.py internal solver, indi=1, exdi=80, istrng=150 mM, inp=2 cavity+dispersion) on the same relaxed structures, n=200
+   Spearman rho 0.224; mean dG_GB -34.3, mean dG_PB 22.7; PB range -10.1 .. 64.0
+   4zloA: rho 0.093 (n=50)
+   4zjiA: rho 0.292 (n=50)
+   4zjiD: rho 0.431 (n=50)
+   4zjjA: rho 0.266 (n=50)
+   PB delta EPB      mean    55.8 SD  30.9
+   PB delta ENPOLAR  mean   -33.1 SD   4.2
+   PB delta EDISPER  mean    57.9 SD   7.5
+   PB delta VDWAALS  mean   -49.2 SD   7.0
+   PB delta EEL      mean    -8.7 SD  31.2
+   GB delta EGB      mean    29.6 SD  30.0
+   GB delta ESURF    mean    -6.1 SD   0.8
+
+4. POSITIVE CONTROLS: the six Novartis binders (Karpov 2015; PAK1 IC50 on dephosphorylated enzyme), V2 protonation, Job-4 docking poses, identical pipeline. 24 of 24 complexes passed all gates.
+   ligand   charge  IC50 nM   dG_GB 4zloA 4zjiA 4zjiD 4zjjA    mean     dG_PB mean
+   NVS_c1   +1    12000.0    -45.0  -31.8  -57.5  -43.1     -44.4       3.0
+   NVS_c5   +1      900.0    -32.4  -58.8  -23.7  -50.3     -41.3       9.9
+   NVS_c11  +1      323.0    -31.1  -62.1  -49.0  -53.4     -48.9      23.7
+   NVS_c13  +0      190.0    -38.4  -49.9  -52.8  -62.3     -50.9      13.0
+   NVS_c2   +0       18.0    -35.6  -51.2  -52.6  -61.4     -50.2      11.7
+   NVS_c3   +0        5.2    -35.0  -51.2  -51.9  -60.8     -49.7      12.3
+   Spearman rho between pIC50 and -dG_GB (n=6; |rho| must exceed 0.89 for p<0.05, so none of these is significant):
+     4zloA  -0.14
+     4zjiA  +0.14
+     4zjiD  -0.09
+     4zjjA  +0.77
+     mean   +0.71
+   neutral ligands only (c13 190 nM, c2 18 nM, c3 5.2 nM): mean dG_GB NVS_c13 -50.9, NVS_c2 -50.2, NVS_c3 -49.7 -> the order of dG is NOT the same as the order of potency

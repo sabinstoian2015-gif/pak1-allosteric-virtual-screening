@@ -1,0 +1,21 @@
+quantity,value,note
+library compounds compared,300,150 highest-scoring in 4ZJI-D (Job 4) + 150 random
+"sanity: Gln413Ala re-dock vs Job-4 recorded top score, mean |diff| (kcal/mol)",0.0791,n = 300; max 1.628; identical to 5e-4: 1
+"sanity: repaired re-dock vs Job-4 top pose RMSD, median (A)",0.079,max 10.17; pose RMSD > 1 A: 35
+"top score, Gln413 kept minus Gln413Ala: mean (kcal/mol)",0.597,positive = worse with the side chain present
+  median,0.395,
+  SD,0.849,
+  minimum / maximum,-1.22 / 3.80,
+  compounds with |difference| > 0.5 kcal/mol,151,of 300
+  compounds with |difference| > 1.0 kcal/mol,88,
+  scored better (more negative) without the truncation,80,difference < -0.05
+  scored worse without the truncation,205,difference > 0.05
+  group random150: mean difference / mean |difference|,+0.190 / 0.425,n = 150
+  group top150: mean difference / mean |difference|,+1.004 / 1.091,n = 150
+"Spearman rho of the scores, Gln413Ala vs Gln413 kept",0.608,300 compounds
+top-50 overlap of the 300 (by top Vina score),20,
+top-100 overlap of the 300 (by top Vina score),56,
+top-150 overlap of the 300 (by top Vina score),110,
+"top-pose RMSD between the two receptor versions, median (A)",3.44,"identical ligand input; heavy atoms; coordinate RMSD, same frame"
+  compounds with RMSD > 2 A,187 of 300 (62%),
+  compounds with RMSD > 5 A,122,

@@ -1,0 +1,172 @@
+Uni-Dock v1.1.0
+
+If you used Uni-Dock in your work, please cite:               
+ 
+Yu, Y., Cai, C., Wang, J., Bo, Z., Zhu, Z., & Zheng, H. (2023). 
+Uni-Dock: GPU-Accelerated Docking Enables Ultralarge Virtual Screening. 
+Journal of Chemical Theory and Computation.                    
+https://doi.org/10.1021/acs.jctc.2c01145                       
+
+Tang, S., Chen, R., Lin, M., Lin, Q., Zhu, Y., Ding, J., ... & Wu, J. (2022). 
+Accelerating autodock vina with gpus. Molecules, 27(9), 3041. 
+DOI 10.3390/molecules27093041                                 
+
+J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  
+AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      
+Field, and Python Bindings, J. Chem. Inf. Model. (2021)       
+DOI 10.1021/acs.jcim.1c00203                                  
+
+O. Trott, A. J. Olson,                                        
+AutoDock Vina: improving the speed and accuracy of docking    
+with a new scoring function, efficient optimization and        
+multithreading, J. Comp. Chem. (2010)                         
+DOI 10.1002/jcc.21334                                         
+
+Please refer to https://github.com/dptech-corp/Uni-Dock/ for  
+bug reporting, license agreements, and more information.      
+
+Scoring function : vina
+Rigid receptor: /root/molgpka/receptors/4zjjA_receptor_H.pdbqt
+Grid center: X 12.89 Y 45.403 Z 43.635
+Grid size  : X 25 Y 25 Z 25
+Grid space : 0.375
+Exhaustiveness: 32
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Total ligands: 10
+Set GPU device id to 0
+Available Memory = 11798MiB   Total Memory = 11911MiB
+all_ligands.size():10
+max_num_atoms34
+max_num_torsions:3
+max_num_rigids:2
+max_num_lig_pairs:244
+Small Group:
+Max num_atoms: 34 Max num_torsions: 3 Max num_rigids: 2 Max num_lig_pairs: 244
+Group size: 2
+Medium Group:
+Max num_atoms: 34 Max num_torsions: 3 Max num_rigids: 2 Max num_lig_pairs: 244
+Group size: 2
+Large Group:
+Max num_atoms: 34 Max num_torsions: 3 Max num_rigids: 2 Max num_lig_pairs: 244
+Group size: 2
+Extra Large Group:
+Max num_atoms: 34 Max num_torsions: 3 Max num_rigids: 2 Max num_lig_pairs: 244
+Group size: 4
+Small
+Max num_atoms: 34 Max num_torsions: 3 Max num_rigids: 2 Max num_lig_pairs: 244
+Group size: 2
+Small Batch 1 size: 2
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.
+Performing docking (random seed: 42) ... Time spend on GPU is 42176.359375 ms
+Kernel running time: 42360
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1        -10.9          0          0
+   2       -8.249      4.164      8.036
+   3       -4.356      12.85      14.54
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -11.51          0          0
+   2       -7.368      4.092      8.404
+poses saveing time: 19
+Batch 1 running time: 43337ms
+Medium
+Max num_atoms: 34 Max num_torsions: 3 Max num_rigids: 2 Max num_lig_pairs: 244
+Group size: 2
+Medium Batch 1 size: 2
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.
+Performing docking (random seed: 42) ... Time spend on GPU is 40335.617188 ms
+Kernel running time: 40591
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -8.723          0          0
+   2       -8.431      3.078      4.564
+   3       -7.069      3.297      7.469
+   4       -4.697      13.19      16.16
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -10.72          0          0
+   2       -7.626      4.121      8.214
+poses saveing time: 27
+Batch 1 running time: 41505ms
+Large
+Max num_atoms: 34 Max num_torsions: 3 Max num_rigids: 2 Max num_lig_pairs: 244
+Group size: 2
+Large Batch 1 size: 2
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.
+Performing docking (random seed: 42) ... Time spend on GPU is 45658.867188 ms
+Kernel running time: 45896
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -10.62          0          0
+   2       -7.698      4.123       8.35
+   3       -4.693      12.65      14.09
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -8.785          0          0
+   2       -7.636       3.56      7.326
+   3       -7.229      3.149      4.628
+   4       -5.694       8.25       12.1
+   5       -4.911      11.69      13.53
+   6       -2.955      11.56      14.35
+poses saveing time: 39
+Batch 1 running time: 46828ms
+Extra Large
+Max num_atoms: 34 Max num_torsions: 3 Max num_rigids: 2 Max num_lig_pairs: 244
+Group size: 4
+Extra Large Batch 1 size: 4
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.
+Performing docking (random seed: 42) ... Time spend on GPU is 57208.160156 ms
+Kernel running time: 57600
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -11.49          0          0
+   2       -6.967      4.105      8.325
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -8.937          0          0
+   2       -8.403      3.312      4.798
+   3       -8.393      3.359      4.915
+   4       -6.813      5.726      11.12
+   5       -6.479      3.712      7.809
+   6       -3.733      11.04      13.22
+   7        87.75      10.62      12.81
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -9.162          0          0
+   2       -7.635      3.212      7.197
+   3       -5.057      8.404      12.05
+   4         -3.8       11.1      13.04
+   5        65.85      11.59      14.44
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -10.05          0          0
+   2       -7.494      3.532      7.234
+   3       -6.129      7.654       10.7
+   4       -4.866      11.85      14.21
+   5       -4.249      12.96      16.13
+poses saveing time: 73
+Batch 1 running time: 58648ms

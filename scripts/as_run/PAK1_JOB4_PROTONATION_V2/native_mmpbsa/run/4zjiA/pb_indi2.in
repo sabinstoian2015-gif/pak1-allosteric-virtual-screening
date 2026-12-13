@@ -1,0 +1,6 @@
+&general
+ startframe=1, endframe=1, interval=1, verbose=2, keep_files=0,
+/
+&pb
+ istrng=150, indi=2.0, exdi=80.0, fillratio=4.0, radiopt=0,
+/

@@ -1,0 +1,5 @@
+restrained minimisation, implicit solvent (OBC2)
+&cntrl
+ imin=1, maxcyc=2000, ncyc=500, drms=0.05, ntb=0, igb=5, saltcon=0.150, cut=999.0, ntpr=250, ntwr=1000,
+ ntr=1, restraint_wt=10.0, restraintmask='!:LIG & !@H=',
+/

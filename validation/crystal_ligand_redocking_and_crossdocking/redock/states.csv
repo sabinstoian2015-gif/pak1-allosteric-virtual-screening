@@ -1,0 +1,4 @@
+ligand_id,parent_smiles,final_smiles,net_charge,n_ionized,n_borderline,sites_json,roundtrip_ok,status,overrides_json,vetoes_json
+NVS1_4PV,CN1CCN(C2=Nc3cc(F)ccc3Nc3ccc(F)cc32)CC1,CN1CCN(C2=[NH+]c3cc(F)ccc3Nc3ccc(F)cc32)CC1,1,1,2,"[[1, ""N"", ""B"", 7.39], [6, ""N"", ""B"", 7.75], [14, ""N"", ""A"", 13.26]]",True,OK,[],[]
+NVS11_4OQ,CCN1c2ccc(F)cc2N=C(N2CCN(C)CC2)c2cc(Cl)ccc21,CCN1c2ccc(F)cc2[NH+]=C(N2CCN(C)CC2)c2cc(Cl)ccc21,1,1,2,"[[2, ""N"", ""B"", 6.09], [10, ""N"", ""B"", 7.69], [15, ""N"", ""B"", 7.39]]",True,OK,[],[]
+NVS2_4OR,CCN1c2ccc(F)cc2N=C(N[C@H]2CCN(C(=O)NC(C)(C)C)C2)c2cc(Cl)ccc21,CCN1c2ccc(F)cc2N=C(N[C@H]2CCN(C(=O)NC(C)(C)C)C2)c2cc(Cl)ccc21,0,0,0,"[[2, ""N"", ""B"", 5.02], [10, ""N"", ""B"", 5.38], [19, ""N"", ""A"", 14.03]]",True,OK,[],[]

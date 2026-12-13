@@ -1,0 +1,251 @@
+{
+ "4zloA": {
+  "pdb": "4ZLO",
+  "chain": "A",
+  "ligand": "4PV",
+  "n_protein_atoms": 2084,
+  "n_ligand_atoms": 24,
+  "center": [
+   42.569,
+   4.944,
+   -16.727
+  ],
+  "residues": 277,
+  "gaps": [
+   [
+    278,
+    281
+   ],
+   [
+    302,
+    308
+   ],
+   [
+    409,
+    419
+   ],
+   [
+    422,
+    424
+   ]
+  ],
+  "near_pocket_truncated": [
+   "LEU311 (-4 atoms)",
+   "ASN314 (-1 atoms)",
+   "ILE316 (-4 atoms)",
+   "LEU317 (-5 atoms)",
+   "ARG320 (-7 atoms)",
+   "GLU321 (-4 atoms)",
+   "LYS323 (-1 atoms)",
+   "ASN324 (-4 atoms)",
+   "ASN326 (-6 atoms)",
+   "TYR330 (-8 atoms)",
+   "MET344 (-4 atoms)",
+   "ALA376 (-1 atoms)",
+   "LEU377 (-7 atoms)",
+   "PHE379 (-1 atoms)",
+   "HIS381 (-9 atoms)",
+   "SER382 (-2 atoms)",
+   "GLN384 (-4 atoms)",
+   "ILE386 (-4 atoms)",
+   "ARG388 (-10 atoms)",
+   "ASP389 (-6 atoms)",
+   "ILE390 (-6 atoms)",
+   "ASN394 (-1 atoms)",
+   "ILE395 (-7 atoms)",
+   "LYS404 (-5 atoms)",
+   "PHE408 (-5 atoms)"
+  ],
+  "tpo_atoms": 11,
+  "tpo_min_dist_to_ligand": 23.4
+ },
+ "4zjiA": {
+  "pdb": "4ZJI",
+  "chain": "B",
+  "ligand": "4OQ",
+  "n_protein_atoms": 2081,
+  "n_ligand_atoms": 26,
+  "center": [
+   -31.938,
+   47.232,
+   14.324
+  ],
+  "residues": 276,
+  "gaps": [
+   [
+    304,
+    310
+   ],
+   [
+    416,
+    423
+   ]
+  ],
+  "near_pocket_truncated": [
+   "LYS299 (-4 atoms)",
+   "MET301 (-5 atoms)",
+   "LEU311 (-6 atoms)",
+   "ILE312 (-1 atoms)",
+   "ASN314 (-5 atoms)",
+   "ILE316 (-1 atoms)",
+   "LEU317 (-5 atoms)",
+   "ARG320 (-7 atoms)",
+   "GLU321 (-4 atoms)",
+   "ASN324 (-4 atoms)",
+   "ASN326 (-6 atoms)",
+   "TYR330 (-3 atoms)",
+   "LEU331 (-6 atoms)",
+   "LEU340 (-7 atoms)",
+   "VAL342 (-1 atoms)",
+   "VAL343 (-3 atoms)",
+   "GLU345 (-5 atoms)",
+   "ALA376 (-1 atoms)",
+   "LEU377 (-7 atoms)",
+   "PHE379 (-1 atoms)",
+   "HIS381 (-8 atoms)",
+   "SER382 (-1 atoms)",
+   "GLN384 (-5 atoms)",
+   "ILE386 (-4 atoms)",
+   "ASP389 (-6 atoms)",
+   "ILE390 (-6 atoms)",
+   "ASN394 (-1 atoms)",
+   "ILE395 (-7 atoms)",
+   "LYS404 (-5 atoms)",
+   "PHE408 (-6 atoms)",
+   "PHE410 (-4 atoms)",
+   "CYS411 (-2 atoms)",
+   "GLN413 (-1 atoms)",
+   "THR415 (-6 atoms)"
+  ],
+  "tpo_atoms": 0,
+  "tpo_min_dist_to_ligand": null
+ },
+ "4zjiD": {
+  "pdb": "4ZJI",
+  "chain": "D",
+  "ligand": "4OQ",
+  "n_protein_atoms": 2085,
+  "n_ligand_atoms": 26,
+  "center": [
+   21.239,
+   9.624,
+   39.401
+  ],
+  "residues": 280,
+  "gaps": [
+   [
+    302,
+    308
+   ],
+   [
+    410,
+    412
+   ],
+   [
+    415,
+    419
+   ]
+  ],
+  "near_pocket_truncated": [
+   "LYS299 (-5 atoms)",
+   "LEU311 (-3 atoms)",
+   "ASN314 (-2 atoms)",
+   "ILE316 (-4 atoms)",
+   "LEU317 (-5 atoms)",
+   "ARG320 (-7 atoms)",
+   "GLU321 (-4 atoms)",
+   "LYS323 (-1 atoms)",
+   "ASN324 (-4 atoms)",
+   "ASN326 (-6 atoms)",
+   "TYR330 (-3 atoms)",
+   "LEU331 (-7 atoms)",
+   "VAL342 (-1 atoms)",
+   "VAL343 (-4 atoms)",
+   "MET344 (-1 atoms)",
+   "GLU345 (-6 atoms)",
+   "ALA376 (-1 atoms)",
+   "LEU377 (-7 atoms)",
+   "PHE379 (-1 atoms)",
+   "HIS381 (-9 atoms)",
+   "SER382 (-1 atoms)",
+   "GLN384 (-5 atoms)",
+   "ILE386 (-4 atoms)",
+   "ASP389 (-5 atoms)",
+   "ILE390 (-6 atoms)",
+   "ASN394 (-1 atoms)",
+   "ILE395 (-7 atoms)",
+   "LYS404 (-5 atoms)",
+   "PHE408 (-7 atoms)",
+   "PHE410 (-10 atoms)",
+   "GLN413 (-4 atoms)",
+   "ILE414 (-3 atoms)"
+  ],
+  "tpo_atoms": 0,
+  "tpo_min_dist_to_ligand": null
+ },
+ "4zjjA": {
+  "pdb": "4ZJJ",
+  "chain": "A",
+  "ligand": "4OR",
+  "n_protein_atoms": 2120,
+  "n_ligand_atoms": 32,
+  "center": [
+   12.89,
+   45.403,
+   43.635
+  ],
+  "residues": 280,
+  "gaps": [
+   [
+    304,
+    309
+   ],
+   [
+    415,
+    423
+   ]
+  ],
+  "near_pocket_truncated": [
+   "LEU257 (-7 atoms)",
+   "SER281 (-5 atoms)",
+   "ALA297 (-4 atoms)",
+   "LYS299 (-3 atoms)",
+   "LYS309 (-8 atoms)",
+   "LEU311 (-3 atoms)",
+   "ILE313 (-4 atoms)",
+   "ASN314 (-4 atoms)",
+   "LEU317 (-5 atoms)",
+   "ARG320 (-7 atoms)",
+   "GLU321 (-5 atoms)",
+   "ASN324 (-4 atoms)",
+   "ASN326 (-6 atoms)",
+   "TYR330 (-1 atoms)",
+   "LEU331 (-6 atoms)",
+   "ASP332 (-7 atoms)",
+   "SER333 (-3 atoms)",
+   "LEU340 (-1 atoms)",
+   "TRP341 (-11 atoms)",
+   "VAL343 (-3 atoms)",
+   "GLU345 (-7 atoms)",
+   "ALA376 (-1 atoms)",
+   "LEU377 (-7 atoms)",
+   "PHE379 (-1 atoms)",
+   "HIS381 (-9 atoms)",
+   "SER382 (-1 atoms)",
+   "GLN384 (-5 atoms)",
+   "ILE386 (-4 atoms)",
+   "ASP389 (-6 atoms)",
+   "ILE390 (-6 atoms)",
+   "ASN394 (-1 atoms)",
+   "ILE395 (-7 atoms)",
+   "LYS404 (-5 atoms)",
+   "PHE408 (-7 atoms)",
+   "PHE410 (-4 atoms)",
+   "CYS411 (-2 atoms)",
+   "GLN413 (-2 atoms)",
+   "THR415 (-6 atoms)"
+  ],
+  "tpo_atoms": 0,
+  "tpo_min_dist_to_ligand": null
+ }
+}

@@ -1,0 +1,6 @@
+,compounds_in_Tier1,compounds_in_scored_set_1000,compounds_in_final_top200,complexes_in_correction_fit,share_of_scored_set_reaching_top200_pct,median_minus_dG_kcal_per_mol_(pooled_4_receptors),within_class_percentile_step_(1/n_scored_compounds),median_heavy_atoms_[IQR]_scored_set,median_logP_[IQR]_scored_set,compounds_without_defined_score_(<2_in-pocket_receptors)
+other (-3),1,0,0,0,,,,,,0
+anionic (-1),148,32,6,116,18.8,27.3,0.031,23.0 [21.0-28.0],3.5 [2.4-4.3],0
+neutral (0),4790,955,191,3437,20.0,34.4,0.001,27.0 [24.0-30.0],3.9 [3.2-4.7],15
+cationic (+1),71,13,3,38,23.1,36.9,0.077,28.0 [23.0-34.0],1.9 [1.3-3.9],2
+other (+2),1,0,0,0,,,,,,0

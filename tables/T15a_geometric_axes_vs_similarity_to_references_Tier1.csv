@@ -1,0 +1,9 @@
+variable,spearman_with_max_similarity_to_six_references,p_value_6,spearman_with_max_similarity_to_three_crystallised_references,partial_spearman_6_controlling_for_heavy_atoms,n
+P_geo (mean of the four percentiles),-0.142,3.9e-24,-0.151,-0.058,5011
+P_contact,-0.012,0.41,-0.024,-0.079,5011
+P_dock,-0.015,0.3,0.01,-0.014,5011
+geometry 1: conserved-residue contacts (geo_mean_cons5),-0.017,0.23,-0.039,-0.033,5011
+geometry 2: receptors with a pose in the crystal pocket (geo_in_pocket_nrec),-0.178,3.9e-37,-0.177,-0.053,5011
+geometry 3: Glu315 anchor receptors (geo_anchor_nrec),0.025,0.079,0.029,-0.008,5011
+geometry 4: cross-receptor pose agreement (pose_agree_2A),-0.157,5.5e-29,-0.158,-0.043,5011
+heavy atoms,0.287,1.4e-95,0.27,,5011

@@ -1,0 +1,122 @@
+Uni-Dock v1.1.0
+
+If you used Uni-Dock in your work, please cite:               
+ 
+Yu, Y., Cai, C., Wang, J., Bo, Z., Zhu, Z., & Zheng, H. (2023). 
+Uni-Dock: GPU-Accelerated Docking Enables Ultralarge Virtual Screening. 
+Journal of Chemical Theory and Computation.                    
+https://doi.org/10.1021/acs.jctc.2c01145                       
+
+Tang, S., Chen, R., Lin, M., Lin, Q., Zhu, Y., Ding, J., ... & Wu, J. (2022). 
+Accelerating autodock vina with gpus. Molecules, 27(9), 3041. 
+DOI 10.3390/molecules27093041                                 
+
+J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  
+AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      
+Field, and Python Bindings, J. Chem. Inf. Model. (2021)       
+DOI 10.1021/acs.jcim.1c00203                                  
+
+O. Trott, A. J. Olson,                                        
+AutoDock Vina: improving the speed and accuracy of docking    
+with a new scoring function, efficient optimization and        
+multithreading, J. Comp. Chem. (2010)                         
+DOI 10.1002/jcc.21334                                         
+
+Please refer to https://github.com/dptech-corp/Uni-Dock/ for  
+bug reporting, license agreements, and more information.      
+
+Scoring function : vina
+Rigid receptor: /root/molgpka/receptors/4zjiA_receptor_H.pdbqt
+Grid center: X -31.938 Y 47.232 Z 14.324
+Grid size  : X 25 Y 25 Z 25
+Grid space : 0.375
+Exhaustiveness: 32
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Total ligands: 4
+Set GPU device id to 0
+Available Memory = 11798MiB   Total Memory = 11911MiB
+all_ligands.size():4
+max_num_atoms27
+max_num_torsions:1
+max_num_rigids:1
+max_num_lig_pairs:21
+Small Group:
+Max num_atoms: 27 Max num_torsions: 1 Max num_rigids: 1 Max num_lig_pairs: 21
+Group size: 1
+Medium Group:
+Max num_atoms: 27 Max num_torsions: 1 Max num_rigids: 1 Max num_lig_pairs: 21
+Group size: 1
+Large Group:
+Max num_atoms: 27 Max num_torsions: 1 Max num_rigids: 1 Max num_lig_pairs: 21
+Group size: 1
+Extra Large Group:
+Max num_atoms: 27 Max num_torsions: 1 Max num_rigids: 1 Max num_lig_pairs: 21
+Group size: 1
+Small
+Max num_atoms: 27 Max num_torsions: 1 Max num_rigids: 1 Max num_lig_pairs: 21
+Group size: 1
+Small Batch 1 size: 1
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.
+Performing docking (random seed: 42) ... Time spend on GPU is 12132.495117 ms
+Kernel running time: 12326
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1        -10.8          0          0
+   2       -7.381      8.042      10.79
+   3       -7.192      6.698      11.18
+   4       -5.223      12.46      14.49
+poses saveing time: 8
+Batch 1 running time: 12958ms
+Medium
+Max num_atoms: 27 Max num_torsions: 1 Max num_rigids: 1 Max num_lig_pairs: 21
+Group size: 1
+Medium Batch 1 size: 1
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.
+Performing docking (random seed: 42) ... Time spend on GPU is 9103.417969 ms
+Kernel running time: 9347
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -9.294          0          0
+   2       -7.704      6.271      11.04
+   3       -7.592      3.166      5.615
+poses saveing time: 17
+Batch 1 running time: 9931ms
+Large
+Max num_atoms: 27 Max num_torsions: 1 Max num_rigids: 1 Max num_lig_pairs: 21
+Group size: 1
+Large Batch 1 size: 1
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.
+Performing docking (random seed: 42) ... Time spend on GPU is 9783.198242 ms
+Kernel running time: 10022
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -7.878          0          0
+   2       -7.663      7.797      10.63
+   3       -7.515      6.996      11.08
+poses saveing time: 11
+Batch 1 running time: 10600ms
+Extra Large
+Max num_atoms: 27 Max num_torsions: 1 Max num_rigids: 1 Max num_lig_pairs: 21
+Group size: 1
+Extra Large Batch 1 size: 1
+WARNING: At low exhaustiveness, it may be impossible to utilize all CPUs.
+Performing docking (random seed: 42) ... Time spend on GPU is 13338.776367 ms
+Kernel running time: 13726
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -9.285          0          0
+   2       -7.687      6.261      11.03
+   3       -4.943      13.34       15.1
+poses saveing time: 15
+Batch 1 running time: 14305ms

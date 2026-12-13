@@ -1,0 +1,6 @@
+ranking,positions,AUC_approx,one_sided_p_vs_random
+"docking Z, independent conformers","[896, 3130, 99, 173, 748, 2076]",0.83,0.0016
+"docking Z, independent, own receptors excluded","[739, 2411, 87, 150, 628, 1397]",0.87,0.0003
+"docking Z, crystal-derived input","[8, 378, 2, 1, 1, 184]",0.99,0.0
+"docking Z, crystal-derived, own receptors excluded","[4, 2943, 3003, 1611, 1272, 2574]",0.73,0.0258
+"V2 consensus (3 axes), crystal-derived input","[1, 644, 132, 3, 3, 854]",0.95,0.0

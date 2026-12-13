@@ -1,0 +1,25 @@
+population,quantity,value
+"library (6,996)",n_compounds,6996
+"library (6,996)",n_acyclic,1
+"library (6,996)",n_scaffolds,4276
+"library (6,996)",n_singleton_scaffolds,3386
+"library (6,996)",n_multi,890
+"library (6,996)",largest,67
+"library (6,996)",second,67
+"library (6,996)",compounds_in_multi,3609
+"Tier 1 (5,011)",n_compounds,5011
+"Tier 1 (5,011)",n_acyclic,1
+"Tier 1 (5,011)",n_scaffolds,3116
+"Tier 1 (5,011)",n_singleton_scaffolds,2495
+"Tier 1 (5,011)",n_multi,621
+"Tier 1 (5,011)",largest,67
+"Tier 1 (5,011)",second,55
+"Tier 1 (5,011)",compounds_in_multi,2515
+final top 200,n_compounds,200
+final top 200,n_acyclic,0
+final top 200,n_scaffolds,171
+final top 200,n_singleton_scaffolds,158
+final top 200,n_multi,13
+final top 200,largest,8
+final top 200,second,7
+final top 200,compounds_in_multi,42

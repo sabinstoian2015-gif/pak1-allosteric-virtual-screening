@@ -1,0 +1,104 @@
+FIGURE 1 - CONTENT SPECIFICATION  (what each box states)
+
+PURPOSE
+Flow diagram of the pipeline with the compound numbers, the tiers, the 1,000-compound MM-GBSA subset, the 24 re-docked compounds, the six reference
+inhibitors and the final 200, and for each group: is it used to fit a model, and is it eligible for selection.
+Nothing below is a drawing; it is the text and the logic of the drawing. All numbers were recomputed from the data (checks/Figure1_number_checks.csv,
+37 rows, all PASS) or are the numbers printed in the manuscript.
+
+SIZE AND STYLE
+- One figure, flowing top to bottom, up to the text width of the journal template (about 18 cm / 7.2 in). Vector (PDF/SVG) or 300 dpi.
+- No title inside the figure: the caption carries it. Smallest printed text about 6.5 pt or larger.
+- Subscripts: P_dock, P_contact, P_geo, P_gbsa, P_cons,1, P_cons,2 (italic P, upright subscript); IC50 with a subscript 50.
+
+FRAME COLOURS
+The figure caption says: "Frame color: dark, the whole library; teal, eligible for selection; amber, docked or
+scored but not eligible; dashed gray, excluded." Colours used (all pass 3:1 contrast on white):
+   dark slate  #323F4B   whole library                      -> boxes 1, 2
+   teal        #0B7285   eligible for selection             -> boxes 3, 6, 8, 10
+   amber       #B45F06   docked or scored, not eligible     -> boxes 4, 7, 9 and the dashed arrows
+   dashed gray #616E7C   excluded                           -> box 5 (dashed frame)
+Every box ends with two bold status lines: "Model fitting: ..." and "Eligible for selection: ...".
+
+THE TEN BOXES, IN READING ORDER (text exactly as verified)
+
+[1] dark   Screening library: 6,996 compounds
+    5,000-compound diversity set + 2,000-compound cysteine-protease-focused set, merged, duplicates removed
+    Model fitting: yes - all 6,996 (docking Z-scores; size and logP regression of the docking score)
+    Eligible for selection: Tier 1 only (below)
+
+[2] dark   Ensemble docking: 27,984 dockings (6,996 compounds x 4 receptors)
+    4ZLO-A, 4ZJI-B, 4ZJI-D (Gln413 modeled as Ala), 4ZJJ-A; Uni-Dock 1.1.0 (Vina scoring), exhaustiveness 16, seed 42, 25 A box;
+    highest-ranked pose and score kept per compound and receptor
+    Output: one pose and one score per compound and receptor
+    (arrow from box 1 to box 2; then three arrows from box 2 to the three tier boxes, placed side by side)
+
+[3] teal   Tier 1: 5,011 (71.6%)
+    MW <= 500 Da, no high-risk alert, no unresolved protonation warning; percentile reference of P_dock, P_contact and P_geo
+    Model fitting: yes - docking fit only
+    Eligible for selection: yes
+
+[4] amber  Tier 2: 635 (9.1%)
+    borderline protonation assignment; docked, not ranked; 20 of them re-docked (box 7)
+    Model fitting: yes - docking fit only
+    Eligible for selection: no
+
+[5] gray, DASHED frame   Tier 3: 1,350 (19.3%)
+    high-risk alert, MW > 500 Da or implausible formal charge; excluded from prioritization; 4 of them re-docked (box 7)
+    Model fitting: yes - docking fit only
+    Eligible for selection: no (excluded)
+
+[6] teal   Stage 1: three-axis consensus (Tier 1)
+    P_cons,1 = min(P_dock, P_contact, P_geo);
+    5,011 ranked; the best 1,000 pass to MM-GBSA
+    Model fitting: no new model (percentiles within Tier 1)
+    (arrow from box 3 down to box 6)
+
+[7] amber  24 re-docked compounds (20 Tier 2, 4 Tier 3)
+    revised protonation state; 96 complexes scored with the same correction, placed against the percentile distribution of the 983 main-cohort scores;
+    if they had been eligible, 5 would reach the top 200 on the three-axis score and 3 on the four-axis score
+    Model fitting: no (outside the MM-GBSA fit)
+    Eligible for selection: no (never ranked)
+    (DASHED amber arrows from box 4 and from box 5 into box 7)
+
+[8] teal   MM-GBSA rescoring: best 1,000 Tier-1 compounds
+    4,000 complexes (GB-OBC1, one minimized structure each); 3,591 in-pocket complexes fit the per-receptor correction; 983 compounds have a score
+    (>= 2 in-pocket receptors), the other 17 get the lowest percentile; percentiles are taken within each net-charge class
+    Model fitting: yes (correction, charge-class percentiles)
+    Eligible for selection: yes
+    (arrow from box 6 down to box 8; DASHED amber arrow from box 7 to box 8 meaning "scored with the same correction, cannot be selected")
+
+[9] amber  6 reference inhibitors (dibenzodiazepines)
+    24 complexes scored with the same correction;
+    energies compared with reported IC50 values (n = 6)
+    Model fitting: no (outside the MM-GBSA fit)
+    Eligible for selection: no (never ranked)
+    (DASHED amber arrow from box 9 into box 8, i.e. pointing at box 8)
+
+[10] teal  Final four-axis score and the 200 prioritized candidates
+    P_cons,2 = min(P_dock, P_contact, P_geo, P_gbsa);  P_gbsa = C + (1 - C) x within-class percentile,  C = 0.5031
+    selected only from the 1,000 MM-GBSA-scored Tier-1 compounds (the re-docked 24 and the references cannot enter)
+    171 Bemis-Murcko frameworks (158 with a single compound);  131 CLEAN and 69 CAUTION annotations, 38 of the CAUTION set aggregation-flagged
+    An unvalidated prioritization procedure
+    Eligible for selection: yes - these are the selected compounds
+    (arrow from box 8 down to box 10)
+
+OPTIONAL TWO-LINE LEGEND UNDER THE FIGURE (small gray text)
+    Percentile references: Tier 1 for the three first-stage axes; the 983 compounds with a defined MM-GBSA score, within each net-charge class, for P_gbsa.
+    Dashed arrows: groups that are re-docked or scored but cannot be selected.
+
+LAYOUT
+Row 1: box 1. Row 2: box 2. Row 3: boxes 3, 4, 5 side by side. Row 4: box 6 (under box 3) and box 7 (under boxes 4-5). Row 5: box 8 (under box 6)
+and box 9 (to its right, under box 7). Row 6: box 10 (full width). Solid arrows 1>2, 2>3/4/5, 3>6, 6>8, 8>10; dashed amber arrows 4>7, 5>7, 7>8, 9>8.
+
+WHERE EACH NUMBER COMES FROM
+ 6,996 library ............................ Section 2.1;   27,984 = 6,996 x 4 ... Section 3.2 and arithmetic
+ 5,011 / 635 / 1,350 and 71.6 / 9.1 / 19.3 % ... Section 3.1 (and Section 2.1 after the revision) and Supplementary Table S10 (tier definitions and counts)
+ 24 = 20 Tier 2 + 4 Tier 3; 96 = 24 x 4 ..... Supplementary Table S6 (the 24 re-docked compounds)
+ "5 and 3 would reach the top 200" ........ Supplementary Table S6, column "position if eligible" (three-axis and four-axis score)
+ 1,000 / 4,000 = 1,000 x 4 complexes ....... Sections 2.6 and 3.4
+ 3,591 in-pocket complexes (fit) .......... Sections 2.6 and 3.4, caption of the MM-GBSA correction figure (n = 3,591)
+ 983 scored, 17 lowest percentile .......... Section 3.4
+ 24 reference complexes = 6 x 4 ............ Section 2.6 (4,120 complexes in total = 4,096 + 24)
+ C = 0.5031 ................................ Sections 2.6 and 3.4 (lowest first-stage consensus score in the scored set; P_gbsa ranges from 0.5031 to 1.000)
+ 171 frameworks, 158 single, 131 CLEAN, 69 CAUTION, 38 aggregation-flagged ... Section 3.5 of the manuscript

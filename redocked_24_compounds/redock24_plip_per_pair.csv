@@ -1,0 +1,193 @@
+set,ligand_id,receptor,n_key_residues,key_residues,glu315_interaction_types,n_interactions
+base,A0061211,4zloA,1,315,hydrogen_bond,10
+base,A0061211,4zjiA,2,299 315,hydrophobic_interaction,7
+base,A0061211,4zjiD,2,315 328,hydrophobic_interaction,11
+base,A0061211,4zjjA,1,315,hydrophobic_interaction,8
+base,C200-7454,4zloA,2,315 407,hydrophobic_interaction,7
+base,C200-7454,4zjiA,1,299,,5
+base,C200-7454,4zjiD,1,407,,6
+base,C200-7454,4zjjA,2,299 319,,7
+base,C200-7613,4zloA,2,328 407,,5
+base,C200-7613,4zjiA,1,299,,4
+base,C200-7613,4zjiD,3,299 328 407,,6
+base,C200-7613,4zjjA,2,299 319,,7
+base,C200-7655,4zloA,2,328 407,,5
+base,C200-7655,4zjiA,1,299,,5
+base,C200-7655,4zjiD,1,315,hydrophobic_interaction,5
+base,C200-7655,4zjjA,1,299,,8
+base,C202-3661,4zloA,3,299 407 408,,10
+base,C202-3661,4zjiA,1,315,hydrophobic_interaction,2
+base,C202-3661,4zjiD,0,,,3
+base,C202-3661,4zjjA,1,407,,6
+base,C365-0001,4zloA,2,315 408,hydrophobic_interaction,8
+base,C365-0001,4zjiA,2,299 407,,6
+base,C365-0001,4zjiD,3,319 328 407,,7
+base,C365-0001,4zjjA,2,299 328,,7
+base,C365-0052,4zloA,2,407 408,,5
+base,C365-0052,4zjiA,3,299 315 407,hydrophobic_interaction,9
+base,C365-0052,4zjiD,1,315,hydrophobic_interaction,7
+base,C365-0052,4zjjA,2,299 407,,9
+base,C766-0003,4zloA,2,315 407,hydrophobic_interaction,6
+base,C766-0003,4zjiA,1,299,,7
+base,C766-0003,4zjiD,1,407,,6
+base,C766-0003,4zjjA,1,299,,6
+base,C766-0071,4zloA,0,,,5
+base,C766-0071,4zjiA,1,315,hydrophobic_interaction,6
+base,C766-0071,4zjiD,1,407,,6
+base,C766-0071,4zjjA,1,319,,8
+base,C800-0017,4zloA,1,315,hydrophobic_interaction,8
+base,C800-0017,4zjiA,2,299 407,,9
+base,C800-0017,4zjiD,1,315,hydrophobic_interaction,8
+base,C800-0017,4zjjA,3,299 328 407,,9
+base,E200-0022,4zloA,3,299 407 408,,5
+base,E200-0022,4zjiA,1,299,,7
+base,E200-0022,4zjiD,3,315 328 407,hydrogen_bond,6
+base,E200-0022,4zjjA,0,,,6
+base,E200-0101,4zloA,3,299 407 408,,7
+base,E200-0101,4zjiA,2,299 315,hydrogen_bond+hydrophobic_interaction,10
+base,E200-0101,4zjiD,3,315 328 407,hydrogen_bond,6
+base,E200-0101,4zjjA,2,299 319,,10
+base,E543-0295,4zloA,1,299,,8
+base,E543-0295,4zjiA,2,299 407,,6
+base,E543-0295,4zjiD,2,315 319,hydrophobic_interaction,6
+base,E543-0295,4zjjA,2,299 319,,9
+base,F092-0153,4zloA,2,407 408,,4
+base,F092-0153,4zjiA,2,299 315,hydrophobic_interaction,7
+base,F092-0153,4zjiD,2,319 407,,6
+base,F092-0153,4zjjA,0,,,4
+base,F092-0376,4zloA,2,299 407,,9
+base,F092-0376,4zjiA,2,299 407,,8
+base,F092-0376,4zjiD,1,407,,3
+base,F092-0376,4zjjA,2,299 407,,5
+base,F092-0419,4zloA,3,299 407 408,,7
+base,F092-0419,4zjiA,2,299 315,hydrophobic_interaction,6
+base,F092-0419,4zjiD,1,407,,4
+base,F092-0419,4zjjA,2,299 407,,5
+base,F269-0049,4zloA,1,407,,5
+base,F269-0049,4zjiA,3,299 328 407,,9
+base,F269-0049,4zjiD,1,315,hydrogen_bond,4
+base,F269-0049,4zjjA,4,299 319 328 407,,7
+base,F571-0001,4zloA,2,407 408,,9
+base,F571-0001,4zjiA,4,299 315 328 407,hydrophobic_interaction,14
+base,F571-0001,4zjiD,2,315 319,hydrophobic_interaction,9
+base,F571-0001,4zjjA,4,299 315 319 407,hydrophobic_interaction,12
+base,G199-0067,4zloA,4,315 328 407 408,hydrophobic_interaction,10
+base,G199-0067,4zjiA,3,299 328 407,,9
+base,G199-0067,4zjiD,2,315 319,hydrophobic_interaction,9
+base,G199-0067,4zjjA,3,299 319 407,,7
+base,G199-0607,4zloA,4,315 328 407 408,hydrophobic_interaction,8
+base,G199-0607,4zjiA,2,299 407,,9
+base,G199-0607,4zjiD,1,315,hydrophobic_interaction,10
+base,G199-0607,4zjjA,3,299 319 407,,9
+base,G417-0070,4zloA,0,,,6
+base,G417-0070,4zjiA,3,299 328 407,,10
+base,G417-0070,4zjiD,1,319,,5
+base,G417-0070,4zjjA,4,299 319 328 407,,12
+base,K284-0520,4zloA,2,315 328,hydrophobic_interaction,5
+base,K284-0520,4zjiA,1,299,,5
+base,K284-0520,4zjiD,1,319,,4
+base,K284-0520,4zjjA,3,299 315 407,hydrophobic_interaction,8
+base,P163-0138,4zloA,1,319,,3
+base,P163-0138,4zjiA,2,299 315,hydrogen_bond+hydrophobic_interaction,4
+base,P163-0138,4zjiD,1,315,hydrophobic_interaction,5
+base,P163-0138,4zjjA,2,299 407,,4
+base,P684-3415,4zloA,3,299 407 408,,9
+base,P684-3415,4zjiA,1,299,,8
+base,P684-3415,4zjiD,2,315 328,hydrophobic_interaction,5
+base,P684-3415,4zjjA,3,299 315 407,hydrophobic_interaction,11
+v2,A0061211,4zloA,2,315 407,hydrophobic_interaction,7
+v2,A0061211,4zjiA,2,299 315,hydrogen_bond+hydrophobic_interaction,8
+v2,A0061211,4zjiD,2,315 328,hydrophobic_interaction,11
+v2,A0061211,4zjjA,2,299 319,,11
+v2,C200-7454,4zloA,2,315 407,hydrophobic_interaction,7
+v2,C200-7454,4zjiA,1,299,,4
+v2,C200-7454,4zjiD,1,407,,7
+v2,C200-7454,4zjjA,2,299 319,,6
+v2,C200-7613,4zloA,2,328 407,,5
+v2,C200-7613,4zjiA,2,299 328,,3
+v2,C200-7613,4zjiD,3,299 328 407,,7
+v2,C200-7613,4zjjA,3,299 319 328,,8
+v2,C200-7655,4zloA,2,328 407,,4
+v2,C200-7655,4zjiA,2,299 328,,6
+v2,C200-7655,4zjiD,1,315,hydrophobic_interaction,5
+v2,C200-7655,4zjjA,1,299,,8
+v2,C202-3661,4zloA,2,315 319,hydrophobic_interaction,6
+v2,C202-3661,4zjiA,1,315,hydrophobic_interaction,2
+v2,C202-3661,4zjiD,0,,,4
+v2,C202-3661,4zjjA,1,407,,6
+v2,C365-0001,4zloA,1,315,hydrophobic_interaction,7
+v2,C365-0001,4zjiA,1,407,,6
+v2,C365-0001,4zjiD,2,328 407,,5
+v2,C365-0001,4zjjA,3,299 319 328,,8
+v2,C365-0052,4zloA,2,407 408,,6
+v2,C365-0052,4zjiA,2,299 407,,10
+v2,C365-0052,4zjiD,1,315,hydrophobic_interaction,7
+v2,C365-0052,4zjjA,2,299 407,,11
+v2,C766-0003,4zloA,2,315 407,hydrophobic_interaction,6
+v2,C766-0003,4zjiA,4,299 315 328 407,hydrogen_bond,8
+v2,C766-0003,4zjiD,2,315 407,hydrophobic_interaction,7
+v2,C766-0003,4zjjA,1,407,,7
+v2,C766-0071,4zloA,2,315 407,hydrophobic_interaction,6
+v2,C766-0071,4zjiA,1,315,hydrophobic_interaction,7
+v2,C766-0071,4zjiD,1,407,,6
+v2,C766-0071,4zjjA,1,319,,8
+v2,C800-0017,4zloA,1,315,hydrophobic_interaction,8
+v2,C800-0017,4zjiA,2,299 407,,6
+v2,C800-0017,4zjiD,5,299 315 319 328 407,hydrophobic_interaction,8
+v2,C800-0017,4zjjA,3,315 328 407,hydrophobic_interaction,7
+v2,E200-0022,4zloA,3,299 315 407,hydrogen_bond,5
+v2,E200-0022,4zjiA,1,299,,7
+v2,E200-0022,4zjiD,3,315 328 407,hydrogen_bond,6
+v2,E200-0022,4zjjA,0,,,5
+v2,E200-0101,4zloA,3,299 407 408,,7
+v2,E200-0101,4zjiA,2,299 315,hydrogen_bond+hydrophobic_interaction,9
+v2,E200-0101,4zjiD,3,315 328 407,hydrogen_bond,6
+v2,E200-0101,4zjjA,2,299 319,,10
+v2,E543-0295,4zloA,1,299,,8
+v2,E543-0295,4zjiA,2,299 407,,6
+v2,E543-0295,4zjiD,2,315 319,hydrophobic_interaction,6
+v2,E543-0295,4zjjA,2,299 319,,9
+v2,F092-0153,4zloA,1,407,,6
+v2,F092-0153,4zjiA,3,299 315 407,hydrophobic_interaction,9
+v2,F092-0153,4zjiD,2,319 407,,6
+v2,F092-0153,4zjjA,1,299,,5
+v2,F092-0376,4zloA,2,299 407,,9
+v2,F092-0376,4zjiA,2,299 315,hydrophobic_interaction,10
+v2,F092-0376,4zjiD,1,407,,3
+v2,F092-0376,4zjjA,2,299 407,,5
+v2,F092-0419,4zloA,3,299 315 407,hydrogen_bond,9
+v2,F092-0419,4zjiA,3,299 315 407,hydrophobic_interaction,9
+v2,F092-0419,4zjiD,1,407,,4
+v2,F092-0419,4zjjA,2,299 407,,5
+v2,F269-0049,4zloA,1,407,,6
+v2,F269-0049,4zjiA,2,315 328,hydrophobic_interaction,5
+v2,F269-0049,4zjiD,1,315,hydrogen_bond,4
+v2,F269-0049,4zjjA,4,299 319 328 407,,7
+v2,F571-0001,4zloA,2,407 408,,8
+v2,F571-0001,4zjiA,4,299 315 328 407,hydrophobic_interaction,14
+v2,F571-0001,4zjiD,2,315 319,hydrophobic_interaction,9
+v2,F571-0001,4zjjA,4,299 315 319 407,hydrophobic_interaction,12
+v2,G199-0067,4zloA,3,328 407 408,,9
+v2,G199-0067,4zjiA,3,299 328 407,,10
+v2,G199-0067,4zjiD,2,315 319,hydrophobic_interaction,9
+v2,G199-0067,4zjjA,3,299 319 407,,8
+v2,G199-0607,4zloA,4,315 328 407 408,hydrophobic_interaction,7
+v2,G199-0607,4zjiA,4,299 315 328 407,hydrophobic_interaction,12
+v2,G199-0607,4zjiD,1,315,hydrophobic_interaction,10
+v2,G199-0607,4zjjA,3,299 319 407,,8
+v2,G417-0070,4zloA,1,328,,7
+v2,G417-0070,4zjiA,3,299 328 407,,11
+v2,G417-0070,4zjiD,2,315 319,hydrogen_bond,6
+v2,G417-0070,4zjjA,4,299 319 328 407,,13
+v2,K284-0520,4zloA,2,315 328,hydrophobic_interaction,4
+v2,K284-0520,4zjiA,0,,,4
+v2,K284-0520,4zjiD,1,319,,6
+v2,K284-0520,4zjjA,3,299 315 407,hydrophobic_interaction,7
+v2,P163-0138,4zloA,2,315 328,hydrophobic_interaction,7
+v2,P163-0138,4zjiA,2,299 315,hydrogen_bond+hydrophobic_interaction,4
+v2,P163-0138,4zjiD,2,315 328,hydrophobic_interaction,6
+v2,P163-0138,4zjjA,2,299 407,,4
+v2,P684-3415,4zloA,3,299 407 408,,9
+v2,P684-3415,4zjiA,2,299 315,hydrogen_bond,9
+v2,P684-3415,4zjiD,0,,,4
+v2,P684-3415,4zjjA,3,299 315 407,hydrophobic_interaction,12

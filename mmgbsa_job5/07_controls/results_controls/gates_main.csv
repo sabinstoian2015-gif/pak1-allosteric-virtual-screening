@@ -1,0 +1,913 @@
+ligand_id,receptor,gate,pass,hard,detail
+NVS_c1,4zjiA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c1/NVS_c1_4zjiA.mol2
+NVS_c1,4zjiA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c1,4zjiA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c1,4zjiA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4576, 'lig': 43, 'rec': 4533}"
+NVS_c1,4zjiA,G5 charges: complex = receptor + ligand (and integers),True,True,com -5.0000 rec -6.0000 lig 1.0000
+NVS_c1,4zjiA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c1,4zjiA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c1,4zjiA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=48
+NVS_c1,4zjiA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.83
+NVS_c1,4zjiA,G9b docked pose has no close contact < 2.2 A,True,False,2.83
+NVS_c1,4zjiA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c1,4zjiA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9612.3
+NVS_c1,4zjiA,G12.1 stage 1 energy decreased,True,True,-8839.9 -> -9612.3
+NVS_c1,4zjiA,G13.1 stage 1 RMS < 5,True,True,RMS 0.019
+NVS_c1,4zjiA,G11.2 stage 2 energies finite,True,True,15 records
+NVS_c1,4zjiA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9807.3
+NVS_c1,4zjiA,G12.2 stage 2 energy decreased,True,True,-9691.5 -> -9807.3
+NVS_c1,4zjiA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c1,4zjiA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c1,4zjiA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.090
+NVS_c1,4zjiA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.33 shift 0.11
+NVS_c1,4zjiA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.33
+NVS_c1,4zjiA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.05
+NVS_c1,4zjiA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c1,4zjiA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c1,4zjiA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c1,4zjiA,G21_GB all energies finite,True,True,
+NVS_c1,4zjiA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c1,4zjiA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c1,4zjiA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -138.6566 vs -138.6566; solv 106.8071 vs 106.8071
+NVS_c1,4zjiA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-31.85
+NVS_c1,4zjiA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c1,4zjiA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c1,4zjiA,G21_PB all energies finite,True,True,
+NVS_c1,4zjiA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c1,4zjiA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c1,4zjiA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -138.6566 vs -138.6566; solv 175.1863 vs 175.1863
+NVS_c1,4zjiA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,36.53
+NVS_c1,4zjiD,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c1/NVS_c1_4zjiD.mol2
+NVS_c1,4zjiD,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c1,4zjiD,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c1,4zjiD,G4 atoms complex = receptor + ligand,True,True,"{'com': 4602, 'lig': 43, 'rec': 4559}"
+NVS_c1,4zjiD,G5 charges: complex = receptor + ligand (and integers),True,True,com -5.0000 rec -6.0000 lig 1.0000
+NVS_c1,4zjiD,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c1,4zjiD,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c1,4zjiD,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=56
+NVS_c1,4zjiD,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,3.10
+NVS_c1,4zjiD,G9b docked pose has no close contact < 2.2 A,True,False,3.10
+NVS_c1,4zjiD,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c1,4zjiD,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9553.9
+NVS_c1,4zjiD,G12.1 stage 1 energy decreased,True,True,-8797.7 -> -9553.9
+NVS_c1,4zjiD,G13.1 stage 1 RMS < 5,True,True,RMS 0.018
+NVS_c1,4zjiD,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c1,4zjiD,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9773.1
+NVS_c1,4zjiD,G12.2 stage 2 energy decreased,True,True,-9639.8 -> -9773.1
+NVS_c1,4zjiD,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c1,4zjiD,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c1,4zjiD,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.092
+NVS_c1,4zjiD,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.27 shift 0.22
+NVS_c1,4zjiD,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.27
+NVS_c1,4zjiD,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.71
+NVS_c1,4zjiD,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c1,4zjiD,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c1,4zjiD,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c1,4zjiD,G21_GB all energies finite,True,True,
+NVS_c1,4zjiD,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c1,4zjiD,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c1,4zjiD,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -207.6008 vs -207.6008; solv 150.1307 vs 150.1307
+NVS_c1,4zjiD,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-57.47
+NVS_c1,4zjiD,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c1,4zjiD,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c1,4zjiD,G21_PB all energies finite,True,True,
+NVS_c1,4zjiD,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c1,4zjiD,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c1,4zjiD,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -207.6008 vs -207.6008; solv 186.7334 vs 186.7334
+NVS_c1,4zjiD,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-20.87
+NVS_c1,4zjjA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c1/NVS_c1_4zjjA.mol2
+NVS_c1,4zjjA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c1,4zjjA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c1,4zjjA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4638, 'lig': 43, 'rec': 4595}"
+NVS_c1,4zjjA,G5 charges: complex = receptor + ligand (and integers),True,True,com -8.0000 rec -9.0000 lig 1.0000
+NVS_c1,4zjjA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c1,4zjjA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c1,4zjjA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=63
+NVS_c1,4zjjA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.83
+NVS_c1,4zjjA,G9b docked pose has no close contact < 2.2 A,True,False,2.83
+NVS_c1,4zjjA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c1,4zjjA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9820.0
+NVS_c1,4zjjA,G12.1 stage 1 energy decreased,True,True,-8007.3 -> -9820.0
+NVS_c1,4zjjA,G13.1 stage 1 RMS < 5,True,True,RMS 0.018
+NVS_c1,4zjjA,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c1,4zjjA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10043.0
+NVS_c1,4zjjA,G12.2 stage 2 energy decreased,True,True,-9908.4 -> -10043.0
+NVS_c1,4zjjA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c1,4zjjA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c1,4zjjA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.094
+NVS_c1,4zjjA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.37 shift 0.08
+NVS_c1,4zjjA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.37
+NVS_c1,4zjjA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.04
+NVS_c1,4zjjA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c1,4zjjA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c1,4zjjA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c1,4zjjA,G21_GB all energies finite,True,True,
+NVS_c1,4zjjA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c1,4zjjA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c1,4zjjA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -178.6722 vs -178.6722; solv 135.5288 vs 135.5288
+NVS_c1,4zjjA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-43.14
+NVS_c1,4zjjA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c1,4zjjA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c1,4zjjA,G21_PB all energies finite,True,True,
+NVS_c1,4zjjA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c1,4zjjA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c1,4zjjA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -178.6722 vs -178.6722; solv 188.1717 vs 188.1717
+NVS_c1,4zjjA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,9.50
+NVS_c1,4zloA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c1/NVS_c1_4zloA.mol2
+NVS_c1,4zloA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c1,4zloA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c1,4zloA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4687, 'lig': 43, 'rec': 4644}"
+NVS_c1,4zloA,G5 charges: complex = receptor + ligand (and integers),True,True,com -7.0000 rec -8.0000 lig 1.0000
+NVS_c1,4zloA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c1,4zloA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c1,4zloA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=53
+NVS_c1,4zloA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,3.16
+NVS_c1,4zloA,G9b docked pose has no close contact < 2.2 A,True,False,3.16
+NVS_c1,4zloA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c1,4zloA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9830.8
+NVS_c1,4zloA,G12.1 stage 1 energy decreased,True,True,-9038.3 -> -9830.8
+NVS_c1,4zloA,G13.1 stage 1 RMS < 5,True,True,RMS 0.019
+NVS_c1,4zloA,G11.2 stage 2 energies finite,True,True,16 records
+NVS_c1,4zloA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10091.0
+NVS_c1,4zloA,G12.2 stage 2 energy decreased,True,True,-9925.1 -> -10091.0
+NVS_c1,4zloA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c1,4zloA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c1,4zloA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.097
+NVS_c1,4zloA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.17 shift 0.07
+NVS_c1,4zloA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.17
+NVS_c1,4zloA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.74
+NVS_c1,4zloA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c1,4zloA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c1,4zloA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c1,4zloA,G21_GB all energies finite,True,True,
+NVS_c1,4zloA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c1,4zloA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,2.84e-14
+NVS_c1,4zloA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -230.2234 vs -230.2234; solv 185.1946 vs 185.1946
+NVS_c1,4zloA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-45.03
+NVS_c1,4zloA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c1,4zloA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c1,4zloA,G21_PB all energies finite,True,True,
+NVS_c1,4zloA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c1,4zloA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,2.84e-14
+NVS_c1,4zloA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -230.2234 vs -230.2234; solv 217.1733 vs 217.1733
+NVS_c1,4zloA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-13.05
+NVS_c11,4zjiA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c11/NVS_c11_4zjiA.mol2
+NVS_c11,4zjiA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c11,4zjiA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c11,4zjiA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4582, 'lig': 49, 'rec': 4533}"
+NVS_c11,4zjiA,G5 charges: complex = receptor + ligand (and integers),True,True,com -5.0000 rec -6.0000 lig 1.0000
+NVS_c11,4zjiA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c11,4zjiA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c11,4zjiA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=70
+NVS_c11,4zjiA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.84
+NVS_c11,4zjiA,G9b docked pose has no close contact < 2.2 A,True,False,2.84
+NVS_c11,4zjiA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c11,4zjiA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9650.8
+NVS_c11,4zjiA,G12.1 stage 1 energy decreased,True,True,-8903.5 -> -9650.8
+NVS_c11,4zjiA,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c11,4zjiA,G11.2 stage 2 energies finite,True,True,15 records
+NVS_c11,4zjiA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9841.5
+NVS_c11,4zjiA,G12.2 stage 2 energy decreased,True,True,-9729.3 -> -9841.5
+NVS_c11,4zjiA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.048
+NVS_c11,4zjiA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c11,4zjiA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.091
+NVS_c11,4zjiA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.25 shift 0.05
+NVS_c11,4zjiA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.25
+NVS_c11,4zjiA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.69
+NVS_c11,4zjiA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c11,4zjiA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c11,4zjiA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c11,4zjiA,G21_GB all energies finite,True,True,
+NVS_c11,4zjiA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c11,4zjiA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c11,4zjiA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -199.9981 vs -199.9981; solv 137.9462 vs 137.9462
+NVS_c11,4zjiA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-62.05
+NVS_c11,4zjiA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c11,4zjiA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c11,4zjiA,G21_PB all energies finite,True,True,
+NVS_c11,4zjiA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c11,4zjiA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c11,4zjiA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -199.9981 vs -199.9981; solv 191.9320 vs 191.9320
+NVS_c11,4zjiA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-8.07
+NVS_c11,4zjiD,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c11/NVS_c11_4zjiD.mol2
+NVS_c11,4zjiD,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c11,4zjiD,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c11,4zjiD,G4 atoms complex = receptor + ligand,True,True,"{'com': 4608, 'lig': 49, 'rec': 4559}"
+NVS_c11,4zjiD,G5 charges: complex = receptor + ligand (and integers),True,True,com -5.0000 rec -6.0000 lig 1.0000
+NVS_c11,4zjiD,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c11,4zjiD,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c11,4zjiD,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=69
+NVS_c11,4zjiD,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.45
+NVS_c11,4zjiD,G9b docked pose has no close contact < 2.2 A,True,False,2.45
+NVS_c11,4zjiD,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c11,4zjiD,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9504.9
+NVS_c11,4zjiD,G12.1 stage 1 energy decreased,True,True,-7853.6 -> -9504.9
+NVS_c11,4zjiD,G13.1 stage 1 RMS < 5,True,True,RMS 0.018
+NVS_c11,4zjiD,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c11,4zjiD,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9754.1
+NVS_c11,4zjiD,G12.2 stage 2 energy decreased,True,True,-9602.7 -> -9754.1
+NVS_c11,4zjiD,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c11,4zjiD,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c11,4zjiD,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.095
+NVS_c11,4zjiD,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.46 shift 0.24
+NVS_c11,4zjiD,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.46
+NVS_c11,4zjiD,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.14
+NVS_c11,4zjiD,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c11,4zjiD,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c11,4zjiD,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c11,4zjiD,G21_GB all energies finite,True,True,
+NVS_c11,4zjiD,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c11,4zjiD,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c11,4zjiD,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -169.1700 vs -169.1700; solv 120.1637 vs 120.1637
+NVS_c11,4zjiD,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-49.01
+NVS_c11,4zjiD,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c11,4zjiD,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c11,4zjiD,G21_PB all energies finite,True,True,
+NVS_c11,4zjiD,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c11,4zjiD,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c11,4zjiD,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -169.1700 vs -169.1700; solv 204.2847 vs 204.2847
+NVS_c11,4zjiD,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,35.11
+NVS_c11,4zjjA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c11/NVS_c11_4zjjA.mol2
+NVS_c11,4zjjA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c11,4zjjA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c11,4zjjA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4644, 'lig': 49, 'rec': 4595}"
+NVS_c11,4zjjA,G5 charges: complex = receptor + ligand (and integers),True,True,com -8.0000 rec -9.0000 lig 1.0000
+NVS_c11,4zjjA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c11,4zjjA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c11,4zjjA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=57
+NVS_c11,4zjjA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.57
+NVS_c11,4zjjA,G9b docked pose has no close contact < 2.2 A,True,False,2.57
+NVS_c11,4zjjA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c11,4zjjA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9842.5
+NVS_c11,4zjjA,G12.1 stage 1 energy decreased,True,True,-9030.0 -> -9842.5
+NVS_c11,4zjjA,G13.1 stage 1 RMS < 5,True,True,RMS 0.018
+NVS_c11,4zjjA,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c11,4zjjA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10064.0
+NVS_c11,4zjjA,G12.2 stage 2 energy decreased,True,True,-9930.1 -> -10064.0
+NVS_c11,4zjjA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c11,4zjjA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c11,4zjjA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.095
+NVS_c11,4zjjA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.28 shift 0.09
+NVS_c11,4zjjA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.28
+NVS_c11,4zjjA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.06
+NVS_c11,4zjjA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c11,4zjjA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c11,4zjjA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c11,4zjjA,G21_GB all energies finite,True,True,
+NVS_c11,4zjjA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c11,4zjjA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,8.35e-14
+NVS_c11,4zjjA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -188.8215 vs -188.8215; solv 135.3785 vs 135.3785
+NVS_c11,4zjjA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-53.44
+NVS_c11,4zjjA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c11,4zjjA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c11,4zjjA,G21_PB all energies finite,True,True,
+NVS_c11,4zjjA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c11,4zjjA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,8.35e-14
+NVS_c11,4zjjA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -188.8215 vs -188.8215; solv 198.0698 vs 198.0698
+NVS_c11,4zjjA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,9.25
+NVS_c11,4zloA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c11/NVS_c11_4zloA.mol2
+NVS_c11,4zloA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c11,4zloA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c11,4zloA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4693, 'lig': 49, 'rec': 4644}"
+NVS_c11,4zloA,G5 charges: complex = receptor + ligand (and integers),True,True,com -7.0000 rec -8.0000 lig 1.0000
+NVS_c11,4zloA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c11,4zloA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c11,4zloA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=43
+NVS_c11,4zloA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,3.19
+NVS_c11,4zloA,G9b docked pose has no close contact < 2.2 A,True,False,3.19
+NVS_c11,4zloA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c11,4zloA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9822.7
+NVS_c11,4zloA,G12.1 stage 1 energy decreased,True,True,-9021.1 -> -9822.7
+NVS_c11,4zloA,G13.1 stage 1 RMS < 5,True,True,RMS 0.017
+NVS_c11,4zloA,G11.2 stage 2 energies finite,True,True,16 records
+NVS_c11,4zloA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10082.0
+NVS_c11,4zloA,G12.2 stage 2 energy decreased,True,True,-9919.5 -> -10082.0
+NVS_c11,4zloA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c11,4zloA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c11,4zloA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.096
+NVS_c11,4zloA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.30 shift 0.14
+NVS_c11,4zloA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.30
+NVS_c11,4zloA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.12
+NVS_c11,4zloA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c11,4zloA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c11,4zloA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c11,4zloA,G21_GB all energies finite,True,True,
+NVS_c11,4zloA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c11,4zloA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c11,4zloA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -208.8013 vs -208.8013; solv 177.7118 vs 177.7118
+NVS_c11,4zloA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-31.09
+NVS_c11,4zloA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c11,4zloA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c11,4zloA,G21_PB all energies finite,True,True,
+NVS_c11,4zloA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c11,4zloA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c11,4zloA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -208.8013 vs -208.8013; solv 267.3869 vs 267.3869
+NVS_c11,4zloA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,58.59
+NVS_c13,4zjiA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c13/NVS_c13_4zjiA.mol2
+NVS_c13,4zjiA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c13,4zjiA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c13,4zjiA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4593, 'lig': 60, 'rec': 4533}"
+NVS_c13,4zjiA,G5 charges: complex = receptor + ligand (and integers),True,True,com -6.0000 rec -6.0000 lig -0.0000
+NVS_c13,4zjiA,G6 ligand charge equals docked-state net charge,True,True,-0.0000 vs 0
+NVS_c13,4zjiA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c13,4zjiA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=72
+NVS_c13,4zjiA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.73
+NVS_c13,4zjiA,G9b docked pose has no close contact < 2.2 A,True,False,2.73
+NVS_c13,4zjiA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c13,4zjiA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9721.3
+NVS_c13,4zjiA,G12.1 stage 1 energy decreased,True,True,-8817.5 -> -9721.3
+NVS_c13,4zjiA,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c13,4zjiA,G11.2 stage 2 energies finite,True,True,15 records
+NVS_c13,4zjiA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9935.0
+NVS_c13,4zjiA,G12.2 stage 2 energy decreased,True,True,-9811.0 -> -9935.0
+NVS_c13,4zjiA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c13,4zjiA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c13,4zjiA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.092
+NVS_c13,4zjiA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.45 shift 0.15
+NVS_c13,4zjiA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.45
+NVS_c13,4zjiA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.87
+NVS_c13,4zjiA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c13,4zjiA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c13,4zjiA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c13,4zjiA,G21_GB all energies finite,True,True,
+NVS_c13,4zjiA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c13,4zjiA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c13,4zjiA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -74.0577 vs -74.0577; solv 24.1420 vs 24.1420
+NVS_c13,4zjiA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-49.92
+NVS_c13,4zjiA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c13,4zjiA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c13,4zjiA,G21_PB all energies finite,True,True,
+NVS_c13,4zjiA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c13,4zjiA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c13,4zjiA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -74.0577 vs -74.0577; solv 93.9188 vs 93.9188
+NVS_c13,4zjiA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,19.86
+NVS_c13,4zjiD,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c13/NVS_c13_4zjiD.mol2
+NVS_c13,4zjiD,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c13,4zjiD,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c13,4zjiD,G4 atoms complex = receptor + ligand,True,True,"{'com': 4619, 'lig': 60, 'rec': 4559}"
+NVS_c13,4zjiD,G5 charges: complex = receptor + ligand (and integers),True,True,com -6.0000 rec -6.0000 lig -0.0000
+NVS_c13,4zjiD,G6 ligand charge equals docked-state net charge,True,True,-0.0000 vs 0
+NVS_c13,4zjiD,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c13,4zjiD,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=67
+NVS_c13,4zjiD,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.58
+NVS_c13,4zjiD,G9b docked pose has no close contact < 2.2 A,True,False,2.58
+NVS_c13,4zjiD,G11.1 stage 1 energies finite,True,True,9 records
+NVS_c13,4zjiD,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9639.9
+NVS_c13,4zjiD,G12.1 stage 1 energy decreased,True,True,-8624.9 -> -9639.9
+NVS_c13,4zjiD,G13.1 stage 1 RMS < 5,True,True,RMS 0.019
+NVS_c13,4zjiD,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c13,4zjiD,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9881.6
+NVS_c13,4zjiD,G12.2 stage 2 energy decreased,True,True,-9733.7 -> -9881.6
+NVS_c13,4zjiD,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c13,4zjiD,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c13,4zjiD,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.095
+NVS_c13,4zjiD,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.47 shift 0.21
+NVS_c13,4zjiD,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.47
+NVS_c13,4zjiD,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.20
+NVS_c13,4zjiD,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c13,4zjiD,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c13,4zjiD,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c13,4zjiD,G21_GB all energies finite,True,True,
+NVS_c13,4zjiD,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c13,4zjiD,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c13,4zjiD,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -71.2470 vs -71.2470; solv 18.4671 vs 18.4671
+NVS_c13,4zjiD,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-52.78
+NVS_c13,4zjiD,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c13,4zjiD,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c13,4zjiD,G21_PB all energies finite,True,True,
+NVS_c13,4zjiD,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c13,4zjiD,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c13,4zjiD,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -71.2470 vs -71.2470; solv 71.1229 vs 71.1229
+NVS_c13,4zjiD,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-0.12
+NVS_c13,4zjjA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c13/NVS_c13_4zjjA.mol2
+NVS_c13,4zjjA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c13,4zjjA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c13,4zjjA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4655, 'lig': 60, 'rec': 4595}"
+NVS_c13,4zjjA,G5 charges: complex = receptor + ligand (and integers),True,True,com -9.0000 rec -9.0000 lig -0.0000
+NVS_c13,4zjjA,G6 ligand charge equals docked-state net charge,True,True,-0.0000 vs 0
+NVS_c13,4zjjA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c13,4zjjA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=76
+NVS_c13,4zjjA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,3.15
+NVS_c13,4zjjA,G9b docked pose has no close contact < 2.2 A,True,False,3.15
+NVS_c13,4zjjA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c13,4zjjA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9956.8
+NVS_c13,4zjjA,G12.1 stage 1 energy decreased,True,True,-9121.7 -> -9956.8
+NVS_c13,4zjjA,G13.1 stage 1 RMS < 5,True,True,RMS 0.018
+NVS_c13,4zjjA,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c13,4zjjA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10186.0
+NVS_c13,4zjjA,G12.2 stage 2 energy decreased,True,True,-10046.0 -> -10186.0
+NVS_c13,4zjjA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c13,4zjjA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c13,4zjjA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.095
+NVS_c13,4zjjA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.40 shift 0.06
+NVS_c13,4zjjA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.40
+NVS_c13,4zjjA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.99
+NVS_c13,4zjjA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c13,4zjjA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c13,4zjjA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c13,4zjjA,G21_GB all energies finite,True,True,
+NVS_c13,4zjjA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c13,4zjjA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c13,4zjjA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -80.4153 vs -80.4153; solv 18.0755 vs 18.0755
+NVS_c13,4zjjA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-62.34
+NVS_c13,4zjjA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c13,4zjjA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c13,4zjjA,G21_PB all energies finite,True,True,
+NVS_c13,4zjjA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c13,4zjjA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c13,4zjjA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -80.4153 vs -80.4153; solv 80.4128 vs 80.4128
+NVS_c13,4zjjA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-0.00
+NVS_c13,4zloA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c13/NVS_c13_4zloA.mol2
+NVS_c13,4zloA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c13,4zloA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c13,4zloA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4704, 'lig': 60, 'rec': 4644}"
+NVS_c13,4zloA,G5 charges: complex = receptor + ligand (and integers),True,True,com -8.0000 rec -8.0000 lig -0.0000
+NVS_c13,4zloA,G6 ligand charge equals docked-state net charge,True,True,-0.0000 vs 0
+NVS_c13,4zloA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c13,4zloA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=52
+NVS_c13,4zloA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.90
+NVS_c13,4zloA,G9b docked pose has no close contact < 2.2 A,True,False,2.90
+NVS_c13,4zloA,G11.1 stage 1 energies finite,True,True,8 records
+NVS_c13,4zloA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9924.0
+NVS_c13,4zloA,G12.1 stage 1 energy decreased,True,True,-9072.8 -> -9924.0
+NVS_c13,4zloA,G13.1 stage 1 RMS < 5,True,True,RMS 0.015
+NVS_c13,4zloA,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c13,4zloA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10202.0
+NVS_c13,4zloA,G12.2 stage 2 energy decreased,True,True,-10026.0 -> -10202.0
+NVS_c13,4zloA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c13,4zloA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c13,4zloA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.097
+NVS_c13,4zloA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.49 shift 0.16
+NVS_c13,4zloA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.49
+NVS_c13,4zloA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.83
+NVS_c13,4zloA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c13,4zloA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c13,4zloA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c13,4zloA,G21_GB all energies finite,True,True,
+NVS_c13,4zloA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c13,4zloA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c13,4zloA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -67.7862 vs -67.7862; solv 29.4137 vs 29.4137
+NVS_c13,4zloA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-38.37
+NVS_c13,4zloA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c13,4zloA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c13,4zloA,G21_PB all energies finite,True,True,
+NVS_c13,4zloA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c13,4zloA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c13,4zloA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -67.7862 vs -67.7862; solv 100.1212 vs 100.1212
+NVS_c13,4zloA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,32.33
+NVS_c2,4zjiA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c2/NVS_c2_4zjiA.mol2
+NVS_c2,4zjiA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c2,4zjiA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c2,4zjiA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4594, 'lig': 61, 'rec': 4533}"
+NVS_c2,4zjiA,G5 charges: complex = receptor + ligand (and integers),True,True,com -6.0000 rec -6.0000 lig 0.0000
+NVS_c2,4zjiA,G6 ligand charge equals docked-state net charge,True,True,0.0000 vs 0
+NVS_c2,4zjiA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c2,4zjiA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=81
+NVS_c2,4zjiA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.71
+NVS_c2,4zjiA,G9b docked pose has no close contact < 2.2 A,True,False,2.71
+NVS_c2,4zjiA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c2,4zjiA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9743.6
+NVS_c2,4zjiA,G12.1 stage 1 energy decreased,True,True,-8724.9 -> -9743.6
+NVS_c2,4zjiA,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c2,4zjiA,G11.2 stage 2 energies finite,True,True,15 records
+NVS_c2,4zjiA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9960.5
+NVS_c2,4zjiA,G12.2 stage 2 energy decreased,True,True,-9835.0 -> -9960.5
+NVS_c2,4zjiA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c2,4zjiA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c2,4zjiA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.093
+NVS_c2,4zjiA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.46 shift 0.10
+NVS_c2,4zjiA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.46
+NVS_c2,4zjiA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.88
+NVS_c2,4zjiA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c2,4zjiA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c2,4zjiA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c2,4zjiA,G21_GB all energies finite,True,True,
+NVS_c2,4zjiA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c2,4zjiA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,2.45e-13
+NVS_c2,4zjiA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -80.1173 vs -80.1173; solv 28.9611 vs 28.9611
+NVS_c2,4zjiA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-51.16
+NVS_c2,4zjiA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c2,4zjiA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c2,4zjiA,G21_PB all energies finite,True,True,
+NVS_c2,4zjiA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c2,4zjiA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,2.45e-13
+NVS_c2,4zjiA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -80.1173 vs -80.1173; solv 93.4779 vs 93.4779
+NVS_c2,4zjiA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,13.36
+NVS_c2,4zjiD,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c2/NVS_c2_4zjiD.mol2
+NVS_c2,4zjiD,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c2,4zjiD,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c2,4zjiD,G4 atoms complex = receptor + ligand,True,True,"{'com': 4620, 'lig': 61, 'rec': 4559}"
+NVS_c2,4zjiD,G5 charges: complex = receptor + ligand (and integers),True,True,com -6.0000 rec -6.0000 lig 0.0000
+NVS_c2,4zjiD,G6 ligand charge equals docked-state net charge,True,True,0.0000 vs 0
+NVS_c2,4zjiD,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c2,4zjiD,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=67
+NVS_c2,4zjiD,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.51
+NVS_c2,4zjiD,G9b docked pose has no close contact < 2.2 A,True,False,2.51
+NVS_c2,4zjiD,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c2,4zjiD,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9672.9
+NVS_c2,4zjiD,G12.1 stage 1 energy decreased,True,True,-8003.8 -> -9672.9
+NVS_c2,4zjiD,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c2,4zjiD,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c2,4zjiD,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9907.3
+NVS_c2,4zjiD,G12.2 stage 2 energy decreased,True,True,-9765.9 -> -9907.3
+NVS_c2,4zjiD,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c2,4zjiD,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c2,4zjiD,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.095
+NVS_c2,4zjiD,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.24 shift 0.11
+NVS_c2,4zjiD,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.24
+NVS_c2,4zjiD,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.18
+NVS_c2,4zjiD,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c2,4zjiD,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c2,4zjiD,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c2,4zjiD,G21_GB all energies finite,True,True,
+NVS_c2,4zjiD,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c2,4zjiD,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c2,4zjiD,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -73.8041 vs -73.8041; solv 21.2512 vs 21.2512
+NVS_c2,4zjiD,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-52.55
+NVS_c2,4zjiD,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c2,4zjiD,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c2,4zjiD,G21_PB all energies finite,True,True,
+NVS_c2,4zjiD,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c2,4zjiD,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c2,4zjiD,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -73.8041 vs -73.8041; solv 77.0050 vs 77.0050
+NVS_c2,4zjiD,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,3.20
+NVS_c2,4zjjA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c2/NVS_c2_4zjjA.mol2
+NVS_c2,4zjjA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c2,4zjjA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c2,4zjjA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4656, 'lig': 61, 'rec': 4595}"
+NVS_c2,4zjjA,G5 charges: complex = receptor + ligand (and integers),True,True,com -9.0000 rec -9.0000 lig 0.0000
+NVS_c2,4zjjA,G6 ligand charge equals docked-state net charge,True,True,0.0000 vs 0
+NVS_c2,4zjjA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c2,4zjjA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=75
+NVS_c2,4zjjA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.97
+NVS_c2,4zjjA,G9b docked pose has no close contact < 2.2 A,True,False,2.97
+NVS_c2,4zjjA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c2,4zjjA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9993.0
+NVS_c2,4zjjA,G12.1 stage 1 energy decreased,True,True,-9184.8 -> -9993.0
+NVS_c2,4zjjA,G13.1 stage 1 RMS < 5,True,True,RMS 0.019
+NVS_c2,4zjjA,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c2,4zjjA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10213.0
+NVS_c2,4zjjA,G12.2 stage 2 energy decreased,True,True,-10080.0 -> -10213.0
+NVS_c2,4zjjA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c2,4zjjA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c2,4zjjA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.095
+NVS_c2,4zjjA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.27 shift 0.06
+NVS_c2,4zjjA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.27
+NVS_c2,4zjjA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.03
+NVS_c2,4zjjA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c2,4zjjA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c2,4zjjA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c2,4zjjA,G21_GB all energies finite,True,True,
+NVS_c2,4zjjA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c2,4zjjA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,8.88e-14
+NVS_c2,4zjjA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -83.7991 vs -83.7991; solv 22.4135 vs 22.4135
+NVS_c2,4zjjA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-61.39
+NVS_c2,4zjjA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c2,4zjjA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c2,4zjjA,G21_PB all energies finite,True,True,
+NVS_c2,4zjjA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c2,4zjjA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,8.88e-14
+NVS_c2,4zjjA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -83.7991 vs -83.7991; solv 85.1653 vs 85.1653
+NVS_c2,4zjjA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,1.37
+NVS_c2,4zloA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c2/NVS_c2_4zloA.mol2
+NVS_c2,4zloA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c2,4zloA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c2,4zloA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4705, 'lig': 61, 'rec': 4644}"
+NVS_c2,4zloA,G5 charges: complex = receptor + ligand (and integers),True,True,com -8.0000 rec -8.0000 lig 0.0000
+NVS_c2,4zloA,G6 ligand charge equals docked-state net charge,True,True,0.0000 vs 0
+NVS_c2,4zloA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c2,4zloA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=52
+NVS_c2,4zloA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.82
+NVS_c2,4zloA,G9b docked pose has no close contact < 2.2 A,True,False,2.82
+NVS_c2,4zloA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c2,4zloA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9957.6
+NVS_c2,4zloA,G12.1 stage 1 energy decreased,True,True,-9100.5 -> -9957.6
+NVS_c2,4zloA,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c2,4zloA,G11.2 stage 2 energies finite,True,True,16 records
+NVS_c2,4zloA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10224.0
+NVS_c2,4zloA,G12.2 stage 2 energy decreased,True,True,-10055.0 -> -10224.0
+NVS_c2,4zloA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c2,4zloA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c2,4zloA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.097
+NVS_c2,4zloA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.32 shift 0.06
+NVS_c2,4zloA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.32
+NVS_c2,4zloA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.96
+NVS_c2,4zloA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c2,4zloA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c2,4zloA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c2,4zloA,G21_GB all energies finite,True,True,
+NVS_c2,4zloA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c2,4zloA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c2,4zloA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -73.0597 vs -73.0597; solv 37.4472 vs 37.4472
+NVS_c2,4zloA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-35.61
+NVS_c2,4zloA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c2,4zloA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c2,4zloA,G21_PB all energies finite,True,True,
+NVS_c2,4zloA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c2,4zloA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c2,4zloA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -73.0597 vs -73.0597; solv 101.8753 vs 101.8753
+NVS_c2,4zloA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,28.82
+NVS_c3,4zjiA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c3/NVS_c3_4zjiA.mol2
+NVS_c3,4zjiA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c3,4zjiA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c3,4zjiA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4591, 'lig': 58, 'rec': 4533}"
+NVS_c3,4zjiA,G5 charges: complex = receptor + ligand (and integers),True,True,com -6.0000 rec -6.0000 lig 0.0000
+NVS_c3,4zjiA,G6 ligand charge equals docked-state net charge,True,True,0.0000 vs 0
+NVS_c3,4zjiA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c3,4zjiA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=80
+NVS_c3,4zjiA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.62
+NVS_c3,4zjiA,G9b docked pose has no close contact < 2.2 A,True,False,2.62
+NVS_c3,4zjiA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c3,4zjiA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9747.9
+NVS_c3,4zjiA,G12.1 stage 1 energy decreased,True,True,-8684.1 -> -9747.9
+NVS_c3,4zjiA,G13.1 stage 1 RMS < 5,True,True,RMS 0.018
+NVS_c3,4zjiA,G11.2 stage 2 energies finite,True,True,15 records
+NVS_c3,4zjiA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9960.5
+NVS_c3,4zjiA,G12.2 stage 2 energy decreased,True,True,-9836.8 -> -9960.5
+NVS_c3,4zjiA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c3,4zjiA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c3,4zjiA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.092
+NVS_c3,4zjiA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.43 shift 0.12
+NVS_c3,4zjiA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.43
+NVS_c3,4zjiA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.88
+NVS_c3,4zjiA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c3,4zjiA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c3,4zjiA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c3,4zjiA,G21_GB all energies finite,True,True,
+NVS_c3,4zjiA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c3,4zjiA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,4.97e-14
+NVS_c3,4zjiA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -86.0240 vs -86.0240; solv 34.7921 vs 34.7921
+NVS_c3,4zjiA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-51.23
+NVS_c3,4zjiA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c3,4zjiA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c3,4zjiA,G21_PB all energies finite,True,True,
+NVS_c3,4zjiA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c3,4zjiA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,4.97e-14
+NVS_c3,4zjiA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -86.0240 vs -86.0240; solv 106.1248 vs 106.1248
+NVS_c3,4zjiA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,20.10
+NVS_c3,4zjiD,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c3/NVS_c3_4zjiD.mol2
+NVS_c3,4zjiD,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c3,4zjiD,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c3,4zjiD,G4 atoms complex = receptor + ligand,True,True,"{'com': 4617, 'lig': 58, 'rec': 4559}"
+NVS_c3,4zjiD,G5 charges: complex = receptor + ligand (and integers),True,True,com -6.0000 rec -6.0000 lig 0.0000
+NVS_c3,4zjiD,G6 ligand charge equals docked-state net charge,True,True,0.0000 vs 0
+NVS_c3,4zjiD,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c3,4zjiD,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=79
+NVS_c3,4zjiD,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.61
+NVS_c3,4zjiD,G9b docked pose has no close contact < 2.2 A,True,False,2.61
+NVS_c3,4zjiD,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c3,4zjiD,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9667.3
+NVS_c3,4zjiD,G12.1 stage 1 energy decreased,True,True,-8383.7 -> -9667.3
+NVS_c3,4zjiD,G13.1 stage 1 RMS < 5,True,True,RMS 0.019
+NVS_c3,4zjiD,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c3,4zjiD,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9901.3
+NVS_c3,4zjiD,G12.2 stage 2 energy decreased,True,True,-9760.9 -> -9901.3
+NVS_c3,4zjiD,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c3,4zjiD,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c3,4zjiD,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.095
+NVS_c3,4zjiD,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.29 shift 0.12
+NVS_c3,4zjiD,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.29
+NVS_c3,4zjiD,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.13
+NVS_c3,4zjiD,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c3,4zjiD,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c3,4zjiD,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c3,4zjiD,G21_GB all energies finite,True,True,
+NVS_c3,4zjiD,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c3,4zjiD,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.42e-13
+NVS_c3,4zjiD,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -76.1373 vs -76.1373; solv 24.2435 vs 24.2435
+NVS_c3,4zjiD,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-51.89
+NVS_c3,4zjiD,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c3,4zjiD,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c3,4zjiD,G21_PB all energies finite,True,True,
+NVS_c3,4zjiD,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c3,4zjiD,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.42e-13
+NVS_c3,4zjiD,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -76.1373 vs -76.1373; solv 78.4274 vs 78.4274
+NVS_c3,4zjiD,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,2.29
+NVS_c3,4zjjA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c3/NVS_c3_4zjjA.mol2
+NVS_c3,4zjjA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c3,4zjjA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c3,4zjjA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4653, 'lig': 58, 'rec': 4595}"
+NVS_c3,4zjjA,G5 charges: complex = receptor + ligand (and integers),True,True,com -9.0000 rec -9.0000 lig 0.0000
+NVS_c3,4zjjA,G6 ligand charge equals docked-state net charge,True,True,0.0000 vs 0
+NVS_c3,4zjjA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c3,4zjjA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=81
+NVS_c3,4zjjA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,3.10
+NVS_c3,4zjjA,G9b docked pose has no close contact < 2.2 A,True,False,3.10
+NVS_c3,4zjjA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c3,4zjjA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9987.5
+NVS_c3,4zjjA,G12.1 stage 1 energy decreased,True,True,-9180.2 -> -9987.5
+NVS_c3,4zjjA,G13.1 stage 1 RMS < 5,True,True,RMS 0.019
+NVS_c3,4zjjA,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c3,4zjjA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10209.0
+NVS_c3,4zjjA,G12.2 stage 2 energy decreased,True,True,-10074.0 -> -10209.0
+NVS_c3,4zjjA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c3,4zjjA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c3,4zjjA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.094
+NVS_c3,4zjjA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.38 shift 0.09
+NVS_c3,4zjjA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.38
+NVS_c3,4zjjA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.02
+NVS_c3,4zjjA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c3,4zjjA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c3,4zjjA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c3,4zjjA,G21_GB all energies finite,True,True,
+NVS_c3,4zjjA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c3,4zjjA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c3,4zjjA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -83.6710 vs -83.6710; solv 22.9172 vs 22.9172
+NVS_c3,4zjjA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-60.75
+NVS_c3,4zjjA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c3,4zjjA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c3,4zjjA,G21_PB all energies finite,True,True,
+NVS_c3,4zjjA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c3,4zjjA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c3,4zjjA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -83.6710 vs -83.6710; solv 81.8655 vs 81.8655
+NVS_c3,4zjjA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-1.81
+NVS_c3,4zloA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c3/NVS_c3_4zloA.mol2
+NVS_c3,4zloA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c3,4zloA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c3,4zloA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4702, 'lig': 58, 'rec': 4644}"
+NVS_c3,4zloA,G5 charges: complex = receptor + ligand (and integers),True,True,com -8.0000 rec -8.0000 lig 0.0000
+NVS_c3,4zloA,G6 ligand charge equals docked-state net charge,True,True,0.0000 vs 0
+NVS_c3,4zloA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c3,4zloA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=55
+NVS_c3,4zloA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.83
+NVS_c3,4zloA,G9b docked pose has no close contact < 2.2 A,True,False,2.83
+NVS_c3,4zloA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c3,4zloA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9950.4
+NVS_c3,4zloA,G12.1 stage 1 energy decreased,True,True,-9103.8 -> -9950.4
+NVS_c3,4zloA,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c3,4zloA,G11.2 stage 2 energies finite,True,True,16 records
+NVS_c3,4zloA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10218.0
+NVS_c3,4zloA,G12.2 stage 2 energy decreased,True,True,-10049.0 -> -10218.0
+NVS_c3,4zloA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c3,4zloA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c3,4zloA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.096
+NVS_c3,4zloA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.37 shift 0.10
+NVS_c3,4zloA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.37
+NVS_c3,4zloA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.96
+NVS_c3,4zloA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c3,4zloA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c3,4zloA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c3,4zloA,G21_GB all energies finite,True,True,
+NVS_c3,4zloA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c3,4zloA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c3,4zloA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -74.2552 vs -74.2552; solv 39.2700 vs 39.2700
+NVS_c3,4zloA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-34.99
+NVS_c3,4zloA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c3,4zloA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c3,4zloA,G21_PB all energies finite,True,True,
+NVS_c3,4zloA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c3,4zloA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c3,4zloA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -74.2552 vs -74.2552; solv 102.9686 vs 102.9686
+NVS_c3,4zloA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,28.71
+NVS_c5,4zjiA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c5/NVS_c5_4zjiA.mol2
+NVS_c5,4zjiA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c5,4zjiA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c5,4zjiA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4579, 'lig': 46, 'rec': 4533}"
+NVS_c5,4zjiA,G5 charges: complex = receptor + ligand (and integers),True,True,com -5.0000 rec -6.0000 lig 1.0000
+NVS_c5,4zjiA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c5,4zjiA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c5,4zjiA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=66
+NVS_c5,4zjiA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.86
+NVS_c5,4zjiA,G9b docked pose has no close contact < 2.2 A,True,False,2.86
+NVS_c5,4zjiA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c5,4zjiA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9648.4
+NVS_c5,4zjiA,G12.1 stage 1 energy decreased,True,True,-8905.5 -> -9648.4
+NVS_c5,4zjiA,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c5,4zjiA,G11.2 stage 2 energies finite,True,True,15 records
+NVS_c5,4zjiA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9838.6
+NVS_c5,4zjiA,G12.2 stage 2 energy decreased,True,True,-9727.0 -> -9838.6
+NVS_c5,4zjiA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c5,4zjiA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c5,4zjiA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.091
+NVS_c5,4zjiA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.26 shift 0.08
+NVS_c5,4zjiA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.26
+NVS_c5,4zjiA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,2.69
+NVS_c5,4zjiA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c5,4zjiA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c5,4zjiA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c5,4zjiA,G21_GB all energies finite,True,True,
+NVS_c5,4zjiA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c5,4zjiA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,6.75e-14
+NVS_c5,4zjiA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -197.1130 vs -197.1130; solv 138.3259 vs 138.3259
+NVS_c5,4zjiA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-58.79
+NVS_c5,4zjiA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c5,4zjiA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c5,4zjiA,G21_PB all energies finite,True,True,
+NVS_c5,4zjiA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c5,4zjiA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,6.75e-14
+NVS_c5,4zjiA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -197.1130 vs -197.1130; solv 190.9351 vs 190.9351
+NVS_c5,4zjiA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-6.18
+NVS_c5,4zjiD,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c5/NVS_c5_4zjiD.mol2
+NVS_c5,4zjiD,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c5,4zjiD,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c5,4zjiD,G4 atoms complex = receptor + ligand,True,True,"{'com': 4605, 'lig': 46, 'rec': 4559}"
+NVS_c5,4zjiD,G5 charges: complex = receptor + ligand (and integers),True,True,com -5.0000 rec -6.0000 lig 1.0000
+NVS_c5,4zjiD,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c5,4zjiD,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c5,4zjiD,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=31
+NVS_c5,4zjiD,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,3.14
+NVS_c5,4zjiD,G9b docked pose has no close contact < 2.2 A,True,False,3.14
+NVS_c5,4zjiD,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c5,4zjiD,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9527.0
+NVS_c5,4zjiD,G12.1 stage 1 energy decreased,True,True,-8769.2 -> -9527.0
+NVS_c5,4zjiD,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c5,4zjiD,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c5,4zjiD,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -9747.5
+NVS_c5,4zjiD,G12.2 stage 2 energy decreased,True,True,-9612.5 -> -9747.5
+NVS_c5,4zjiD,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.049
+NVS_c5,4zjiD,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c5,4zjiD,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.092
+NVS_c5,4zjiD,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.33 shift 0.16
+NVS_c5,4zjiD,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.33
+NVS_c5,4zjiD,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.45
+NVS_c5,4zjiD,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c5,4zjiD,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c5,4zjiD,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c5,4zjiD,G21_GB all energies finite,True,True,
+NVS_c5,4zjiD,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c5,4zjiD,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c5,4zjiD,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -125.3295 vs -125.3295; solv 101.5844 vs 101.5844
+NVS_c5,4zjiD,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-23.75
+NVS_c5,4zjiD,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c5,4zjiD,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c5,4zjiD,G21_PB all energies finite,True,True,
+NVS_c5,4zjiD,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c5,4zjiD,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c5,4zjiD,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -125.3295 vs -125.3295; solv 132.1780 vs 132.1780
+NVS_c5,4zjiD,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,6.85
+NVS_c5,4zjjA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c5/NVS_c5_4zjjA.mol2
+NVS_c5,4zjjA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c5,4zjjA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c5,4zjjA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4641, 'lig': 46, 'rec': 4595}"
+NVS_c5,4zjjA,G5 charges: complex = receptor + ligand (and integers),True,True,com -8.0000 rec -9.0000 lig 1.0000
+NVS_c5,4zjjA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c5,4zjjA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c5,4zjjA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=55
+NVS_c5,4zjjA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,2.63
+NVS_c5,4zjjA,G9b docked pose has no close contact < 2.2 A,True,False,2.63
+NVS_c5,4zjjA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c5,4zjjA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9841.9
+NVS_c5,4zjjA,G12.1 stage 1 energy decreased,True,True,-9039.5 -> -9841.9
+NVS_c5,4zjjA,G13.1 stage 1 RMS < 5,True,True,RMS 0.020
+NVS_c5,4zjjA,G11.2 stage 2 energies finite,True,True,17 records
+NVS_c5,4zjjA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10061.0
+NVS_c5,4zjjA,G12.2 stage 2 energy decreased,True,True,-9930.5 -> -10061.0
+NVS_c5,4zjjA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c5,4zjjA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c5,4zjjA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.095
+NVS_c5,4zjjA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.24 shift 0.05
+NVS_c5,4zjjA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.24
+NVS_c5,4zjjA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.07
+NVS_c5,4zjjA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c5,4zjjA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c5,4zjjA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c5,4zjjA,G21_GB all energies finite,True,True,
+NVS_c5,4zjjA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c5,4zjjA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c5,4zjjA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -185.4704 vs -185.4704; solv 135.2044 vs 135.2044
+NVS_c5,4zjjA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-50.27
+NVS_c5,4zjjA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c5,4zjjA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c5,4zjjA,G21_PB all energies finite,True,True,
+NVS_c5,4zjjA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c5,4zjjA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c5,4zjjA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -185.4704 vs -185.4704; solv 194.8320 vs 194.8320
+NVS_c5,4zjjA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,9.36
+NVS_c5,4zloA,G1 inputs exist,True,True,/root/work_ctrl/ligands/NVS_c5/NVS_c5_4zloA.mol2
+NVS_c5,4zloA,G2 tleap produced topologies,True,True,com.prmtop/lig.prmtop
+NVS_c5,4zloA,G3 tleap log has no errors/missing parameters/added atoms,True,True,[]
+NVS_c5,4zloA,G4 atoms complex = receptor + ligand,True,True,"{'com': 4690, 'lig': 46, 'rec': 4644}"
+NVS_c5,4zloA,G5 charges: complex = receptor + ligand (and integers),True,True,com -7.0000 rec -8.0000 lig 1.0000
+NVS_c5,4zloA,G6 ligand charge equals docked-state net charge,True,True,1.0000 vs 1
+NVS_c5,4zloA,G7 first atoms of complex topology = receptor topology,True,True,
+NVS_c5,4zloA,G8 ligand is in contact with the receptor (>=10 receptor heavy atoms within 4.5 A; frame errors give ~0),True,True,n=50
+NVS_c5,4zloA,G9 no severe heavy-atom overlap in docked pose (min distance >= 1.5 A),True,True,3.00
+NVS_c5,4zloA,G9b docked pose has no close contact < 2.2 A,True,False,3.00
+NVS_c5,4zloA,G11.1 stage 1 energies finite,True,True,7 records
+NVS_c5,4zloA,G11b.1 stage 1 no energy collapse (all records > -30000 kcal/mol),True,True,min -9820.2
+NVS_c5,4zloA,G12.1 stage 1 energy decreased,True,True,-8987.5 -> -9820.2
+NVS_c5,4zloA,G13.1 stage 1 RMS < 5,True,True,RMS 0.019
+NVS_c5,4zloA,G11.2 stage 2 energies finite,True,True,16 records
+NVS_c5,4zloA,G11b.2 stage 2 no energy collapse (all records > -30000 kcal/mol),True,True,min -10083.0
+NVS_c5,4zloA,G12.2 stage 2 energy decreased,True,True,-9917.1 -> -10083.0
+NVS_c5,4zloA,G13.2 stage 2 gradient converged (RMS < 0.5 kcal/mol/A),True,False,RMS 0.050
+NVS_c5,4zloA,G14 no NaN/inf in relaxed coordinates,True,True,
+NVS_c5,4zloA,G15 backbone moved < 0.8 A RMSD (restrained),True,True,0.097
+NVS_c5,4zloA,"G16 ligand stayed in the pocket (heavy-atom RMSD < 2.5 A, centroid shift < 2.0 A)",True,True,rmsd 0.33 shift 0.18
+NVS_c5,4zloA,G16b ligand heavy-atom RMSD < 1.5 A (warning only),True,False,0.33
+NVS_c5,4zloA,G17 no heavy-atom clash after relaxation (min distance >= 2.2 A),True,True,3.17
+NVS_c5,4zloA,G18 relaxed structure converted to a 1-frame trajectory,True,True,
+NVS_c5,4zloA,G19 MMPBSA.py (GB) finished,True,True,
+NVS_c5,4zloA,G20_GB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c5,4zloA,G21_GB all energies finite,True,True,
+NVS_c5,4zloA,G22_GB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c5,4zloA,"G23_GB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c5,4zloA,G24_GB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -196.3214 vs -196.3214; solv 163.8780 vs 163.8780
+NVS_c5,4zloA,G25_GB |delta TOTAL| < 500 kcal/mol (sanity),True,True,-32.44
+NVS_c5,4zloA,G19b MMPBSA.py (PB) finished,True,False,
+NVS_c5,4zloA,G20_PB energy file has complex/receptor/ligand/delta blocks,True,True,"['complex', 'receptor', 'ligand', 'delta']"
+NVS_c5,4zloA,G21_PB all energies finite,True,True,
+NVS_c5,4zloA,G22_PB each delta term = complex - receptor - ligand (max |diff| < 0.01),True,True,0.00e+00
+NVS_c5,4zloA,"G23_PB bonded terms cancel in single-trajectory delta (max |dBOND,dANGLE,dDIHED,d1-4VDW| < 0.01)",True,True,1.00e-04
+NVS_c5,4zloA,G24_PB delta G gas / solv / total are the sums of their components (< 0.01),True,True,gas -196.3214 vs -196.3214; solv 225.7303 vs 225.7303
+NVS_c5,4zloA,G25_PB |delta TOTAL| < 500 kcal/mol (sanity),True,True,29.41

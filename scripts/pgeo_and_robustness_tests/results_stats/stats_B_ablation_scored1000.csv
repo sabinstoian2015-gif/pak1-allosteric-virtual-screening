@@ -1,0 +1,15 @@
+variant,top200_shared_with_V3,chance_expected,spearman_over_1000_with_V3,ties_at_200th
+"V3 full: min(dock,cont,geo,gbsa)",200,40.0,1.0,1
+"drop gbsa (= V2: min(dock,cont,geo))",153,40.0,0.885,52
+"drop geo: min(dock,cont,gbsa)",109,40.0,0.763,1
+"drop cont: min(dock,geo,gbsa)",164,40.0,0.822,32
+"drop dock: min(cont,geo,gbsa)",163,40.0,0.919,53
+"docking + PLIP only: min(dock,cont)",73,40.0,0.577,110
+"docking + PLIP + gbsa: min(dock,cont,gbsa)",109,40.0,0.763,1
+docking only,55,40.0,0.246,1
+PLIP contacts only,71,40.0,0.462,104
+Pgeo only,96,40.0,0.571,7
+MM-GBSA only,70,40.0,0.312,1
+mean of the 4 axes,139,40.0,0.698,1
+geometric mean of the 4 axes,145,40.0,0.743,1
+min4 with Pgeo re-percentiled (uniform) [pre-declared 'balanced'],144,40.0,0.956,6

@@ -1,0 +1,7 @@
+descriptor,population,n_distinct_values,mean,sd,min,median,max,most_common_value,share_at_most_common_value
+geo_mean_cons5,"Tier 1 (n=5,011)",16,3.726,0.594,1.25,3.75,5.0,3.75,0.178
+geo_in_pocket_nrec,"Tier 1 (n=5,011)",5,2.803,1.222,0.0,3.0,4.0,4.0,0.389
+geo_anchor_nrec,"Tier 1 (n=5,011)",5,0.353,0.638,0.0,0.0,4.0,0.0,0.724
+pose_agree_2A,"Tier 1 (n=5,011)",4,1.575,0.7,1.0,1.0,4.0,1.0,0.526
+plip_contacts_mean8,"Tier 1 (n=5,011)",17,1.973,0.643,0.0,2.0,4.0,2.0,0.154
+plip_cons5_mean,"Tier 1 (n=5,011)",15,1.427,0.543,0.0,1.5,3.5,1.25,0.183

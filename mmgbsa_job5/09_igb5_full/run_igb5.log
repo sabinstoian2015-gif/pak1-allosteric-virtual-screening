@@ -1,0 +1,21 @@
+[09:22:47] igb5 start
+todo: 4096
+[12:10:10] igb5 main pass done
+retry list: 0
+tag main_igb5: 4096 complexes, 4096 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 1024 of 1024
+failed gates:
+warnings (soft gates):
+    outliers beyond 4 SD (0): []
+  4zjjA: n=1024 min -68.6 Q1 -44.9 median -39.9 Q3 -34.7 max -16.8
+    outliers beyond 4 SD (0): []
+
+by net charge of the ligand (mean GB delta TOTAL, kcal/mol; compare only within a class):
+  charge -1: n=140 mean -30.9 SD 7.5
+  charge  0: n=3904 mean -36.6 SD 7.6
+  charge  1: n=52 mean -37.5 SD 10.2
+[12:10:22] IGB5_MAIN_COLLECTED
+tag main_igb5: 24 complexes, 24 passed all hard gates, 0 failed
+ligands with GB deltaG on all 4 receptors: 6 of 6
+failed gates:
+[12:13:18] IGB5_ALL_DONE

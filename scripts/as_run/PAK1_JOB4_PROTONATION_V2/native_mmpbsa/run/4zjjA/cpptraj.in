@@ -1,0 +1,5 @@
+parm cplx.prmtop
+trajin min.rst7
+trajout min.nc netcdf
+run
+quit

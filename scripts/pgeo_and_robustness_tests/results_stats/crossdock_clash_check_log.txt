@@ -1,0 +1,47 @@
+Alignment A = cross-docking script's pocket-Calpha fit (receptor's own frame); alignment B = pipeline global fit onto 4zloA
+Check of the reimplementation against crossdock_log.txt ('superposition quality'): expected 4OQ chain B/4zloA 52 res 3.59 A; 4OR/4zloA 60 res 3.38 A; 4OQ chain D/4zloA 47 res 2.68 A
+
+ligand                 recept  n_res  fit_RMSD   A: min heavy    A: min all   A: <2.0  B: min heavy
+4PV (cpd 1)            4zloA      39      0.07           3.07          2.80         0          3.07
+4PV (cpd 1)            4zjiA      39      0.66           1.58          1.01         2          1.56
+4PV (cpd 1)            4zjiD      39      0.58           2.80          2.66         0          2.46
+4PV (cpd 1)            4zjjA      39      0.75           1.48          1.48         1          2.01
+4OQ chain B (cpd 11)   4zloA      52      3.59           1.77          1.77         3          1.28
+4OQ chain B (cpd 11)   4zjiA      52      0.06           2.62          2.59         0          2.61
+4OQ chain B (cpd 11)   4zjiD      52      1.92           1.53          1.53         1          1.87
+4OQ chain B (cpd 11)   4zjjA      52      0.33           1.94          1.94         1          1.99
+4OQ chain D (cpd 11)   4zloA      47      2.68           2.61          2.25         0          2.97
+4OQ chain D (cpd 11)   4zjiA      47      1.18           1.71          1.29         2          1.16
+4OQ chain D (cpd 11)   4zjiD      47      0.20           2.79          2.62         0          2.79
+4OQ chain D (cpd 11)   4zjjA      47      1.23           1.29          1.29         1           2.1
+4OR (cpd 2)            4zloA      60      3.38           0.90          0.90         3          1.37
+4OR (cpd 2)            4zjiA      60      0.36           1.58          1.58         2          1.44
+4OR (cpd 2)            4zjiD      60      1.88           0.72          0.72         4          0.98
+4OR (cpd 2)            4zjjA      60      0.08           3.12          2.66         0          3.12
+
+The three 4OQ cases named in the manuscript (4OQ B in 4zloA and 4zjiD, 4OQ D in 4zjiA):
+  4OQ chain B (cpd 11)   in 4zloA   A: heavy 1.77 A, all atoms 1.77 A | B: 1.28 A
+  4OQ chain B (cpd 11)   in 4zjiD   A: heavy 1.53 A, all atoms 1.53 A | B: 1.87 A
+  4OQ chain D (cpd 11)   in 4zjiA   A: heavy 1.71 A, all atoms 1.29 A | B: 1.16 A
+  range A (heavy atoms): 1.53-1.77 A | range A (all receptor atoms): 1.29-1.77 A | range B: 1.16-1.87 A
+
+Steric overlap volume (A3) of the crystal ligand with the receptor, cross-dock frame (alignment A), heavy atoms, Bondi radii, 0.5 A grid (same measure as pocket_volume.py)
+ligand                 recept   RMSD(A) overlap A3  outcome
+4PV (cpd 1)            4zjiA       3.14       21.9     FAIL
+4PV (cpd 1)            4zjiD       0.53        0.5  success
+4PV (cpd 1)            4zjjA       1.19       11.0  success
+4OQ chain B (cpd 11)   4zloA       6.16       16.2     FAIL
+4OQ chain B (cpd 11)   4zjiD      10.59       23.6     FAIL
+4OQ chain B (cpd 11)   4zjjA       0.44        5.2  success
+4OQ chain D (cpd 11)   4zloA       0.68        3.1  success
+4OQ chain D (cpd 11)   4zjiA       3.22       20.6     FAIL
+4OQ chain D (cpd 11)   4zjjA       0.96       15.4  success
+4OR (cpd 2)            4zloA       5.82       26.9     FAIL
+4OR (cpd 2)            4zjiA       0.91       10.0  success
+4OR (cpd 2)            4zjiD       5.13       38.0     FAIL
+cognate pairs (self-fit), overlap A3: 0.4, 0.8, 0.9, 0.1
+
+failures (n=6): 16.2, 20.6, 21.9, 23.6, 26.9, 38.0
+successes (n=6): 0.5, 3.1, 5.2, 10.0, 11.0, 15.4
+separation in the cross-dock frame: lowest failure 16.2 A3 vs highest success 15.4 A3 -> PERFECT
+exact Mann-Whitney two-sided p = 0.0022 | Spearman(overlap, RMSD) over the 12 pairs = 0.85

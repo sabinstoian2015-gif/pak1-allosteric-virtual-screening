@@ -1,0 +1,10 @@
+variant,sd_of_geometric_axis,stage1_top200_shared_with_current,limiting_axis_in_top200_docking,limiting_contacts,limiting_geometry,spearman_with_current_P_geo
+current P_geo (mean of four percentiles),0.156,200,20,10,170,1.0
+"P_geo re-percentiled (uniform, ""balanced"")",0.289,159,59,71,70,1.0
+without the Glu315-anchor descriptor (three terms),0.2,151,55,26,119,0.935
+without the core-residue-coverage descriptor (three terms),0.159,115,29,46,125,0.895
+without the pocket-occupancy descriptor (three terms),0.15,130,28,46,126,0.908
+without the cross-receptor agreement descriptor (three terms),0.172,142,37,37,126,0.914
+occupancy + agreement only (two terms),0.223,135,37,13,150,0.818
+"occupancy + agreement only, re-percentiled",0.286,134,67,66,67,0.818
+cross-receptor agreement only,0.257,115,18,23,159,0.592

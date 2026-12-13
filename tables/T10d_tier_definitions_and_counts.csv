@@ -1,0 +1,4 @@
+tier,definition,n,CLEAN,CAUTION,HIGH_RISK,MW_gt_500,protonation_likely_wrong
+1,"MW <= 500 Da, verdict not HIGH_RISK, no unresolved protonation warning; eligible for ranking",5011,3574,1437,0,0,0
+2,borderline protonation assignment; docked but not eligible for the primary ranking (20 of them were re-docked after the protonation-rule update),635,414,221,0,0,0
+3,"verdict HIGH_RISK, or MW > 500 Da, or an implausible formal charge (protonation likely wrong); excluded from prioritization (4 of them were re-docked after the protonation-rule update)",1350,135,102,1113,252,37

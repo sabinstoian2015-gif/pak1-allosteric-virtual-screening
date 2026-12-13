@@ -1,0 +1,9 @@
+ranking,definition,shared_with_final_top200,percent_of_final_top200,expected_by_chance,hypergeometric_p_ge_observed,compounds_tied_at_200th_value,overlap_range_over_tie_orders,final_top200_inside_baseline_top500
+Raw Vina score (most favorable of the four receptors),"docking alone, no correction",28,14.0,8.0,3.32e-09,2,28-28,64
+Best per-receptor Z-score (no size/logP correction),"docking alone, receptor-standardized",25,12.5,8.0,2.45e-07,1,25-25,67
+Size- and logP-corrected docking score (P_dock axis),"docking alone, corrected (the docking axis of the workflow)",29,14.5,8.0,7.22e-10,1,29-29,69
+Interaction contacts alone (P_contact axis),PLIP contacts alone,42,21.0,8.0,3.91e-20,125,36-44,82
+Geometric pose score alone (P_geo axis),pose descriptors alone,42,21.0,8.0,3.91e-20,33,39-43,112
+"Two axes: min(P_dock, P_contact)",docking + contacts,63,31.5,8.0,3.20e-42,1,63-63,144
+"Three-axis first-stage consensus: min(P_dock, P_contact, P_geo)","first-stage ranking before MM-GBSA (V2 score); membership taken from the pipeline rank (tie-break P_geo, P_contact, P_dock)",153,76.5,8.0,2.50e-204,52,148-154,200
+Final four-axis ranking (reference),"min(P_dock, P_contact, P_geo, P_gbsa) over the 1,000 MM-GBSA-scored compounds",200,100.0,8.0,,0,200-200,200

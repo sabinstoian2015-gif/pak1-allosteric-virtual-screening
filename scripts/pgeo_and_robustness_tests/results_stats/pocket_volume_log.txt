@@ -1,0 +1,54 @@
+=== frame / file checks
+4zloA: heavy atoms 2303 (figure_ready 2303); max |transform(native dockprep) - figure_ready| = 0.000 A
+4zjiA: heavy atoms 2245 (figure_ready 2245); max |transform(native dockprep) - figure_ready| = 0.000 A
+4zjiD: heavy atoms 2256 (figure_ready 2256); max |transform(native dockprep) - figure_ready| = 0.000 A
+4zjjA: heavy atoms 2280 (figure_ready 2280); max |transform(native dockprep) - figure_ready| = 0.000 A
+crystal ligands (heavy atoms): 4PV_A 24, 4OQ_B 26, 4OQ_D 26, 4OR_A 32
+centroid distance between superposed crystal ligands (A): 4PV_A-4OQ_B 1.62, 4PV_A-4OQ_D 0.96, 4PV_A-4OR_A 2.20, 4OQ_B-4OQ_D 0.73, 4OQ_B-4OR_A 1.59, 4OQ_D-4OR_A 1.77
+own ligand 4PV_A in 4zloA: min distance to protein heavy atom 3.07 A; atoms within 4.5 A: 24/24
+own ligand 4OQ_B in 4zjiA: min distance to protein heavy atom 2.61 A; atoms within 4.5 A: 26/26
+own ligand 4OQ_D in 4zjiD: min distance to protein heavy atom 2.79 A; atoms within 4.5 A: 26/26
+own ligand 4OR_A in 4zjjA: min distance to protein heavy atom 3.12 A; atoms within 4.5 A: 32/32
+grid (109, 107, 108), spacing 0.5 A, 1259604 points
+self-test (empty sphere in a dense C shell): p 0.0: grid 1645 A3 vs exact 1630 A3 (+0.9%); p 0.5: grid 1330 A3 vs exact 1317 A3 (+1.0%)
+4zloA: done
+4zjiA: done
+4zjiD: done
+4zjjA: done
+
+=== MAIN SETTING (probe 0.5 A, burial >= 0.80, Rcav 8 A, Runion 5 A)
+receptor  own crystal ligand (heavy atoms)  own cavity A3  union-region A3
+4zloA   4PV_A  (24)                  1176          1008
+4zjiA   4OQ_B  (26)                  1297          1016
+4zjiD   4OQ_D  (26)                   978           804
+4zjjA   4OR_A  (32)                  1557          1039
+own cavity: range 978-1557 A3, (max-min)/mean 46.3%, CV 19.4%
+union region: range 804-1039 A3, (max-min)/mean 24.3%, CV 11.3%
+
+sensitivity grid (27 settings): own-cavity (max-min)/mean 23.4-80.0% (median 44.7%); union-region 12.8-53.9% (median 29.3%)
+rank order of own-cavity volume (smallest -> largest) across the grid: 4zjiD < 4zloA < 4zjiA < 4zjjA: 11x; 4zloA < 4zjiD < 4zjiA < 4zjjA: 10x; 4zjiD < 4zjiA < 4zjjA < 4zloA: 3x; 4zjiD < 4zjiA < 4zloA < 4zjjA: 2x
+  probe 0.0: own cavity 4zloA 1948, 4zjiA 2456, 4zjiD 2092, 4zjjA 3114  -> spread 48.5%
+  probe 0.5: own cavity 4zloA 1176, 4zjiA 1297, 4zjiD 978, 4zjjA 1557  -> spread 46.3%
+  probe 1.0: own cavity 4zloA 694, 4zjiA 672, 4zjiD 441, 4zjjA 680  -> spread 40.8%
+  burial 0.70: own cavity 4zloA 1391, 4zjiA 1369, 4zjiD 1185, 4zjjA 1625  -> spread 31.6%
+  burial 0.80: own cavity 4zloA 1176, 4zjiA 1297, 4zjiD 978, 4zjjA 1557  -> spread 46.3%
+  burial 0.90: own cavity 4zloA 920, 4zjiA 997, 4zjiD 835, 4zjjA 1397  -> spread 54.2%
+  Rcav 6: own cavity 4zloA 790, 4zjiA 933, 4zjiD 710, 4zjjA 1102  -> spread 44.4%
+  Rcav 8: own cavity 4zloA 1176, 4zjiA 1297, 4zjiD 978, 4zjjA 1557  -> spread 46.3%
+  Rcav 10: own cavity 4zloA 1618, 4zjiA 1778, 4zjiD 1307, 4zjjA 2064  -> spread 44.7%
+
+cavity shape overlap (Jaccard of the own-cavity grids, main setting):
+          4zloA   4zjiA   4zjiD   4zjjA 
+4zloA       1.00    0.43    0.46    0.36
+4zjiA       0.43    1.00    0.47    0.59
+4zjiD       0.46    0.47    1.00    0.42
+4zjjA       0.36    0.59    0.42    1.00
+
+steric overlap volume (A3) of each superposed crystal ligand with each receptor (heavy atoms, Bondi radii); min heavy-atom distance in brackets
+ligand \ receptor              4zloA             4zjiA             4zjiD             4zjjA
+4PV_A  (4zloA)             0.5 (3.07 A)    30.2 (1.56 A)     4.0 (2.46 A)    12.0 (2.01 A)
+4OQ_B  (4zjiA)            14.0 (1.28 A)     0.9 (2.61 A)    15.5 (1.87 A)     5.0 (1.99 A)
+4OQ_D  (4zjiD)             0.9 (2.97 A)    21.6 (1.16 A)     1.1 (2.79 A)     5.8 (2.10 A)
+4OR_A  (4zjjA)            26.8 (1.37 A)    11.1 (1.44 A)    37.2 (0.98 A)     0.1 (3.12 A)
+
+4zjiD with the untruncated Gln413 (Dock Prep model before the Gln413Ala change), main setting: own cavity 924 A3 (truncated model: 978 A3), union region 751 A3 (804)

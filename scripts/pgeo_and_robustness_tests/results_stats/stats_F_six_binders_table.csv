@@ -1,0 +1,7 @@
+ligand,ic50_nM,pIC50,n_heavy,consensus_rank_clean_central_crystalinput,p_dock_mid_crystalinput,p_cont_mid_crystalinput,p_geo_mid_crystalinput,p_cons_mid_crystalinput,dockZ_rank_independent,dockZ_rank_independent_noOwnRec,dockZ_rank_crystalinput,dockZ_rank_crystalinput_noOwnRec,S_all_logP3.6,S_noncognate_logP3.6,p_within_all_logP3.6,p_within_noncognate_logP3.6
+c1,12000.0,4.9208,24,1,1.0,0.9705,0.9205,0.918,896,739,8,4,2.0621,1.5996,0.9091,0.9091
+c11,323.0,6.4908,26,644,0.9875,0.881,0.5385,0.5385,3130,2411,378,2943,2.5377,1.7312,1.0,0.9091
+c13,190.0,6.7212,32,132,1.0,0.9705,0.6985,0.6985,99,87,2,3003,2.674,2.204,0.9989,0.9989
+c2,18.0,7.7447,32,3,1.0,0.9375,0.8485,0.846,173,150,1,1611,2.5047,2.0451,0.9989,0.9968
+c3,5.2,8.284,33,3,1.0,0.9375,0.864,0.856,748,628,1,1272,2.2329,1.8018,0.9989,0.9936
+c5,900.0,6.0458,25,854,0.9975,0.523,0.8155,0.523,2076,1397,184,2574,1.1311,1.7431,0.8182,0.9091

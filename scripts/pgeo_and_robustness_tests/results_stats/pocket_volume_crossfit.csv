@@ -1,0 +1,17 @@
+ligand,own_receptor,receptor,overlap_A3,min_heavy_atom_distance_A
+4PV_A,4zloA,4zloA,0.50,3.07
+4PV_A,4zloA,4zjiA,30.25,1.56
+4PV_A,4zloA,4zjiD,4.00,2.46
+4PV_A,4zloA,4zjjA,12.00,2.01
+4OQ_B,4zjiA,4zloA,14.00,1.28
+4OQ_B,4zjiA,4zjiA,0.88,2.61
+4OQ_B,4zjiA,4zjiD,15.50,1.87
+4OQ_B,4zjiA,4zjjA,5.00,1.99
+4OQ_D,4zjiD,4zloA,0.88,2.97
+4OQ_D,4zjiD,4zjiA,21.62,1.16
+4OQ_D,4zjiD,4zjiD,1.12,2.79
+4OQ_D,4zjiD,4zjjA,5.75,2.10
+4OR_A,4zjjA,4zloA,26.75,1.37
+4OR_A,4zjjA,4zjiA,11.12,1.44
+4OR_A,4zjjA,4zjiD,37.25,0.98
+4OR_A,4zjjA,4zjjA,0.12,3.12

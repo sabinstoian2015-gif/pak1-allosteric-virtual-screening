@@ -1,0 +1,10 @@
+set,n,mean_heavy_atoms,mean_MW,mean_logP_WildmanCrippen,pct_aggregator_risk_flag,pct_CAUTION,pct_CLEAN
+"Tier 1 background (n=5,011)",5011,26.8,394.5,3.7,13.3,28.7,71.3
+top 200: Raw Vina score (most favorable of the four receptors),200,31.04,435.0,4.34,26.0,39.0,61.0
+top 200: Best per-receptor Z-score (no size/logP correction),200,30.72,434.6,4.35,26.0,39.5,60.5
+top 200: Size- and logP-corrected docking score (P_dock axis),200,26.94,386.4,3.81,14.0,31.5,68.5
+top 200: Interaction contacts alone (P_contact axis),200,28.81,415.2,4.0,19.0,42.0,58.0
+top 200: Geometric pose score alone (P_geo axis),200,26.22,384.2,3.71,14.5,28.5,71.5
+"top 200: Two axes: min(P_dock, P_contact)",200,27.94,396.6,3.98,22.0,41.5,58.5
+"top 200: Three-axis first-stage consensus: min(P_dock, P_contact, P_geo)",200,27.01,384.3,3.94,24.0,41.0,59.0
+final four-axis top 200,200,26.75,385.1,3.89,19.0,34.5,65.5

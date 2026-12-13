@@ -1,0 +1,28 @@
+# environment record 2026-10-15T06:02:53Z
+Linux d3e9ab380092 5.15.0-185-generic #195-Ubuntu SMP Fri Jun 19 17:11:50 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+name, driver_version, compute_cap, memory.total [MiB]
+NVIDIA GeForce RTX 4060 Ti, 595.71.05, 8.9, 16380 MiB
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 3.28.3
+
+## Amber
+
+  Error opening unit    5: File "mdin" is missing or unreadable                
+MMPBSA.py 14.0
+-I: Adding /root/amber/ambertools26/dat/leap/prep to search path.
+-I: Adding /root/amber/ambertools26/dat/leap/lib to search path.
+[34m                          gaff2[0m: for gaff2 (beta-version)
+STOP PMEMD Terminated Abnormally!
+amber.python elsize gwh pcmresp pmemd pmemd.cuda pmemd.cuda_DPFP pmemd.cuda_SPFP pmemd.decomp resp sgldinfo.sh sgldwt.sh tinker_to_amber 
+## python
+3.12.3 rdkit 2026.09.1 numpy 2.5.4
+parmed 0+unknown numpy 1.26.4 scipy 1.17.1
+
+## pmemd cmake flags
+cmake /root/src/ambertools26_src -Wno-dev -DCMAKE_INSTALL_PREFIX=/root/amber/ambertools26 -DCOMPILER=GNU -DMPI=FALSE -DCUDA=FALSE -DINSTALL_TESTS=TRUE -DDOWNLOAD_MINICONDA=TRUE > cmake.log 2>&1 || { echo AT_CMAKE_FAIL; exit 1; }
+cmake /root/src/pmemd26_src -Wno-dev -DCMAKE_INSTALL_PREFIX=/root/amber/pmemd26 -DCOMPILER=GNU -DMPI=FALSE -DCUDA=TRUE -DPGM=FALSE -DINSTALL_TESTS=TRUE -DDOWNLOAD_MINICONDA=FALSE -DBUILD_PYTHON=FALSE -DBUILD_PERL=FALSE -DBUILD_GUI=FALSE -DPMEMD_ONLY=TRUE -DCHECK_UPDATES=FALSE > cmake.log 2>&1 || { echo PM_CMAKE_FAIL; exit 1; }

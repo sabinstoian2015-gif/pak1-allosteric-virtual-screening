@@ -1,0 +1,5 @@
+receptor,n,spearman_HA_vs_minus_dG_raw,spearman_HA_vs_residual,spearman_logP_vs_minus_dG_raw,spearman_logP_vs_residual
+4zloA,870,0.496,-0.008,0.378,-0.019
+4zjiA,900,0.569,-0.014,0.327,-0.009
+4zjiD,848,0.538,-0.031,0.344,-0.003
+4zjjA,973,0.664,0.011,0.314,-0.002

@@ -1,0 +1,4 @@
+population,n,RDKit_Wildman_Crippen_parent_mean_SD,median,share_logP_le_5_pct,RDKit_Crippen_docked_state_mean_SD,DataWarrior_mean_SD_reported_in_manuscript_(not_recomputable_here)
+"library (6,996)",6996,3.75 +- 1.13,3.78,85.3,3.67 +- 1.21,3.14 +- 1.17 (Table 1; 95.2% <= 5)
+"Tier 1 (5,011)",5011,3.70 +- 1.14,3.74,86.3,3.66 +- 1.19,not reported
+final top 200,200,3.89 +- 1.15,3.94,80.5,3.85 +- 1.24,"3.34 (Section 3.5, mean)"

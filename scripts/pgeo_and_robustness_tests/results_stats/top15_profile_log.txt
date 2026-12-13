@@ -1,0 +1,57 @@
+mw             min  338.36  median  406.91  max  477.36
+logP           min    1.63  median    3.95  max    5.78
+n_heavy_atoms  min   23.00  median   29.00  max   33.00
+hbd            min    0.00  median    1.00  max    3.00
+hba            min    1.00  median    3.00  max    6.00
+tpsa           min   41.57  median   61.02  max  118.11
+rotb           min    2.00  median    5.00  max    8.00
+fsp3           min    0.09  median    0.22  max    0.39
+narom          min    1.00  median    3.00  max    4.00
+stereo         min    0.00  median    0.00  max    4.00
+scored-1000 medians: heavy 27.0  mw 393.195  logP 3.92
+
+pairwise Tanimoto (Morgan r2) among the 15: median 0.16 mean 0.17 max 0.53  n pairs>=0.4: 3  >=0.3: 3
+top pairs: [(np.float64(0.53), 'L774-0406', 'L774-0221'), (np.float64(0.49), 'L775-0976', 'L774-0221'), (np.float64(0.44), 'L775-0976', 'L774-0406'), (np.float64(0.26), 'E018-1502', 'D380-0012'), (np.float64(0.24), 'K781-9117', '2169-0049'), (np.float64(0.24), 'D451-1422', 'G864-0144')]
+max Tanimoto of each top-15 compound to the six reference inhibitors: {'D451-1422': np.float64(0.15), 'P806-0768': np.float64(0.22), 'K781-9117': np.float64(0.16), 'K978-0113': np.float64(0.15), 'F850-0025': np.float64(0.17), 'E018-1502': np.float64(0.11), '2169-0049': np.float64(0.16), 'D380-0012': np.float64(0.1), 'L775-0976': np.float64(0.2), 'F383-0210': np.float64(0.15), 'D063-1114': np.float64(0.12), 'G864-0144': np.float64(0.12), 'L774-0406': np.float64(0.16), 'L874-0053': np.float64(0.13), 'L774-0221': np.float64(0.14)}
+overall max 0.22 median 0.15
+reference compounds matching the dibenzodiazepine SMARTS: ['compound_1', 'compound_5', 'compound_11', 'compound_13', 'compound_2', 'compound_3']
+top-15 matching dibenzodiazepine SMARTS: []
+
+distinct Murcko scaffolds: 15 of 15; repeated: {}
+distinct generic scaffolds: 15
+tetrahydropyrazolo[4,3-c]pyridine (N-Me, 3-CH2O) core: ['L775-0976', 'L774-0406', 'L774-0221']
+aryl sulfonamide N-H: ['K781-9117', 'F383-0210']
+aryl halide                                 9/15  ['D451-1422', 'P806-0768', 'K781-9117', 'F850-0025', '2169-0049', 'D380-0012', 'L775-0976', 'L774-0406', 'L874-0053']
+amide/urea C(=O)N                          15/15  
+secondary amide/urea N-H                   11/15  
+urea                                        2/15  ['D451-1422', 'L775-0976']
+sulfonamide                                 2/15  ['K781-9117', 'F383-0210']
+aromatic N-H                                5/15  ['D451-1422', 'P806-0768', 'E018-1502', 'D380-0012', 'G864-0144']
+imide                                       2/15  ['K978-0113', 'F383-0210']
+anilide (Ar-NH-C=O)                         7/15  ['D451-1422', 'K781-9117', 'K978-0113', '2169-0049', 'L775-0976', 'G864-0144', 'L874-0053']
+ether/thioether linker C-O-C or C-S-C       8/15  ['F850-0025', 'E018-1502', 'L775-0976', 'D063-1114', 'G864-0144', 'L774-0406', 'L874-0053', 'L774-0221']
+halogens: {'D451-1422': ['Cl'], 'P806-0768': ['F'], 'K781-9117': ['Br', 'F'], 'K978-0113': [], 'F850-0025': ['Cl'], 'E018-1502': [], '2169-0049': ['Cl'], 'D380-0012': ['Br'], 'L775-0976': ['F'], 'F383-0210': [], 'D063-1114': [], 'G864-0144': [], 'L774-0406': ['F'], 'L874-0053': ['Br'], 'L774-0221': []}
+
+displayed-pose contacts with the 8 reference residues (n of 15): {'Lys299': 8, 'Glu315': 6, 'Met319': 8, 'Val328': 8, 'Met344': 0, 'Thr406': 0, 'Asp407': 12, 'Phe408': 2}
+Glu315 hbond/saltbridge: ['E018-1502', '2169-0049', 'G864-0144'] | Lys299 contact: 8 | Glu315 contact: 6 | Thr406: 0
+plip_n_key_residues_pose range 2 5 median 3.0
+plip_contacts_mean8 range 2.5 3.75 median 2.75 | max8 range 3 5
+
+best raw Vina range -10.299 -8.925 median -9.79 | best receptor counts {'4zjiA': np.int64(7), '4zjiD': np.int64(4), '4zjjA': np.int64(4)}
+dG mean4 range -43.113 -32.102 median -38.4
+p_gbsa_within_class range 0.57 0.94 median 0.77
+gbsa receptors used: {4.0: np.int64(14), 3.0: np.int64(1)}
+geo_in_pocket_nrec: {4: np.int64(14), 3: np.int64(1)} | pose_agree_2A: {2: np.int64(10), 3: np.int64(5)} | anchor_nrec: {1: np.int64(9), 0: np.int64(4), 2: np.int64(2)}
+pose centroid dist range 0.27 2.19 | coverage range 0.5 1.0
+p_cons_V3 range 0.771 0.831 | limiting axes: {'pose': np.int64(8), 'contacts': np.int64(3), 'docking': np.int64(3), 'mmgbsa': np.int64(1)}
+p_dock range 0.774 0.977 median 0.869
+p_cont range 0.793 0.997 median 0.881
+p_geo range 0.771 0.864 median 0.816
+p_gbsa range 0.787 0.972 median 0.886
+rank_consensus_clean (V2 rank): [3.0, 4.0, 5.0, 7.0, 8.0, 9.0, 10.0, 12.0, 15.0, 2.0, 18.0, 19.0, 20.0, 21.0, 22.0] | V2->V3 change: [2.0, 2.0, 2.0, 3.0, 3.0, 3.0, 3.0, 4.0, 6.0, -8.0, 7.0, 7.0, 7.0, 7.0, 7.0]
+V3 rank bands: {'A 1-50': np.int64(15)}
+flags: aggregator ['E018-1502', '2169-0049', 'D380-0012'] | brenk ['K978-0113', 'F383-0210'] | thiol_reactive [] | adpglo CAUTION ['K978-0113', 'E018-1502', '2169-0049', 'D380-0012', 'F383-0210', 'D063-1114'] | CLEAN 9
+logP of aggregator-flagged: {'E018-1502': 5.56, '2169-0049': 5.78, 'D380-0012': 5.49} | top logP: [['2169-0049', 5.78], ['E018-1502', 5.56], ['D380-0012', 5.49], ['F850-0025', 4.81]]
+vendor prefixes: Counter({'L774': 2, 'D451': 1, 'P806': 1, 'K781': 1, 'K978': 1, 'F850': 1, 'E018': 1, '2169': 1, 'D380': 1, 'L775': 1, 'F383': 1, 'D063': 1, 'G864': 1, 'L874': 1})
+plan_cohort: {'C': np.int64(14), 'none': np.int64(1)}
+f200 range 0.751 1.0 | f50 range 0.195 0.98

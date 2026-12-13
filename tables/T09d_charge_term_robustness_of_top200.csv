@@ -1,0 +1,7 @@
+variant,shared_with_primary_top200,anionic_in_top200,neutral_in_top200,cationic_in_top200,anionic_in_both,cationic_in_both
+primary,200,6,191,3,6,3
+"EXTRA: heavy atoms + logP only (charge terms dropped, class-wise percentiles kept)",198,6,191,3,6,3
+EXTRA: heavy atoms + logP only AND one percentile for all classes,195,3,193,4,3,3
+G04: heavy atoms + charge (logP dropped),186,5,192,3,5,3
+G05: heavy atoms only,186,5,192,3,5,3
+G08: one percentile for all charge classes,199,6,191,3,6,3

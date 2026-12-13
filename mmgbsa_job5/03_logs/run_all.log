@@ -1,0 +1,9 @@
+[01:30:58] step1 ligand prep
+SUMMARY: 1024 ligands, 4096 poses, 0 FAIL
+[01:31:05] step2 AM1-BCC / GAFF2 (1024 ligands)
+1019
+param failures: 0
+[02:52:58] step3 complexes (GB)
+4096
+[05:39:52] DONE
+ALL_DONE

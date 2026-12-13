@@ -1,0 +1,16 @@
+==============================
+*** Open Babel Warning  in PerceiveBondOrders
+  Failed to kekulize aromatic bonds in OBMol::PerceiveBondOrders (title is /root/molgpka/redock/raw16/4zloA_4PV_crystal.pdb)
+
+4zloA: 24 crystal ligand atoms from 4ZLO.pdb chain A (4PV); torsions in PDBQT: ['TORSDOF 1']
+4zjiA: 26 crystal ligand atoms from 4ZJI.pdb chain B (4OQ); torsions in PDBQT: ['TORSDOF 1']
+4zjiD: 26 crystal ligand atoms from 4ZJI.pdb chain D (4OQ); torsions in PDBQT: ['TORSDOF 1']
+4zjjA: 32 crystal ligand atoms from 4ZJJ.pdb chain A (4OR); torsions in PDBQT: ['TORSDOF 3']
+4zloA unidock exit 0
+4zjiA unidock exit 0
+4zjiD unidock exit 0
+4zjjA unidock exit 0
+RESULT 4zloA (4PV, crystal chain A): top-ranked pose score -9.66 kcal/mol, RMSD 0.18 A | 2 modes, best RMSD 0.18 A (mode 1) | all: 0.2 5.3
+RESULT 4zjiA (4OQ, crystal chain B): top-ranked pose score -10.49 kcal/mol, RMSD 0.28 A | 2 modes, best RMSD 0.28 A (mode 1) | all: 0.3 11.1
+RESULT 4zjiD (4OQ, crystal chain D): top-ranked pose score -10.89 kcal/mol, RMSD 0.31 A | 1 modes, best RMSD 0.31 A (mode 1) | all: 0.3
+RESULT 4zjjA (4OR, crystal chain A): top-ranked pose score -12.36 kcal/mol, RMSD 0.24 A | 1 modes, best RMSD 0.24 A (mode 1) | all: 0.2

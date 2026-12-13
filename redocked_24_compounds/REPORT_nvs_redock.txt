@@ -1,0 +1,77 @@
+NOVARTIS SIX (NVS) - V2 PROTONATION AND REDOCK, JOB 4 SETTINGS
+================================================================
+Run 2026-10-14. Instance: 4 x RTX 3060 (GPU idle check passed before use). Compounds: compound_1, _5, _11, _13, _2, _3
+(Karpov 2015; IC50 12,000 / 900 / 323 / 190 / 18 / 5.2 nM on DEPHOSPHORYLATED PAK1).
+
+1. METHOD
+---------
+Protonation : MolGpKa v2 rules (see ../REPORT_protonation_v2.txt). Control set "base" = the unchanged Job 4 rules.
+Ligand 3D   : stage3dw_coords.py on source_6.sdf (crystal-derived heavy-atom coordinates kept unchanged; hydrogens added,
+              MMFF94 relaxation of hydrogens only), stage4_pdbqt.py (Open Babel Gasteiger), check3/check4 scripts.
+Docking     : Uni-Dock v1.1.0 (sha256 8ff3c239..., identical to the Job 4 manifest), --scoring vina --exhaustiveness 16
+              --num_modes 9 --seed 42, 25 x 25 x 25 A boxes with the Job 4 centres (identical to job2_shared_config.py),
+              all four prepared receptors: 4zloA, 4zjiA, 4zjiD (Gln413Ala), 4zjjA. Receptor PDBQT hashes equal the Job 4
+              protein-QC record (7e34cc5e / 97327d59 / 567659fd / c0c1e50a). 6 ligands x 4 receptors x 2 sets = 48 dockings.
+Control     : the same 48 dockings repeated with seed 7 to measure search noise.
+Note        : dock_run.sh in the toolkit uses exhaustiveness 32 (validation). The Job 4 library run (full_docking.py) used 16; 16 was used here.
+
+2. SANITY CHECKS (all passed unless stated)
+-------------------------------------------
+Inputs
+ - receptors and Uni-Dock hashes match the Job 4 record; box centres identical in dock scripts and config.
+ - Stage 3: 16 checks, 0 FAIL, 0 WARN for both sets (heavy-atom coordinates identical to the source, H relaxation moved no
+   heavy atom, bond lengths, clashes, stereo, charge = stage-2 charge).
+ - Stage 4: 12 checks, 0 FAIL, 1 WARN (Gasteiger charges vs formal charge; informational, Vina ignores them).
+ - Rebuilt BASELINE PDBQT files are byte-identical (sha256) to the files used in the earlier six-compound run.
+ - c13, c2, c3 PDBQTs are identical between base and v2 (same state). c1, c5, c11 differ; their heavy-atom coordinate sets
+   are identical (only atom order and hydrogen placement change); donor/acceptor counts unchanged (HD 2, 1, 1).
+Docking outputs
+ - 24 of 24 pairs per set docked, exit 0 everywhere; all scores negative (-12.65 to -6.59); all poses inside the box;
+   scores sorted within every file.
+ - Reproducibility: baseline rerun vs the earlier six_dock_results (same states, same settings): max |difference| 0.068,
+   mean -0.003, 8 of 24 identical to 3 decimals.
+ - Determinism: identical inputs (c13, c2, c3) give identical scores and poses between the two sets (max difference 0.0000).
+ - Noise floor (same input, seed 7 vs 42, 48 runs): mean |score change| 0.034, max 0.216; median pose change 0.06 A,
+   but 2 of 24 runs per set moved > 2 A (c5 and c11 in 4zjiD, about 11 A) - search degeneracy, not chemistry.
+
+3. RESULTS
+----------
+3.1 Effect of the v2 protomer (c1, c5, c11 only; changes beyond noise, repeated on both seeds)
+      c5  in 4zjiA: -0.51 (seed 42), -0.51 (seed 7)       c11 in 4zjiA: -0.47, -0.49       c1 in 4zjiD: -0.27, -0.29
+    All other receptor/compound pairs change by <= 0.12 (within noise). Poses of these pairs stay within 0.15 A.
+    So v2 (charge on the piperazine amine) scores slightly better in 4zjiA and 4zjiD; poses are unchanged.
+3.2 Pose recovery in the own receptor (top pose, RMSD to the crystal ligand, element-wise matching, A)
+      c1 /4zloA 0.19-0.21   c11/4zjiA 0.22-0.28   c2 /4zjjA 0.26-0.27     (both sets, both seeds)  -> reproduced
+      c11/4zjiD  9.49 (base,42)  3.63 (v2,42)  3.63 (base,7)  9.15 (v2,7)   -> unstable, seed-dependent, not recovered
+    Reason (not proven): the c11 input coordinates are those of the 4zjiA-chain ligand (centroid 0.0 A from the 4zjiA box
+    centre), docked into the 4zjiD chain whose own crystal ligand has a different conformation. Earlier work docked the
+    4OQ(D) crystal conformer into 4zjiD and recovered it at 0.31 A with score -10.9, versus -6.6 here.
+3.3 Potency ranking (Spearman rho, n = 6, not significant)
+                         ensemble mean   best receptor   4zjjA only
+      base, seed 42         +0.37           +0.71          +0.71     (reproduces the earlier +0.37)
+      base, seed 7          +0.60           +0.71          +0.71
+      v2,   seed 42         +0.09           +0.77          +0.71
+      v2,   seed 7          +0.09           +0.77          +0.71
+    v2 does not improve potency ranking. The base ensemble-mean value swings from 0.37 to 0.60 with the seed alone,
+    which shows how unstable a six-point correlation is. The only receptor that ranks the series is 4zjjA (series bias).
+
+4. CONCLUSIONS
+--------------
+ - The pipeline reproduces the earlier six-compound results; the v2 protomer is a small, consistent score effect (up to
+   0.5 kcal/mol) on three compounds in two receptors and does not change poses.
+ - Protonation is not the reason docking cannot rank this series. Potency correlation stays near zero for v2.
+ - c11 in 4zjiD is not recovered by either state; treat all 4zjiD results for c5 and c11 as unreliable.
+
+5. LIMITS
+---------
+ - Six compounds, two seeds; correlations are descriptive only.
+ - Own-receptor RMSD uses element-wise matching (optimistic for symmetric groups).
+ - The c11/4zjiD explanation is a hypothesis; it was not tested with the chain-D conformer in this run.
+ - Only the Uni-Dock Vina stage was repeated; no GNINA or PLIP.
+
+6. FILES (this folder)
+----------------------
+base\ and v2\       ligands_3d.sdf, manifest.csv, ligand_pdbqt\, dock\ (seed 42 poses), dock_s7\ (seed 7 poses), dock logs
+nvs_dock_scores.csv top-pose score per set / receptor / ligand (seed 42)
+nvs_noise_floor.csv seed-noise and v2-vs-base comparison for all 24 pairs
+dock_nvs.sh, dock_nvs_s7.sh, nvs_analyze.py, nvs_noise.py, nvs_final.py    the exact scripts that produced the numbers

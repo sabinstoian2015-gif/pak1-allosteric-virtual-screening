@@ -1,0 +1,38 @@
+transform check: mean pairwise sym-RMSD among CORRECT poses 0.87 A (max 1.18, n=8)
+
+Pose agreement across receptors vs correctness (pipeline definition, 2.0 A)
+4PV           correct: ['4zloA', '4zjiD', '4zjjA']  group(2A) size 4: ['4zloA', '4zjiA', '4zjiD', '4zjjA']  group purely correct: False  group == all correct: False
+    min sym-RMSD of each wrong pose to any correct pose: {'4zjiA': 1.8}
+4OQ chain B   correct: ['4zjiA', '4zjjA']  group(2A) size 2: ['4zjiA', '4zjjA']  group purely correct: True  group == all correct: True
+    pairwise sym-RMSD among WRONG poses: {'4zloA-4zjiD': 5.9}
+    min sym-RMSD of each wrong pose to any correct pose: {'4zloA': 3.4, '4zjiD': 6.9}
+4OQ chain D   correct: ['4zloA', '4zjiD', '4zjjA']  group(2A) size 3: ['4zloA', '4zjiD', '4zjjA']  group purely correct: True  group == all correct: True
+    min sym-RMSD of each wrong pose to any correct pose: {'4zjiA': 2.0}
+4OR           correct: ['4zjiA', '4zjjA']  group(2A) size 2: ['4zjiA', '4zjjA']  group purely correct: True  group == all correct: True
+    pairwise sym-RMSD among WRONG poses: {'4zloA-4zjiD': 4.9}
+    min sym-RMSD of each wrong pose to any correct pose: {'4zloA': 4.4, '4zjiD': 3.0}
+
+all 16 poses: in group & correct 10 | in group & wrong 1 | outside & correct 0 | outside & wrong 5
+12 cross-docked:  in group & correct 6 | in group & wrong 1 | outside & correct 0 | outside & wrong 5
+
+full sym-RMSD matrices (A), order ['4zloA', '4zjiA', '4zjiD', '4zjjA']
+4PV
+[[0.   2.49 0.82 1.03]
+ [2.49 0.   2.52 1.76]
+ [0.82 2.52 0.   1.18]
+ [1.03 1.76 1.18 0.  ]]
+4OQ chain B
+[[0.   3.43 5.91 3.38]
+ [3.43 0.   7.33 0.52]
+ [5.91 7.33 0.   6.94]
+ [3.38 0.52 6.94 0.  ]]
+4OQ chain D
+[[0.   2.38 0.88 0.86]
+ [2.38 0.   2.41 2.04]
+ [0.88 2.41 0.   0.76]
+ [0.86 2.04 0.76 0.  ]]
+4OR
+[[0.   4.45 4.88 4.48]
+ [4.45 0.   3.71 0.91]
+ [4.88 3.71 0.   3.04]
+ [4.48 0.91 3.04 0.  ]]

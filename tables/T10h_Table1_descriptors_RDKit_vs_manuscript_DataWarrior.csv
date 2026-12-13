@@ -1,0 +1,13 @@
+descriptor,rdkit_variant,rdkit_mean,manuscript_mean,rdkit_sd,manuscript_sd,rdkit_median,manuscript_median,rdkit_range,manuscript_range,reproduces_mean_sd
+MW,MW,401.07,401.1,69.3,69.3,408.85,408.9,99.09-643.69,99.1-643.7,True
+TPSA,TPSA_NO,68.6,78.6,20.43,25.5,68.62,77.2,0.00-156.65,0.0-196.0,False
+TPSA,TPSA_NOSP,79.26,78.6,25.84,25.5,78.09,77.2,0.00-195.05,0.0-196.0,False
+HBA,HBA_NplusO,5.71,5.69,1.69,1.68,6.0,6.0,0.00-11.00,0-11,True
+HBA,HBA_lipinski,4.16,5.69,1.4,1.68,4.0,6.0,0.00-10.00,0-11,False
+HBA,HBA_cdk,4.16,5.69,1.4,1.68,4.0,6.0,0.00-10.00,0-11,False
+HBD,HBD_atoms,0.88,0.87,0.72,0.72,1.0,1.0,0.00-5.00,0-5,True
+HBD,HBD_H_on_NO,0.9,0.87,0.76,0.72,1.0,1.0,0.00-5.00,0-5,True
+RotB,RotB_strict,4.45,4.36,1.72,1.75,4.0,4.0,0.00-13.00,0-14,False
+RotB,RotB_nonstrict,5.37,4.36,2.05,1.75,5.0,4.0,0.00-16.00,0-14,False
+AromRings,AromRings,2.98,2.72,0.91,0.88,3.0,3.0,0.00-6.00,0-5,False
+logP,logP_Crippen,3.75,3.14,1.13,1.17,3.78,3.17,-1.91-6.50,-2.43-6.94,False

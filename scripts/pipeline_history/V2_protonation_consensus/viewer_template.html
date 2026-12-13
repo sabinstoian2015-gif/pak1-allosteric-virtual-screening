@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAK1 consensus ranking, V2 protonation</title>
+<style>
+:root{--bg:#ffffff;--fg:#1d2129;--muted:#667085;--line:#e3e6eb;--card:#f6f7f9;--accent:#1f5fd1;--yes:#0f6b37;--yesbg:#dff3e7;--warn:#8a4b00;--warnbg:#fff0d4;--bad:#a1281d;--badbg:#fde5e2;--no:#8a93a1;--head:#eef0f4;--info:#1f4e9c;--infobg:#e3edff}
+@media (prefers-color-scheme:dark){:root{--bg:#15181c;--fg:#e6e8eb;--muted:#9aa3b0;--line:#2a2f36;--card:#1d2127;--accent:#7aa7ff;--yes:#7be0a2;--yesbg:#16382a;--warn:#ffc46b;--warnbg:#3d2d0c;--bad:#ff9d94;--badbg:#44201c;--no:#6f7886;--head:#22272e;--info:#9bbcff;--infobg:#1c2c4d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:14px 16px 6px}
+h1{font-size:18px;margin:0 0 2px}
+.sub{color:var(--muted);font-size:12.5px;max-width:1200px}
+.status{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:6px;background:var(--warnbg);color:var(--warn);font-size:12.5px}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:10px;padding:8px 16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.panel h2{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:600}
+.panel h3{font-size:11.5px;color:var(--muted);margin:8px 0 3px;font-weight:600}
+.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:3px 10px}
+.checks.narrow{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+.checks.one{grid-template-columns:1fr}
+.checks label,.row label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.checks .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.btns{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+button,select,input[type=text],input[type=number]{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+button{cursor:pointer}
+button:hover{border-color:var(--accent)}
+.pk{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 12px}
+.pk label{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:8px}
+.note{color:var(--muted);font-size:12px;margin-top:6px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.bar .count{font-weight:600}
+.tablewrap{padding:0 16px 24px}
+table{border-collapse:collapse;width:100%;min-width:3400px}
+th,td{padding:4px 7px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{position:sticky;top:var(--barh,44px);background:var(--head);cursor:pointer;user-select:none;font-weight:600;z-index:3}
+th.sorted::after{content:" \25B2";font-size:9px}
+th.sorted.desc::after{content:" \25BC";font-size:9px}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+td.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}
+td.smi{max-width:340px;overflow:hidden;text-overflow:ellipsis}
+td.sep,th.sep{border-left:2px solid var(--line)}
+.chip{display:inline-block;min-width:30px;text-align:center;padding:0 6px;border-radius:9px;font-size:11.5px}
+.yes{background:var(--yesbg);color:var(--yes)}
+.no{color:var(--no)}
+.alert{background:var(--warnbg);color:var(--warn);margin-right:3px}
+.bad{background:var(--badbg);color:var(--bad)}
+.info{background:var(--infobg);color:var(--info)}
+tr:hover td{background:var(--card)}
+details{padding:0 16px 8px;max-width:1300px}
+summary{cursor:pointer;color:var(--accent)}
+details ul{margin:6px 0 0 18px;padding:0}
+details li{margin:2px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>PAK1 library ranked by the consensus score <span style="font-weight:400;color:var(--muted)">&middot; V2 protonation update</span></h1>
+  <div class="sub">6,996 compounds, one row each. Score <b>p_cons</b> = min(<b>p_dock</b>, <b>p_cont</b>, <b>p_geo</b>): a compound is only as good as its weakest family &mdash; size-corrected docking, PLIP contacts with the 8 reference residues, and pose trust (conserved-residue contacts, in-pocket, cross-receptor pose agreement, Glu315 anchor). Percentiles are taken inside tier 1 (5,011 rankable compounds); higher = better.</div>
+  <div class="sub" style="margin-top:4px"><b>V2 (14 Oct 2026):</b> 24 compounds carry the V2 protonation state and a fresh re-dock in the four receptors (marked <span class="chip info">V2</span> in the Protonation column; hover for the rule and the pKa). The other 6,972 rows are identical to the 11-Oct version; none of the 24 is in tier 1 or in the plan, so ranks 1-5,011 and the selection plan do not change.</div>
+  <div class="status">A pre-specified prioritisation filter. It has not been validated against any assay result.</div>
+</header>
+
+<details>
+<summary>How to read this table</summary>
+<ul>
+<li><b>Tier:</b> 1 = rankable as it is (ADP-Glo verdict not HIGH_RISK, MW &le; 500, protonation not flagged). 2 = protonation-flagged: re-dock the alternative protomers before plating. 3 = excluded (reason in the CSV). Only tier 1 is shown at first; tick the others to see them. <b>Rank</b> = position in the file (tier 1 in headline order, then tier 2, then tier 3).</li>
+<li><b>Score</b> = p_cons. The weakest family is in bold in the p columns and named in <i>Weakest</i>. For 170 of the top 200 it is pose trust, whose percentile is compressed (mean of four); <i>rank_consensus_balanced_clean</i> (CSV) is the pre-declared check that re-scales it.</li>
+<li><b>Band</b> A 1-50, B 51-200, C 201-500, D 501-1000, E 1001-2500, F 2501+. Exact ranks inside a band mean little. <b>Stability</b> = in how many of the <span id="K"></span> rankings (headline + one-change variants, see <i>sensitivity/</i>) the compound stays in the top 200 / 500; <i>robust</i> = in at least 80 % of them. It describes sensitivity to analysis choices, not confidence that a compound is active.</li>
+<li><b>Pose columns</b> describe the pose in the SDF: the top Uni-Dock model of the receptor that gives the compound its lowest Z (<i>Pose rec.</i>). <i>PLIP</i> columns: PLIP 3.0.1 (your run) reports an interaction with that residue; <i>&le;4 &Aring;</i>: any ligand heavy atom within 4.0 &Aring; of the residue. <i>Receptors in pocket / anchor / agree</i> are counts over the four receptors (from the four top poses).</li>
+<li><b>V2</b> = the compound was re-docked with the V2 protonation state (its charge, SMILES, Vina scores, Z-scores, PLIP contacts, pose metrics and pose in the SDF are the new ones). Its Z-scores sit on the unchanged 11-Oct scale, so no other compound moves. The <i>V2 re-docked</i> selector shows only these 24 or hides them.</li>
+<li><b>Flags</b> (protonation audit, alerts, ADP-Glo verdict) are those of the ranking table; ticked = show, unticked hides every compound carrying that flag. Plan = cohort in the DRAFT 200-compound plan.</li>
+</ul>
+</details>
+
+<div class="panels">
+  <div class="panel">
+    <h2>Rank, tier, stability</h2>
+    <h3>Tier</h3><div class="checks one" id="tiers"></div>
+    <h3>Rank band (headline rank)</h3><div class="checks narrow" id="bands"></div>
+    <h3>Weakest family</h3><div class="checks narrow" id="weaks"></div>
+    <div class="pk" style="margin-top:8px"><label>Robust in top 200<select data-pk="robust_top200"><option value="any">Any</option><option value="yes">Yes</option><option value="no">No</option></select></label>
+    <label>Robust in top 500<select data-pk="robust_top500"><option value="any">Any</option><option value="yes">Yes</option><option value="no">No</option></select></label></div>
+    <div class="row">
+      <label>Headline rank &le; <input type="number" id="maxrank" step="1" min="1" style="width:80px"></label>
+      <span class="btns" style="margin:0"><button data-top="50">Top 50</button><button data-top="200">Top 200</button><button data-top="500">Top 500</button><button data-top="">All</button></span>
+    </div>
+    <h3>Cohort in the DRAFT plan</h3><div class="checks narrow" id="plans"></div>
+    <div class="btns"><button id="planonly">Plan compounds only</button><button id="planall">Any</button></div>
+    <div class="row"><label>V2 re-docked (24 compounds) <select id="v2sel"><option value="any">Any</option><option value="yes">Yes</option><option value="no">No</option></select></label></div>
+  </div>
+  <div class="panel">
+    <h2>Score and families (percentile, higher = better)</h2>
+    <div class="row">
+      <label>p_cons &ge; <input type="number" id="minpcons" step="0.05" min="0" max="1" style="width:70px"></label>
+      <label>p_dock &ge; <input type="number" id="minpdock" step="0.05" min="0" max="1" style="width:70px"></label>
+      <label>p_cont &ge; <input type="number" id="minpcont" step="0.05" min="0" max="1" style="width:70px"></label>
+      <label>p_geo &ge; <input type="number" id="minpgeo" step="0.05" min="0" max="1" style="width:70px"></label>
+    </div>
+    <h3>Inputs of the families</h3>
+    <div class="row">
+      <label>Best Z (size-corrected) &le; <input type="number" id="maxbz" step="0.1" style="width:80px"></label>
+      <label>Best raw Vina &le; <input type="number" id="maxraw" step="0.1" style="width:80px"> kcal/mol</label>
+    </div>
+    <div class="row">
+      <label>PLIP contacts (mean of 4 receptors) &ge; <input type="number" id="minplip" step="0.25" min="0" max="8" style="width:70px"></label>
+      <label>Conserved-5 contacts &ge; <input type="number" id="mincons5" step="0.25" min="0" max="5" style="width:70px"></label>
+    </div>
+    <div class="row">
+      <label>Receptors with pose in pocket &ge; <input type="number" id="minpocket" step="1" min="0" max="4" style="width:60px"></label>
+      <label>Receptors with Glu315 anchor &ge; <input type="number" id="minanchor" step="1" min="0" max="4" style="width:60px"></label>
+      <label>Receptors agreeing within 2 &Aring; &ge; <input type="number" id="minagree" step="1" min="1" max="4" style="width:60px"></label>
+    </div>
+    <div class="note">Empty box = no filter.</div>
+  </div>
+  <div class="panel">
+    <h2>Show / hide flagged compounds</h2>
+    <div class="checks" id="flags"></div>
+    <div class="note">Tick = show. ADP-Glo verdict (from your assay-flag file):</div>
+    <div class="checks" id="verdicts" style="margin-top:4px"></div>
+    <div class="btns"><button id="allon">Show everything</button><button id="alloff">Hide every flagged compound</button></div>
+  </div>
+  <div class="panel">
+    <h2>Checks on the pose in the SDF</h2>
+    <div class="pk" id="pk"></div>
+    <div class="note">Yes/No selectors: Any = no filter.</div>
+  </div>
+  <div class="panel">
+    <h2>Pose receptor, size, search</h2>
+    <div class="checks" id="recs"></div>
+    <div class="row">
+      <label>MW &le; <input type="number" id="maxmw" step="10" style="width:80px"></label>
+      <label>Heavy atoms &le; <input type="number" id="maxha" step="1" style="width:70px"></label>
+    </div>
+    <div class="row"><label>ID(s) <input type="text" id="q" placeholder="L853-0284+LIB_4519 8010-0497+LIB_0708 ..." style="width:230px"></label></div>
+  </div>
+</div>
+
+<div class="bar">
+  <span class="count" id="count"></span>
+  <span><button id="prev">&lsaquo;</button> page <span id="page"></span> <button id="next">&rsaquo;</button></span>
+  <label>rows <select id="ps"><option>50</option><option selected>100</option><option>250</option><option>500</option></select></label>
+  <button id="csv">Download shown rows (CSV)</button>
+  <button id="ids">Copy shown IDs</button>
+  <button id="reset">Reset rank order</button>
+</div>
+
+<div class="tablewrap"><table id="t"><thead></thead><tbody></tbody></table></div>
+
+<script>
+const DATA = /*DATA*/null;
+(function(){
+const cols = DATA.cols, rows = DATA.rows, YN = new Set(DATA.yn), K = DATA.meta.n_rankings, ROBUST_MIN = Math.ceil(0.8*K);
+const ix = {}; cols.forEach((c,i)=>ix[c]=i);
+const N = rows.length;
+const fmt = n => n.toLocaleString('en-US');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('K').textContent = K;
+
+const FLAGS = [
+ ['protonation_issue','Protonation issues (any)'],['protonation_likely_wrong','Protonation likely wrong'],
+ ['pains','PAINS'],['brenk','Brenk'],['nih','NIH'],['michael_acceptor','Michael acceptor'],['reactive','Reactive'],['thiol_reactive','Thiol-reactive'],
+ ['coumarin_chromone','Coumarin / chromone'],['luciferase_chemotype','Luciferase chemotype'],['redox_cycler','Redox cycler'],['chelator','Chelator'],
+ ['dye_like','Dye-like (nitroaromatic)'],['aggregator_risk','Aggregator risk'],['large_fused_aromatic','Large fused aromatic'],['mw_gt_500','MW > 500']
+];
+const SHORT = {pains:'PAINS',brenk:'Brenk',nih:'NIH',michael_acceptor:'Michael',reactive:'reactive',thiol_reactive:'thiol',coumarin_chromone:'coumarin',luciferase_chemotype:'luciferase',redox_cycler:'redox',chelator:'chelator',dye_like:'dye',aggregator_risk:'aggregator',large_fused_aromatic:'fused'};
+const PK = [
+ ['pose_in_pocket','Pose in the crystal pocket'],['pose_glu_anchor','Pose makes the Glu315 anchor'],
+ ['glu315_plip','Glu315, PLIP interaction'],['glu315_hbond_or_saltbridge_plip','Glu315 H-bond / salt bridge (PLIP)'],['lys299_plip','Lys299, PLIP interaction'],['thr406_plip','Thr406, PLIP interaction'],
+ ['glu315_within_4A','Glu315 within 4 Å'],['lys299_within_4A','Lys299 within 4 Å'],['thr406_within_4A','Thr406 within 4 Å'],['plip_score_ge_3_5','PLIP contacts ≥ 3.5 (top-108 cut)'],
+ ['bestvina_pose_in_pocket','Best-raw-Vina pose in pocket']
+];
+const RECS = ['4zloA','4zjiA','4zjiD','4zjjA'];
+const VERD = ['CLEAN','CAUTION','HIGH_RISK'];
+const TIERS = [['1','1 clean (rankable)'],['2','2 protonation-flagged'],['3','3 excluded']];
+const BANDS = ['A 1-50','B 51-200','C 201-500','D 501-1000','E 1001-2500','F 2501+','—'];
+const PLANS = ['A1','A2','B','C','D','E','F','R','—'];
+const WEAKS = []; { const c={}; for(const r of rows){ const w=r[ix.weakest_axis]; c[w]=(c[w]||0)+1; } Object.keys(c).sort((a,b)=>c[b]-c[a]).forEach(k=>WEAKS.push(k)); }
+
+const showFlag = {}, sel = {robust_top200:'any', robust_top500:'any'}, showRec = {}, showVerd = {}, showTier = {}, showBand = {}, showPlan = {}, showWeak = {};
+FLAGS.forEach(f=>showFlag[f[0]]=true); PK.forEach(f=>sel[f[0]]='any'); RECS.forEach(r=>showRec[r]=true); VERD.forEach(v=>showVerd[v]=true);
+TIERS.forEach(t=>showTier[t[0]]=(t[0]==='1')); BANDS.forEach(b=>showBand[b]=true); PLANS.forEach(p=>showPlan[p]=true); WEAKS.forEach(w=>showWeak[w]=true);
+const NUMF = {maxrank:null,minpcons:null,minpdock:null,minpcont:null,minpgeo:null,maxbz:null,maxraw:null,minplip:null,mincons5:null,minpocket:null,minanchor:null,minagree:null,maxmw:null,maxha:null};
+let tokens=[], page=0, pageSize=100, sortKey='rank', sortDir=1, view=[], v2sel='any';
+
+// ---- build controls
+const cnt = k => { let n=0; const j=ix[k]; for(const r of rows) if(r[j]===1) n++; return n; };
+const cntEq = (k,v) => { let n=0; const j=ix[k]; for(const r of rows) if(r[j]===v) n++; return n; };
+const bandOf = r => r[ix.rank_band] || '—';
+const planOf = r => r[ix.plan_cohort_DRAFT] || '—';
+const tierOf = r => String(r[ix.tier]).charAt(0);
+document.getElementById('flags').innerHTML = FLAGS.map(f=>`<label><input type="checkbox" data-flag="${f[0]}" checked>${esc(f[1])} <span class="n">${fmt(cnt(f[0]))}</span></label>`).join('');
+document.getElementById('verdicts').innerHTML = VERD.map(v=>`<label><input type="checkbox" data-verd="${v}" checked>${v.replace('_',' ')} <span class="n">${fmt(cntEq('adpglo_verdict',v))}</span></label>`).join('');
+document.getElementById('pk').innerHTML = PK.map(f=>`<label>${esc(f[1])}<select data-pk="${f[0]}"><option value="any">Any</option><option value="yes">Yes</option><option value="no">No</option></select></label>`).join('');
+document.getElementById('recs').innerHTML = RECS.map(r=>`<label><input type="checkbox" data-rec="${r}" checked>${r} <span class="n">${fmt(cntEq('pose_receptor',r))}</span></label>`).join('');
+document.getElementById('tiers').innerHTML = TIERS.map(t=>{let n=0; for(const r of rows) if(tierOf(r)===t[0]) n++; return `<label><input type="checkbox" data-tier="${t[0]}" ${t[0]==='1'?'checked':''}>${esc(t[1])} <span class="n">${fmt(n)}</span></label>`;}).join('');
+document.getElementById('bands').innerHTML = BANDS.map(b=>{let n=0; for(const r of rows) if(bandOf(r)===b) n++; return `<label><input type="checkbox" data-band="${esc(b)}" checked>${esc(b)} <span class="n">${fmt(n)}</span></label>`;}).join('');
+document.getElementById('weaks').innerHTML = WEAKS.map(w=>`<label><input type="checkbox" data-weak="${esc(w)}" checked>${esc(w)} <span class="n">${fmt(cntEq('weakest_axis',w))}</span></label>`).join('');
+document.getElementById('plans').innerHTML = PLANS.map(p=>{let n=0; for(const r of rows) if(planOf(r)===p) n++; return `<label><input type="checkbox" data-plan="${esc(p)}" checked>${esc(p)} <span class="n">${fmt(n)}</span></label>`;}).join('');
+
+// ---- table columns
+const chip = (v,kind) => v===null ? '' : (v===1 ? `<span class="chip ${kind||'yes'}">Yes</span>` : `<span class="chip no">No</span>`);
+const d = (k,n) => r => { const v=r[ix[k]]; return v===null ? '' : v.toFixed(n); };
+const pcell = (k,axis) => r => { const v=r[ix[k]]; if(v===null) return ''; const weak=String(r[ix.weakest_axis]).split('+').includes(axis); return weak ? `<b>${v.toFixed(3)}</b>` : v.toFixed(3); };
+const COLS = [
+ {k:'rank',h:'Rank',t:'Position in this file: tier 1 in headline order, then tier 2, then tier 3',c:'num',f:r=>r[ix.rank]},
+ {k:'ligand_id',h:'ID',c:'mono',f:r=>esc(r[ix.ligand_id])},
+ {k:'tier',h:'Tier',t:'1 clean (rankable) / 2 protonation-flagged (re-dock before plating) / 3 excluded',f:r=>{const t=tierOf(r); return `<span class="chip ${t==='1'?'yes':(t==='2'?'alert':'bad')}" title="${esc(r[ix.tier])}${r[ix.exclusion_reason]?': '+esc(r[ix.exclusion_reason]):''}">${t}</span>`;}},
+ {k:'rank_band',h:'Band',t:'Band of the headline rank (tier 1 only)',f:r=>r[ix.rank_band]?esc(r[ix.rank_band]):''},
+ {k:'p_cons',h:'Score p_cons',t:'min(p_dock, p_cont, p_geo); percentile scale, higher = better',c:'num sep',f:d('p_cons',3)},
+ {k:'weakest_axis',h:'Weakest',t:'Which family sets the score',f:r=>`<span class="chip info">${esc(r[ix.weakest_axis])}</span>`},
+ {k:'p_dock',h:'p_dock',t:'Docking family: percentile of the size-corrected best Z',c:'num',f:pcell('p_dock','docking')},
+ {k:'p_cont',h:'p_cont',t:'Contacts family: percentile of the PLIP contacts mean over the 4 receptors',c:'num',f:pcell('p_cont','contacts')},
+ {k:'p_geo',h:'p_geo',t:'Pose-trust family: mean percentile of conserved-5 contacts, in-pocket, pose agreement, Glu315 anchor',c:'num',f:pcell('p_geo','pose')},
+ {k:'n_variants_top200',h:'Stability',t:'In how many of the rankings (headline + one-change variants) the compound stays in the top 200; robust = at least 80 %',c:'num sep',f:r=>r[ix.n_variants_top200]===null?'':`${r[ix.n_variants_top200]}/${K} ${r[ix.robust_top200]===1?'<span class="chip yes">robust</span>':''}`},
+ {k:'n_variants_top500',h:'In top 500',t:'In how many of the rankings the compound stays in the top 500',c:'num',f:r=>r[ix.n_variants_top500]===null?'':`${r[ix.n_variants_top500]}/${K} ${r[ix.robust_top500]===1?'<span class="chip yes">robust</span>':''}`},
+ {k:'rank_variants_median',h:'Rank range',t:'Best / median / worst position over all rankings',c:'num',f:r=>r[ix.rank_variants_min]===null?'':`${r[ix.rank_variants_min]} / ${r[ix.rank_variants_median]} / ${r[ix.rank_variants_max]}`},
+ {k:'rank_consensus_balanced_clean',h:'Balanced rank',t:'Pre-declared sensitivity ranking (pose trust re-percentiled before the min)',c:'num',f:r=>r[ix.rank_consensus_balanced_clean]===null?'':r[ix.rank_consensus_balanced_clean]},
+ {k:'plan_cohort_DRAFT',h:'Plan',t:'Cohort in the DRAFT 200-compound plan',f:r=>r[ix.plan_cohort_DRAFT]?`<span class="chip info">${esc(r[ix.plan_cohort_DRAFT])}</span>`:''},
+ {k:'bestZ_sizecorrected',h:'Best Z (size-corr.)',t:'Docking input: lowest per-receptor Z minus the size/logP trend (lower = better)',c:'num sep',f:d('bestZ_sizecorrected',3)},
+ {k:'best_raw_vina',h:'Best raw Vina',t:'Lowest raw Vina score of the 4 receptors (kcal/mol); receptor in the next column',c:'num',f:d('best_raw_vina',3)},
+ {k:'best_raw_vina_receptor',h:'Raw-best rec.',f:r=>r[ix.best_raw_vina_receptor]},
+ {k:'rank_best_raw_score',h:'Rank by raw',t:'Position in the earlier best-score-only folder',c:'num',f:r=>r[ix.rank_best_raw_score]},
+ {k:'pose_receptor',h:'Pose rec.',t:'Receptor of the pose in the SDF = receptor with the lowest Z',c:'sep',f:r=>r[ix.pose_receptor]},
+ {k:'pose_vina_score',h:'Pose Vina',t:'Vina score of that pose, kcal/mol',c:'num',f:d('pose_vina_score',3)},
+ {k:'pose_in_pocket',h:'In pocket',t:'Pose is in the crystal pocket (centroid within 3.5 Å, half the crystal-ligand atoms covered)',f:r=>chip(r[ix.pose_in_pocket])},
+ {k:'pose_glu_anchor',h:'Glu anchor',t:'Pose makes the Glu315 anchor contact (donor N/O or protonatable amine within 3.6 Å of a carboxylate O)',f:r=>chip(r[ix.pose_glu_anchor])},
+ {k:'glu315_plip',h:'Glu315 PLIP',t:'PLIP interaction of any type with Glu315, pose in the SDF',f:r=>chip(r[ix.glu315_plip])},
+ {k:'glu315_hbond_or_saltbridge_plip',h:'Glu315 HB/SB',t:'PLIP hydrogen bond or salt bridge with Glu315',f:r=>chip(r[ix.glu315_hbond_or_saltbridge_plip])},
+ {k:'lys299_plip',h:'Lys299 PLIP',f:r=>chip(r[ix.lys299_plip])},
+ {k:'thr406_plip',h:'Thr406 PLIP',t:'PLIP reports Thr406 very rarely',f:r=>chip(r[ix.thr406_plip])},
+ {k:'glu315_within_4A',h:'Glu315 ≤4Å',f:r=>chip(r[ix.glu315_within_4A])},
+ {k:'lys299_within_4A',h:'Lys299 ≤4Å',f:r=>chip(r[ix.lys299_within_4A])},
+ {k:'thr406_within_4A',h:'Thr406 ≤4Å',f:r=>chip(r[ix.thr406_within_4A])},
+ {k:'plip_contacts_mean8',h:'PLIP contacts',t:'Contacts input: mean over the 4 receptors of the number of the 8 reference residues PLIP finds',c:'num sep',f:r=>r[ix.plip_contacts_mean8].toFixed(2)+(r[ix.plip_score_ge_3_5]===1?' <span class="chip yes">≥3.5</span>':'')},
+ {k:'plip_n_key_residues_pose',h:'PLIP res (pose)',t:'How many of the 8 reference residues PLIP finds in the SDF pose, and which',f:r=>r[ix.plip_n_key_residues_pose]+(r[ix.plip_key_residues_pose]?' · '+esc(r[ix.plip_key_residues_pose]):'')},
+ {k:'geo_mean_cons5',h:'Cons-5 mean',t:'Mean over the 4 receptors of how many of the 5 conserved residues are within 4 Å',c:'num',f:d('geo_mean_cons5',2)},
+ {k:'geo_in_pocket_nrec',h:'Rec. in pocket',t:'Receptors (of 4) with the top pose in the crystal pocket',c:'num',f:r=>r[ix.geo_in_pocket_nrec]},
+ {k:'pose_agree_2A',h:'Rec. agree',t:'Largest group of receptors whose top poses agree within 2 Å',c:'num',f:r=>r[ix.pose_agree_2A]},
+ {k:'geo_anchor_nrec',h:'Rec. Glu anchor',t:'Receptors (of 4) whose top pose makes the Glu315 anchor',c:'num',f:r=>r[ix.geo_anchor_nrec]},
+ {k:'protonation_issue',h:'Protonation',t:'Protonation audit flag; V2 = re-docked with the V2 protonation state (hover for the rule)',c:'sep',f:r=>(r[ix.protonation_v2_update]!==null ? `<span class="chip info" title="${esc(r[ix.protonation_v2_update])}">V2</span> ` : '') + (r[ix.protonation_issue]===1 ? `<span class="chip ${r[ix.protonation_likely_wrong]===1?'bad':'alert'}" title="${esc(r[ix.protonation_detail])}">${r[ix.protonation_likely_wrong]===1?'likely wrong':'flag'}</span> <span class="n" style="color:var(--muted)">${esc(r[ix.protonation_detail].replace(/_/g,' '))}</span>` : chip(0))},
+ {k:'alerts',h:'Alerts',t:'Structural alerts present (hover for the matched pattern)',f:r=>{const o=[];for(const k of Object.keys(SHORT)){if(r[ix[k]]===1){const m=ix[k+'_match']!==undefined?r[ix[k+'_match']]:'';o.push(`<span class="chip alert" title="${esc(m||'')}">${SHORT[k]}</span>`);}}return o.join('')||'<span class="chip no">none</span>';}},
+ {k:'adpglo_verdict',h:'Verdict',t:'ADP-Glo verdict from your ASSAY_FLAGS file',f:r=>r[ix.adpglo_verdict]},
+ {k:'mw',h:'MW',c:'num',f:d('mw',1)},
+ {k:'n_heavy_atoms',h:'HA',t:'heavy atoms',c:'num',f:r=>r[ix.n_heavy_atoms]},
+ {k:'logP',h:'logP',c:'num',f:d('logP',2)},
+ {k:'net_charge_docked_state',h:'Charge',t:'net charge of the docked protonation state',c:'num',f:r=>r[ix.net_charge_docked_state]},
+ {k:'smiles_docked_state',h:'SMILES (docked state)',c:'mono smi',f:r=>`<span title="${esc(r[ix.smiles_docked_state])}">${esc(r[ix.smiles_docked_state])}</span>`}
+];
+const sortVal = (k,r) => {
+  if(k==='alerts'){let n=0;for(const a of Object.keys(SHORT)) if(r[ix[a]]===1) n++; return n;}
+  if(k==='rank_variants_median') return r[ix.rank_variants_median];
+  return r[ix[k]];
+};
+const thead = document.querySelector('#t thead');
+thead.innerHTML = '<tr>'+COLS.map(c=>`<th class="${(c.c||'').includes('sep')?'sep':''}" data-k="${c.k}" title="${esc(c.t||'')}">${esc(c.h)}</th>`).join('')+'</tr>';
+
+// ---- filtering / sorting / render
+function passes(r){
+  if(!showTier[tierOf(r)]) return false;
+  if(!showBand[bandOf(r)]) return false;
+  if(!showPlan[planOf(r)]) return false;
+  if(!showWeak[r[ix.weakest_axis]]) return false;
+  for(const f of FLAGS) if(!showFlag[f[0]] && r[ix[f[0]]]===1) return false;
+  if(!showVerd[r[ix.adpglo_verdict]]) return false;
+  if(v2sel!=='any' && ((r[ix.protonation_v2_update]!==null)!==(v2sel==='yes'))) return false;
+  if(!showRec[r[ix.pose_receptor]]) return false;
+  for(const k of ['robust_top200','robust_top500']){const v=sel[k]; if(v==='any') continue; const x=r[ix[k]]; if(v==='yes'&&x!==1) return false; if(v==='no'&&x!==0) return false;}
+  for(const f of PK){const v=sel[f[0]]; if(v==='any') continue; const x=r[ix[f[0]]]; if(v==='yes'&&x!==1) return false; if(v==='no'&&x!==0) return false;}
+  const ge=(id,col)=>NUMF[id]===null || (r[ix[col]]!==null && r[ix[col]]>=NUMF[id]);
+  const le=(id,col)=>NUMF[id]===null || (r[ix[col]]!==null && r[ix[col]]<=NUMF[id]);
+  if(!le('maxrank','rank_consensus_clean')||!ge('minpcons','p_cons')||!ge('minpdock','p_dock')||!ge('minpcont','p_cont')||!ge('minpgeo','p_geo')) return false;
+  if(!le('maxbz','bestZ_sizecorrected')||!le('maxraw','best_raw_vina')||!ge('minplip','plip_contacts_mean8')||!ge('mincons5','geo_mean_cons5')) return false;
+  if(!ge('minpocket','geo_in_pocket_nrec')||!ge('minanchor','geo_anchor_nrec')||!ge('minagree','pose_agree_2A')||!le('maxmw','mw')||!le('maxha','n_heavy_atoms')) return false;
+  if(tokens.length){const id=r[ix.ligand_id].toLowerCase(); if(!tokens.some(t=>id.includes(t))) return false;}
+  return true;
+}
+function recompute(){
+  const idx=[]; for(let i=0;i<N;i++) if(passes(rows[i])) idx.push(i);
+  const k=sortKey, dir=sortDir;
+  idx.sort((a,b)=>{const x=sortVal(k,rows[a]), y=sortVal(k,rows[b]);
+    if(x===null&&y!==null) return 1; if(y===null&&x!==null) return -1;            // empty values last, whatever the direction
+    if(x<y) return -dir; if(x>y) return dir; return rows[a][ix.rank]-rows[b][ix.rank];});
+  view=idx; if(page*pageSize>=view.length) page=0; render();
+}
+function render(){
+  const total=view.length, pages=Math.max(1,Math.ceil(total/pageSize));
+  document.getElementById('count').textContent = `Showing ${fmt(total)} of ${fmt(N)} compounds`;
+  document.getElementById('page').textContent = `${page+1} / ${pages}`;
+  const tb=document.querySelector('#t tbody'); const out=[];
+  for(const i of view.slice(page*pageSize,(page+1)*pageSize)){
+    const r=rows[i]; out.push('<tr>'+COLS.map(c=>`<td class="${c.c||''}">${c.f(r)}</td>`).join('')+'</tr>');
+  }
+  tb.innerHTML=out.join('');
+  thead.querySelectorAll('th').forEach(th=>{th.classList.toggle('sorted',th.dataset.k===sortKey); th.classList.toggle('desc',th.dataset.k===sortKey&&sortDir<0);});
+}
+// ---- events
+const on = (id,ev,fn)=>document.getElementById(id).addEventListener(ev,fn);
+on('flags','change',e=>{const k=e.target.dataset.flag; if(k){showFlag[k]=e.target.checked; recompute();}});
+on('verdicts','change',e=>{const k=e.target.dataset.verd; if(k){showVerd[k]=e.target.checked; recompute();}});
+on('recs','change',e=>{const k=e.target.dataset.rec; if(k){showRec[k]=e.target.checked; recompute();}});
+on('tiers','change',e=>{const k=e.target.dataset.tier; if(k){showTier[k]=e.target.checked; recompute();}});
+on('bands','change',e=>{const k=e.target.dataset.band; if(k){showBand[k]=e.target.checked; recompute();}});
+on('weaks','change',e=>{const k=e.target.dataset.weak; if(k){showWeak[k]=e.target.checked; recompute();}});
+on('plans','change',e=>{const k=e.target.dataset.plan; if(k){showPlan[k]=e.target.checked; recompute();}});
+document.body.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.pk; if(k&&e.target.tagName==='SELECT'){sel[k]=e.target.value; recompute();}});
+const num = id => { const v=document.getElementById(id).value; return v===''?null:parseFloat(v); };
+Object.keys(NUMF).forEach(id=>on(id,'input',()=>{NUMF[id]=num(id); recompute();}));
+on('q','input',e=>{tokens=e.target.value.toLowerCase().split(/[\s,;]+/).filter(Boolean); recompute();});
+on('ps','change',e=>{pageSize=parseInt(e.target.value); page=0; render();});
+on('prev','click',()=>{if(page>0){page--; render();}});
+on('next','click',()=>{if((page+1)*pageSize<view.length){page++; render();}});
+thead.addEventListener('click',e=>{const th=e.target.closest('th'); if(!th) return; const k=th.dataset.k; if(sortKey===k) sortDir=-sortDir; else {sortKey=k; sortDir=1;} recompute();});
+on('reset','click',()=>{sortKey='rank'; sortDir=1; recompute();});
+document.querySelectorAll('[data-top]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.top; document.getElementById('maxrank').value=v; NUMF.maxrank=v===''?null:parseInt(v); recompute();}));
+function setAll(on_){document.querySelectorAll('#flags input,#verdicts input').forEach(el=>{el.checked=on_;}); FLAGS.forEach(f=>showFlag[f[0]]=on_); VERD.forEach(v=>showVerd[v]=on_); recompute();}
+on('allon','click',()=>setAll(true));
+on('alloff','click',()=>{ // hide every compound that carries any flag; keep the verdict boxes as they are
+  document.querySelectorAll('#flags input').forEach(el=>{el.checked=false;}); FLAGS.forEach(f=>showFlag[f[0]]=false); recompute();});
+function setPlans(fn){document.querySelectorAll('#plans input').forEach(el=>{const p=el.dataset.plan; el.checked=fn(p); showPlan[p]=el.checked;}); recompute();}
+on('planonly','click',()=>setPlans(p=>p!=='—'));
+on('planall','click',()=>setPlans(p=>true));
+on('v2sel','change',e=>{v2sel=e.target.value; recompute();});
+function csvCell(v){const s=String(v); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
+const DEC = DATA.dec;
+on('csv','click',()=>{
+  const lines=[cols.join(',')];
+  for(const i of view){lines.push(rows[i].map((v,j)=>csvCell(v===null?'':(YN.has(cols[j])?(v===1?'Yes':'No'):(DEC[cols[j]]!==undefined?v.toFixed(DEC[cols[j]]):v)))).join(','));}
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([lines.join('\n')+'\n'],{type:'text/csv'})); a.download='shown_rows.csv'; document.body.appendChild(a); a.click(); a.remove();
+});
+on('ids','click',()=>{
+  const txt=view.map(i=>rows[i][ix.ligand_id]).join('\n'); const ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{document.execCommand('copy');}catch(e){} ta.remove();
+  document.getElementById('ids').textContent='Copied '+fmt(view.length); setTimeout(()=>document.getElementById('ids').textContent='Copy shown IDs',1500);
+});
+const bar=document.querySelector('.bar'); const setH=()=>document.documentElement.style.setProperty('--barh',bar.offsetHeight+'px'); setH(); window.addEventListener('resize',setH);
+recompute();
+})();
+</script>
+</body>
+</html>

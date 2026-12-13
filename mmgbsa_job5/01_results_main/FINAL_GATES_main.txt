@@ -1,0 +1,27 @@
+PASS no duplicate (ligand, receptor) rows (4096 rows)
+PASS row set equals the manifest x 4 receptors (4096 expected; missing 0, extra 0)
+PASS complexes passing every hard gate: 4096 of 4096
+PASS every passed complex has a finite GB delta TOTAL
+PASS delta TOTAL = delta G gas + delta G solv for every complex
+PASS delta TOTAL = sum of its listed component deltas for every complex
+PASS charge bookkeeping complex = receptor + ligand for every complex
+PASS ligand charge in topology = net_charge_docked_state for every complex
+PASS relaxation limits: max backbone RMSD 0.102 A, max ligand heavy-atom RMSD 0.878 A
+PASS ligands with all 4 receptors scored: 1024 of 1024
+
+GB delta TOTAL (kcal/mol) by receptor, all passed complexes:
+  4zloA: n=1024 min -44.9 Q1 -32.3 median -28.8 Q3 -25.6 max -10.2
+    outliers beyond 4 SD (0): []
+  4zjiA: n=1024 min -51.7 Q1 -39.9 median -35.6 Q3 -31.3 max -14.0
+    outliers beyond 4 SD (0): []
+  4zjiD: n=1024 min -48.7 Q1 -38.5 median -34.4 Q3 -30.4 max -17.3
+    outliers beyond 4 SD (0): []
+  4zjjA: n=1024 min -57.1 Q1 -41.7 median -37.3 Q3 -32.8 max -13.6
+    outliers beyond 4 SD (0): []
+
+by net charge of the ligand (mean GB delta TOTAL, kcal/mol; compare only within a class):
+  charge -1: n=140 mean -27.5 SD 7.0
+  charge  0: n=3904 mean -34.2 SD 6.5
+  charge  1: n=52 mean -37.4 SD 8.6
+
+RESULT: ALL FINAL CHECKS PASSED

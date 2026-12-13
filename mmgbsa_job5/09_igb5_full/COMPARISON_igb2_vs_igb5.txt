@@ -1,0 +1,66 @@
+igb=2 (GB-OBC1, primary result) versus igb=5 (GB-OBC2): all 4,096 complexes, relaxation AND scoring in the respective model. dG in kcal/mol.
+Same poses, receptors, ligand parameters, restraints and gates; only igb differs (mbondi2 radii in both).
+
+1. Per receptor: agreement of the two models over the 1,024 compounds
+   receptor  rho    mean(igb5-igb2)  SD of difference  max|difference|   top-100 overlap   top-10% overlap
+   4zloA   0.962      -1.82            1.64           17.25           77/100           81/102
+   4zjiA   0.959      -2.81            2.05           14.66           83/100           84/102
+   4zjiD   0.969      -2.08            1.96           11.94           74/100           76/102
+   4zjjA   0.964      -2.82            2.45           13.83           78/100           81/102
+
+2. Mean per-term shift (igb5 - igb2), all complexes of the receptor
+   4zloA: dVDWAALS +0.15  dEEL -0.48  dEGB -1.50  dESURF +0.02  dTOTAL -1.82
+   4zjiA: dVDWAALS +0.11  dEEL -0.71  dEGB -2.21  dESURF +0.00  dTOTAL -2.81
+   4zjiD: dVDWAALS +0.14  dEEL -0.38  dEGB -1.85  dESURF +0.01  dTOTAL -2.08
+   4zjjA: dVDWAALS +0.15  dEEL -0.58  dEGB -2.40  dESURF +0.01  dTOTAL -2.82
+   (igb changes only the solvation terms EGB and ESURF directly; VDWAALS and EEL shift because the relaxed geometries differ.)
+
+3. Where the models disagree: relation of the difference (igb5 - igb2) to ligand properties (Spearman rho)
+   4zloA: with heavy-atom count -0.23; with net charge +0.16
+   4zjiA: with heavy-atom count -0.25; with net charge +0.20
+   4zjiD: with heavy-atom count -0.16; with net charge +0.23
+   4zjjA: with heavy-atom count -0.31; with net charge +0.16
+   mean difference by net charge (igb5 - igb2, over compounds and receptors):
+     charge -1: n=140 mean -3.41 SD 1.47
+     charge +0: n=3904 mean -2.38 SD 2.08
+     charge +1: n=52 mean -0.11 SD 2.36
+   ten largest differences (ligand, receptor, dG igb2, dG igb5, charge): E734-2803 4zloA -37.2/-54.5 (+0); E734-2803 4zjiA -46.1/-60.7 (+0); F379-0233 4zjjA -42.3/-56.1 (+0); F992-0224 4zjjA -39.7/-52.6 (+0); F383-0887 4zjjA -45.5/-57.7 (+0); E734-2803 4zjiD -36.4/-48.3 (+0); L776-0558 4zjjA -56.8/-68.6 (+0); E848-0501 4zjjA -56.1/-67.9 (+0); L776-0030 4zjjA -48.9/-60.6 (+0); E734-2803 4zjjA -47.4/-59.0 (+0)
+
+4. Compound-level: mean dG over the four receptors
+   Spearman rho igb2 vs igb5 (1,024 compounds): 0.953
+   overlap of the 50 best compounds: 32
+   overlap of the 100 best compounds: 71
+   overlap of the 200 best compounds: 163
+   overlap of the 500 best compounds: 452
+   igb2: rho(mean dG, heavy atoms) -0.664; rho(mean dG, rank_consensus_clean, cohort A) +0.059; top-50 overlap with consensus rank 1-50: 3
+   igb5: rho(mean dG, heavy atoms) -0.648; rho(mean dG, rank_consensus_clean, cohort A) +0.052; top-50 overlap with consensus rank 1-50: 6
+   agreement between receptors (Spearman rho, 6 pairs): igb2 0.53 0.49 0.57 0.49 0.67 0.48 | igb5 0.54 0.48 0.59 0.52 0.71 0.50
+   by net charge, mean dG over compounds and receptors: charge -1: igb2 -27.5 / igb5 -30.9; charge +0: igb2 -34.2 / igb5 -36.6; charge +1: igb2 -37.4 / igb5 -37.5
+
+5. Top 15 by mean dG, igb5 (with the igb2 rank of the same compound)
+    1. E734-2803   charge +0  igb5 -55.6  igb2 -41.8  igb2 rank 42  consensus rank 635
+    2. V006-9812   charge +0  igb5 -55.0  igb2 -48.4  igb2 rank 1  consensus rank 267
+    3. L776-0658   charge +0  igb5 -53.4  igb2 -45.0  igb2 rank 6  consensus rank 570
+    4. L776-0558   charge +0  igb5 -53.3  igb2 -44.0  igb2 rank 13  consensus rank 580
+    5. L776-0864   charge +0  igb5 -53.0  igb2 -45.1  igb2 rank 5  consensus rank 543
+    6. L776-0034   charge +0  igb5 -52.6  igb2 -43.6  igb2 rank 17  consensus rank 499
+    7. G907-0255   charge +1  igb5 -51.7  igb2 -47.9  igb2 rank 2  consensus rank 660
+    8. L776-0339   charge +0  igb5 -51.3  igb2 -43.7  igb2 rank 16  consensus rank 380
+    9. L776-0012   charge +0  igb5 -49.9  igb2 -40.1  igb2 rank 101  consensus rank 478
+   10. E848-0501   charge +0  igb5 -49.6  igb2 -41.4  igb2 rank 58  consensus rank 235
+   11. L707-0030   charge +0  igb5 -49.5  igb2 -41.9  igb2 rank 40  consensus rank 49
+   12. V022-5508   charge +0  igb5 -49.1  igb2 -44.9  igb2 rank 8  consensus rank 491
+   13. L776-0093   charge +0  igb5 -49.1  igb2 -39.8  igb2 rank 116  consensus rank 574
+   14. L774-0404   charge +0  igb5 -49.0  igb2 -44.6  igb2 rank 10  consensus rank 346
+   15. V018-4370   charge +0  igb5 -48.9  igb2 -44.9  igb2 rank 9  consensus rank 541
+
+6. Controls (six Novartis binders): 24 of 24 igb5 complexes passed all gates
+   ligand   IC50 nM   igb5: 4zloA 4zjiA 4zjiD 4zjjA   mean   | igb2 mean
+   NVS_c1    12000.0         -49.9  -37.6  -63.2  -50.4   -50.3  |  -44.4
+   NVS_c5      900.0         -36.8  -65.6  -26.1  -58.0   -46.6  |  -41.3
+   NVS_c11     323.0         -36.6  -69.0  -56.3  -61.6   -55.9  |  -48.9
+   NVS_c13     190.0         -40.4  -54.7  -56.5  -67.6   -54.8  |  -50.9
+   NVS_c2       18.0         -37.5  -56.1  -56.3  -66.7   -54.2  |  -50.2
+   NVS_c3        5.2         -36.7  -55.8  -55.8  -66.1   -53.6  |  -49.7
+   Spearman rho (pIC50 vs -dG), n=6, |rho| > 0.89 needed for p<0.05: igb5 4zloA -0.37 4zjiA +0.09 4zjiD -0.37 4zjjA +0.77 mean +0.37
+   neutral ligands (190, 18, 5.2 nM) mean dG igb5: NVS_c13 -54.8, NVS_c2 -54.2, NVS_c3 -53.6

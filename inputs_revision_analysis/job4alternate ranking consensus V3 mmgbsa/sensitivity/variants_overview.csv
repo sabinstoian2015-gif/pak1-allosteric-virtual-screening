@@ -1,0 +1,24 @@
+id,name,what,kind,top50_overlap_V3,top100_overlap_V3,top200_overlap_V3,top500_overlap_V3,top200_overlap_V2,spearman_with_V3,gbsa_limiting_share,n_undefined
+G01,all four receptors,mean over all four receptors whatever the pose location (the mean of Job 5),one-change,48,97,191,488,153,0.9755,0.173,0
+G02,1 receptor suffices,one receptor in the pocket is enough (primary: 2),one-change,50,100,199,495,153,0.9844,0.176,1
+G03,3 receptors needed,three receptors in the pocket are needed (primary: 2),one-change,50,98,195,476,152,0.9341,0.253,87
+G04,no logP term,size correction on heavy atoms and charge class only,one-change,45,92,186,488,155,0.9874,0.186,17
+G05,heavy atoms only,size correction on heavy atoms only,one-change,44,92,186,488,155,0.9876,0.183,17
+G06,quadratic size term,"correction on heavy atoms, heavy atoms squared, logP and charge class",one-change,48,98,194,499,154,0.9979,0.197,17
+G07,dG per heavy atom,dG divided by heavy atoms instead of the fitted correction,one-change,43,90,185,488,152,0.982,0.184,17
+G08,one percentile for all charges,percentile over all scored compounds instead of inside the charge class,one-change,50,100,199,499,153,0.9986,0.191,17
+G09,GB-OBC2 (igb=5),the full igb=5 run of Job 5 instead of igb=2,one-change,45,95,186,484,149,0.9759,0.193,17
+G10,without 4zloA,mean over the other three receptors,one-change,45,94,187,483,152,0.9642,0.215,35
+G11,without 4zjiA,mean over the other three receptors,one-change,46,93,188,481,149,0.9493,0.222,57
+G12,without 4zjiD,mean over the other three receptors (4zjiD agrees least with the others),one-change,46,94,189,486,155,0.9648,0.212,38
+G13,without 4zjjA,mean over the other three receptors,one-change,43,93,186,464,153,0.9218,0.25,78
+G14,median over receptors,median of the receptor z-scores instead of the mean,one-change,47,95,189,489,153,0.9859,0.188,17
+G15,best receptor,the most favourable receptor z instead of the mean (as the docking family does),one-change,44,90,186,485,154,0.9779,0.194,17
+G16,second-best receptor,the second most favourable receptor z (a compound must score well on two receptors),one-change,48,96,185,483,152,0.9769,0.183,17
+G17,quantile-matched scale,"p_gbsa matched to the pooled distribution of the other three families inside the scored set instead of a linear map onto [C, 1]",one-change,42,85,188,473,143,0.9865,0.262,17
+G18,mean of four percentiles,"p_cons = mean(p_dock, p_cont, p_geo, p_gbsa) instead of the minimum (V2: S02)",one-change,25,57,139,381,130,0.7095,0.19,17
+G19,geometric mean,p_cons = geometric mean of the four percentiles instead of the minimum (V2: S03),one-change,26,62,145,393,135,0.7547,0.19,17
+R1,no size correction,"per-receptor z of the raw dG, no correction for size, logP or charge (known to be confounded: shown for scale)",reference,38,83,175,463,156,0.9075,0.194,17
+R2,unmapped percentile,"p_gbsa = the within-class percentile on [0, 1] (heavier weight: the family is the weakest one for about 60% of the scored compounds)",reference,25,55,130,297,96,0.5348,0.606,17
+R3,tie-break only,the V2 score; p_gbsa only orders compounds that tie on it,reference,38,76,154,448,194,0.8857,0.19,17
+R4,MM-GBSA alone,the scored set ordered by p_gbsa alone,reference,3,18,70,297,49,0.3138,0.19,17

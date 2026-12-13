@@ -1,0 +1,47 @@
+##### DW pipeline start 2026-10-11T00:26:50+00:00
+stage1: read 6996, failures 0
+PASS  1.1 row count is 6996  [6996]
+PASS  1.2 IDs unique  [6996 unique]
+PASS  1.3 no failed rows
+PASS  1.4 compound !LIB_0001 present
+PASS  1.5 parent keeps ALL heavy atoms of the largest fragment (no atoms lost)  [0 single-fragment compounds changed atom count]
+PASS  1.6 multi-fragment sources (counter-ions dropped) listed  [0 compounds: []]
+PASS  1.7 parents are neutral (permanent charges listed: quaternary/zwitterionic)  [3 non-neutral parents: ['C160-0053+LIB_0885', 'K284-2114+LIB_3110', 'K284-2114+LIB_3111']]
+PASS  1.8 MW range plausible 90-700  [99-644]
+PASS  1.9 only expected elements (explicit H allowed only for imine E/Z geometry)  [['Br', 'C', 'Cl', 'F', 'H', 'I', 'N', 'O', 'P', 'S']]
+PASS  1.9b every explicit H is the H of a C=N-H imine (kept for E/Z geometry; amidine-like, strongly basic: review by hand)  [10 compounds: ['3260-0407', '4477-2066+LIB_0457', '4618-0640', '5122-2544+LIB_0503', '5267-0115+LIB_0509', '5282-0522', '5593-2410+LIB_0528', 'K832-4147+LIB_3287', 'Y070-0870+LIB_5911', 'Y200-4082+LIB_5930']]
+PASS  1.10 parent SMILES are canonical and re-parse identically  [0 differ]
+PASS  1.11 undefined stereocentres reported (one fixed isomer is used downstream)  [2 compounds / 4 centres undefined in the parent]
+=== STAGE 1 parent: 12 checks, 0 FAIL, 0 WARN -> CLEARED
+6996 compounds in 38s with 40 workers; 0 failed or round-trip mismatch
+PASS  2.1 same IDs, same order as the parents  [6996 vs 6996]
+PASS  2.2 every compound predicted (status OK)  [0 failed]
+PASS  2.3 round trip: neutralising the result returns the parent exactly  [0 mismatches]
+WARN  2.4 net charge within -2..+3 (others reviewed by hand)  [2: ['1682-3513+LIB_0129', 'D667-0140+LIB_1649']]
+PASS  2.5 net charge equals (#ionised bases - #ionised acids) from the predicted pKa values  [0 inconsistent []]
+PASS  2.6 no N+ on amide / sulfonamide / aryl / enamine N  [0: []]
+WARN  2.7 every anionic atom is in a recognised acidic group  [7 unrecognised: [('7238-0926+LIB_0602', 'N'), ('E456-0227+LIB_1727', 'N'), ('E456-0227+LIB_1729', 'N'), ('E786-0087', 'N'), ('G856-5637+LIB_2906', 'N'), ('K261-1058+LIB_3080', 'N')]]
+PASS  2.8 phenolates listed (phenol pKa ~10: should be rare, nitro/halogen-activated only)  [3: ['8004-4069+LIB_0631', '8004-5510+LIB_0643', '8004-5510+LIB_0644']]
+PASS  2.9 known amide/sulfonamide compound C205-0014+LIB_0952 is neutral  [O=C([C@H]1c2ccccc2C(=O)N2CCc3ccccc3[C@@H]12)N1CCN(c2ccccc2)CC1]
+PASS  2.9 known amide/sulfonamide compound 0325-0388+LIB_0037 is neutral  [O=C(Nc1ccc(Br)cc1)c1cc(S(=O)(=O)N2CCCCC2)ccc1Cl]
+PASS  2.10 borderline sites reported (|pKa-7.4|<=1; judged by the model, not certain)  [785 compounds (11.2%)]
+PASS  2.11 zwitterions reported  [24]
+=== STAGE 2 protonation: 12 checks, 0 FAIL, 2 WARN -> CLEARED
+stage3dw: 6986 written, 10 failed [('3260-0407', None, 'atom mapping failed'), ('4477-2066+LIB_0457', None, 'atom mapping failed'), ('4618-0640', None, 'atom mapping failed'), ('5122-2544+LIB_0503', None, 'atom mapping failed'), ('5267-0115+LIB_0509', None, 'atom mapping failed')]
+PASS  3.1 every SDF record parses  [0 unparsable]
+FAIL  3.2 one structure per ID, none missing  [6986 written vs 6996 expected]
+PASS  3.3 formal charge equals stage-2 net charge  [0 differ]
+PASS  3.4a 3D structure has exactly the stage-2 atoms, bonds and charges (non-stereo SMILES equal)  [0 differ]
+PASS  3.4b where stereo is fully defined the 3D structure keeps it exactly (isomeric SMILES equal)  [0 differ]
+PASS  3.4c compounds with undefined stereocentres (3D embedding picked one isomer)  [54 compounds]
+PASS  3.5 no NaN/inf coordinates  [0]
+PASS  3.6 not flat (all three dimensions used)  [0 planar by accident]
+PASS  3.7 explicit hydrogens complete  [0]
+PASS  3.8 all bond lengths within sane limits (0.9-1.75 A; Cl 1.95, Br 2.15, S/P 2.3, I 2.35)  [0 bad bonds, e.g. []]
+PASS  3.9 no non-bonded atoms closer than 1.2 A  [0: []]
+PASS  3.10 force-field optimisation converged for >= 98%  [6986/6986 (100.0%)]
+PASS  3.11 UFF fallback rare  [0 used UFF (no MMFF parameters)]
+PASS  3.12 strain energy per heavy atom has no extreme outliers  [0 above 22.1: []]
+PASS  3.13 heavy-atom coordinates identical to the DataWarrior SDF (max 0.01 A, same elements)  [0 differ []]
+PASS  3.14 MMFF hydrogen relaxation moved no heavy atom  [0 []]
+=== STAGE 3 3D: 16 checks, 1 FAIL, 0 WARN -> BLOCKED - do not continue
